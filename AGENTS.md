@@ -308,6 +308,7 @@ unused before allocation.
 | 930-959 | O9 sealed (decision 15): O9 930-944; 945-959 used by O11 |
 | 960-989 | reserved for decision 18 (sealed depth test) |
 | 1100-1129 | C-seal sealed control flow (decision 19); 1100-1102 appear only as SeedSequence components in `audit_e7_census.py` |
+| 1130-1159 | M4 sealed motif cycle (decision 25): M4 1130-1139; 1140-1159 remain sealed |
 
 # Implementation learnings
 

@@ -1,0 +1,1060 @@
+test_exact_reuse_stage_two_uses_imported_selected_artifacts (test_analyze_rho_bridge.AnalyzeRhoBridgeTests.test_exact_reuse_stage_two_uses_imported_selected_artifacts) ... ok
+test_linear_fit_identifies_exact_line (test_analyze_rho_bridge.AnalyzeRhoBridgeTests.test_linear_fit_identifies_exact_line) ... ok
+test_summary_reports_declining_crossover (test_analyze_rho_bridge.AnalyzeRhoBridgeTests.test_summary_reports_declining_crossover) ... ok
+test_assert_arm_fails_closed_on_wrong_construction (test_arm_provenance.TestArmProvenance.test_assert_arm_fails_closed_on_wrong_construction) ... ok
+test_assert_arm_passes_on_the_registered_construction (test_arm_provenance.TestArmProvenance.test_assert_arm_passes_on_the_registered_construction) ... ok
+test_digest_is_stable_and_order_independent (test_arm_provenance.TestArmProvenance.test_digest_is_stable_and_order_independent) ... ok
+test_fresh_and_copied_arms_are_distinguishable (test_arm_provenance.TestArmProvenance.test_fresh_and_copied_arms_are_distinguishable)
+The exact E5 bug: a deep copy of a trained model labelled 'scratch'. ... ok
+test_identical_arms_report_no_differences (test_arm_provenance.TestArmProvenance.test_identical_arms_report_no_differences) ... ok
+test_rejects_unknown_init_source (test_arm_provenance.TestArmProvenance.test_rejects_unknown_init_source) ... ok
+test_trainable_and_frozen_counts_partition_the_model (test_arm_provenance.TestArmProvenance.test_trainable_and_frozen_counts_partition_the_model) ... ok
+test_dropping_retirement_state_changes_the_computation (test_artifact_roundtrip.ArtifactRoundTripTest.test_dropping_retirement_state_changes_the_computation) ... ok
+test_reloaded_model_is_functionally_identical (test_artifact_roundtrip.ArtifactRoundTripTest.test_reloaded_model_is_functionally_identical) ... ok
+test_best_pair_recovers_planted_pair (test_b1_branch_2x2.B1Tests.test_best_pair_recovers_planted_pair) ... ok
+test_label_partition (test_b1_branch_2x2.B1Tests.test_label_partition) ... ok
+test_summary_counts (test_b1_branch_2x2.B1Tests.test_summary_counts) ... ok
+test_auc (test_b1_hard.B1HardTests.test_auc) ... ok
+test_independent_scorer_agrees_and_refuses (test_b1_hard.B1HardTests.test_independent_scorer_agrees_and_refuses) ... ok
+test_labels (test_b1_hard.B1HardTests.test_labels) ... ok
+test_learner_options (test_b1_hard.B1HardTests.test_learner_options) ... ok
+test_branch_task_returns_its_parameters_and_hard_gate_routes (test_b1_online.B1OnlineTests.test_branch_task_returns_its_parameters_and_hard_gate_routes) ... ok
+test_empty_branch_plan_is_the_straight_line_learner (test_b1_online.B1OnlineTests.test_empty_branch_plan_is_the_straight_line_learner) ... ok
+test_stream_and_labels (test_b1_online.B1OnlineTests.test_stream_and_labels) ... ok
+test_label_partition (test_b1g_gradient_branch.B1gTests.test_label_partition) ... ok
+test_switch_recovers_single_route_bitwise (test_b1g_gradient_branch.B1gTests.test_switch_recovers_single_route_bitwise) ... ok
+test_candidates_and_arms (test_b2_depth2.B2Depth2Tests.test_candidates_and_arms) ... ok
+test_independent_scorer_agrees_and_refuses (test_b2_depth2.B2Depth2Tests.test_independent_scorer_agrees_and_refuses) ... ok
+test_install_sets_route_and_form (test_b2_depth2.B2Depth2Tests.test_install_sets_route_and_form) ... ok
+test_labels (test_b2_depth2.B2Depth2Tests.test_labels) ... ok
+test_arm_constructions (test_b2_hard.B2HardTests.test_arm_constructions) ... ok
+test_fit_forms_matches_census_and_installs (test_b2_hard.B2HardTests.test_fit_forms_matches_census_and_installs) ... ok
+test_independent_scorer_agrees_and_refuses (test_b2_hard.B2HardTests.test_independent_scorer_agrees_and_refuses) ... ok
+test_labels (test_b2_hard.B2HardTests.test_labels) ... ok
+test_arm_constructions (test_b2_hard_v2.B2HardV2Tests.test_arm_constructions) ... ok
+test_independent_scorer_agrees_and_refuses (test_b2_hard_v2.B2HardV2Tests.test_independent_scorer_agrees_and_refuses) ... ok
+test_labels (test_b2_hard_v2.B2HardV2Tests.test_labels) ... ok
+test_independent_scorer_agrees_and_refuses (test_b2_online.B2OnlineTests.test_independent_scorer_agrees_and_refuses) ... ok
+test_labels (test_b2_online.B2OnlineTests.test_labels) ... ok
+test_refit_recovers_a_planted_loop (test_b2_online.B2OnlineTests.test_refit_recovers_a_planted_loop)
+Targets made by the learner's OWN hard loop (body slot 3, a random halting hyperplane, or a fixed count of 2 ... ok
+test_arm_constructions (test_b2_online_v2.B2OnlineV2Tests.test_arm_constructions)
+LOOP detaches the predicate input; LOOP_ATTACHED is v1's LOOP; CONSTCOUNT has no state halting. ... ok
+test_independent_scorer_agrees_and_refuses (test_b2_online_v2.B2OnlineV2Tests.test_independent_scorer_agrees_and_refuses) ... ok
+test_labels (test_b2_online_v2.B2OnlineV2Tests.test_labels) ... ok
+test_confirmed_and_scorer_agrees (test_b2_sealed.B2SealedTests.test_confirmed_and_scorer_agrees) ... ok
+test_confirmed_requires_every_cell (test_b2_sealed.B2SealedTests.test_confirmed_requires_every_cell) ... ok
+test_early_stopped_run_scores (test_b2_sealed.B2SealedTests.test_early_stopped_run_scores) ... ok
+test_gates_and_broken (test_b2_sealed.B2SealedTests.test_gates_and_broken) ... ok
+test_labels_and_cells (test_b2_sealed.B2SealedTests.test_labels_and_cells) ... ok
+test_all_pass (test_census_cf0_loop_structure.CF0Tests.test_all_pass) ... ok
+test_graded (test_census_cf0_loop_structure.CF0Tests.test_graded) ... ok
+test_largest_fails (test_census_cf0_loop_structure.CF0Tests.test_largest_fails) ... ok
+test_slow_binds (test_census_cf0_loop_structure.CF0Tests.test_slow_binds) ... ok
+test_alpha_fit_moves_alpha_and_reduces_support_loss (test_census_h39_schema.CensusTests.test_alpha_fit_moves_alpha_and_reduces_support_loss) ... ok
+test_fit_cannot_fail_to_detect_a_frozen_channel (test_census_h39_schema.CensusTests.test_fit_cannot_fail_to_detect_a_frozen_channel) ... ok
+test_rank_zero_means_maximum_available (test_census_h39_schema.CensusTests.test_rank_zero_means_maximum_available) ... ok
+test_schema_shapes_and_retired_exclusion (test_census_h39_schema.CensusTests.test_schema_shapes_and_retired_exclusion) ... ok
+test_all_guards_pass_on_a_well_formed_census (test_census_library_geometry.GuardTests.test_all_guards_pass_on_a_well_formed_census) ... ok
+test_constant_measure_and_narrow_spread_are_refused (test_census_library_geometry.GuardTests.test_constant_measure_and_narrow_spread_are_refused) ... ok
+test_wrong_count_non_finite_and_min_exceeding_mean (test_census_library_geometry.GuardTests.test_wrong_count_non_finite_and_min_exceeding_mean) ... ok
+test_duplicate_slot_drives_min_pair_to_zero (test_census_library_geometry.MeasureTests.test_duplicate_slot_drives_min_pair_to_zero) ... ok
+test_geometry_explains_needs_both_correlation_and_w8 (test_census_library_geometry.TriageTests.test_geometry_explains_needs_both_correlation_and_w8) ... ok
+test_strong_correlation_but_w8_unordered_is_not_explains (test_census_library_geometry.TriageTests.test_strong_correlation_but_w8_unordered_is_not_explains) ... ok
+test_lower_is_worse_ordering (test_census_library_geometry.W8Tests.test_lower_is_worse_ordering) ... ok
+test_slot_norm_spread_is_inverted (test_census_library_geometry.W8Tests.test_slot_norm_spread_is_inverted) ... ok
+test_construct_fails (test_census_m0_motif_opportunity.M0Tests.test_construct_fails) ... ok
+test_discrimination_monotone (test_census_m0_motif_opportunity.M0Tests.test_discrimination_monotone) ... ok
+test_generator_shapes_and_null (test_census_m0_motif_opportunity.M0Tests.test_generator_shapes_and_null) ... ok
+test_incomplete_refused (test_census_m0_motif_opportunity.M0Tests.test_incomplete_refused) ... ok
+test_incumbent_bands (test_census_m0_motif_opportunity.M0Tests.test_incumbent_bands) ... ok
+test_macro_search_recovers_planted (test_census_m0_motif_opportunity.M0Tests.test_macro_search_recovers_planted) ... ok
+test_mining_counts_threshold (test_census_m0_motif_opportunity.M0Tests.test_mining_counts_threshold) ... ok
+test_opportunity (test_census_m0_motif_opportunity.M0Tests.test_opportunity) ... ok
+test_oracle_invalid (test_census_m0_motif_opportunity.M0Tests.test_oracle_invalid) ... ok
+test_counts_and_exact_null (test_census_route_margin_normalization.ConcordanceTests.test_counts_and_exact_null) ... ok
+test_missing_stream_makes_test_a_unavailable (test_census_route_margin_normalization.ConcordanceTests.test_missing_stream_makes_test_a_unavailable) ... ok
+test_ties_are_reported_not_broken (test_census_route_margin_normalization.ConcordanceTests.test_ties_are_reported_not_broken) ... ok
+test_non_positive_and_constant_self_margin_refused (test_census_route_margin_normalization.SelfMarginTests.test_non_positive_and_constant_self_margin_refused) ... ok
+test_recovery_gate_fires (test_census_route_margin_normalization.SelfMarginTests.test_recovery_gate_fires) ... ok
+test_dissolves_needs_both_weak (test_census_route_margin_normalization.TriageTests.test_dissolves_needs_both_weak) ... ok
+test_mixed_between_the_branches (test_census_route_margin_normalization.TriageTests.test_mixed_between_the_branches) ... ok
+test_survives_on_test_a (test_census_route_margin_normalization.TriageTests.test_survives_on_test_a) ... ok
+test_survives_on_test_b_alone (test_census_route_margin_normalization.TriageTests.test_survives_on_test_b_alone) ... ok
+test_other_library_changes_forward (test_census_so2_interference.TransplantTests.test_other_library_changes_forward) ... ok
+test_own_library_reproduces_forward_bitwise (test_census_so2_interference.TransplantTests.test_own_library_reproduces_forward_bitwise) ... ok
+test_spearman_orders (test_census_so2_interference.TransplantTests.test_spearman_orders) ... ok
+test_label_flat_is_no_opportunity (test_census_sy0_search_budget.SY0Tests.test_label_flat_is_no_opportunity) ... ok
+test_label_rising_but_low_level_does_not_fire (test_census_sy0_search_budget.SY0Tests.test_label_rising_but_low_level_does_not_fire) ... ok
+test_label_rising_fires (test_census_sy0_search_budget.SY0Tests.test_label_rising_fires) ... ok
+test_missing_record_fails_closed (test_census_sy0_search_budget.SY0Tests.test_missing_record_fails_closed) ... ok
+test_solved_uses_gap_per_task (test_census_sy0_search_budget.SY0Tests.test_solved_uses_gap_per_task) ... ok
+test_all_search_repairable (test_census_sy1_route_diagnosis.SY1Tests.test_all_search_repairable) ... C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\_methods.py:144: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+ok
+test_mixed (test_census_sy1_route_diagnosis.SY1Tests.test_mixed) ... ok
+test_polish_descends (test_census_sy1_route_diagnosis.SY1Tests.test_polish_descends) ... ok
+test_search_not_repairable (test_census_sy1_route_diagnosis.SY1Tests.test_search_not_repairable) ... ok
+test_selection (test_census_sy1_route_diagnosis.SY1Tests.test_selection) ... ok
+test_shallow_and_easy_tasks_ignored (test_census_sy1_route_diagnosis.SY1Tests.test_shallow_and_easy_tasks_ignored) ... ok
+test_constant_predictor_is_undefined_not_perfect (test_census_world_quality.AnalysisTests.test_constant_predictor_is_undefined_not_perfect) ... ok
+test_mixed_outcome_worlds_are_identified (test_census_world_quality.AnalysisTests.test_mixed_outcome_worlds_are_identified) ... ok
+test_permutation_fraction_is_deterministic_and_bounded (test_census_world_quality.AnalysisTests.test_permutation_fraction_is_deterministic_and_bounded) ... ok
+test_prefix_predictive (test_census_world_quality.AnalysisTests.test_prefix_predictive) ... ok
+test_spearman_handles_ties (test_census_world_quality.AnalysisTests.test_spearman_handles_ties) ... ok
+test_spearman_orders (test_census_world_quality.AnalysisTests.test_spearman_orders) ... ok
+test_stage3_localized (test_census_world_quality.AnalysisTests.test_stage3_localized) ... ok
+test_weak_relation_without_separation_is_mixed (test_census_world_quality.AnalysisTests.test_weak_relation_without_separation_is_mixed) ... ok
+test_so3_reads_base_arm_only (test_census_world_quality.CollectTests.test_so3_reads_base_arm_only) ... ok
+test_twentyfour_cells_in_run_order (test_census_world_quality.CollectTests.test_twentyfour_cells_in_run_order) ... ok
+test_all_guards_pass (test_census_world_quality.GuardTests.test_all_guards_pass) ... ok
+test_wrong_cell_count_and_bad_label_and_non_finite (test_census_world_quality.GuardTests.test_wrong_cell_count_and_bad_label_and_non_finite) ... ok
+test_a_plan_with_only_one_section_still_fails (test_check_adequacy.TestCheck.test_a_plan_with_only_one_section_still_fails) ... ok
+test_complete_section_passes (test_check_adequacy.TestCheck.test_complete_section_passes) ... ok
+test_each_required_item_is_detected_when_missing (test_check_adequacy.TestCheck.test_each_required_item_is_detected_when_missing)
+Drop one required item at a time; each omission must be named. ... ok
+test_empty_section_fails (test_check_adequacy.TestCheck.test_empty_section_fails) ... ok
+test_every_plan_in_scope_carries_both_sections (test_check_adequacy.TestCheck.test_every_plan_in_scope_carries_both_sections)
+The real scope, checked against the real files. ... ok
+test_heading_must_be_at_the_start_of_a_line (test_check_adequacy.TestCheck.test_heading_must_be_at_the_start_of_a_line)
+A backticked mention in prose is not the section. ... ok
+test_main_reports_a_pass_only_when_scope_is_non_empty (test_check_adequacy.TestCheck.test_main_reports_a_pass_only_when_scope_is_non_empty) ... ok
+test_missing_file_in_scope_fails (test_check_adequacy.TestCheck.test_missing_file_in_scope_fails) ... ok
+test_missing_sections_fail (test_check_adequacy.TestCheck.test_missing_sections_fail) ... ok
+test_not_applicable_without_a_reason_is_refused (test_check_adequacy.TestCheck.test_not_applicable_without_a_reason_is_refused) ... ok
+test_observational_plan_may_declare_necessity_not_applicable (test_check_adequacy.TestCheck.test_observational_plan_may_declare_necessity_not_applicable) ... ok
+test_absent_section_is_none (test_check_adequacy.TestSectionExtraction.test_absent_section_is_none) ... ok
+test_each_section_is_extracted_separately (test_check_adequacy.TestSectionExtraction.test_each_section_is_extracted_separately) ... ok
+test_section_stops_at_the_next_heading (test_check_adequacy.TestSectionExtraction.test_section_stops_at_the_next_heading) ... ok
+test_comparison_normalizes_only_opaque_task_names (test_check_scrambled_ids.CheckScrambledIdsTests.test_comparison_normalizes_only_opaque_task_names) ... ok
+test_interpolates_first_sign_change (test_compare_rho.CompareRhoTests.test_interpolates_first_sign_change) ... ok
+test_returns_none_without_sign_change (test_compare_rho.CompareRhoTests.test_returns_none_without_sign_change) ... ok
+test_shared_residual_allows_rank_four (test_config.ResidualRankCapTests.test_shared_residual_allows_rank_four) ... ok
+test_shared_residual_default_stays_two (test_config.ResidualRankCapTests.test_shared_residual_default_stays_two) ... ok
+test_shared_residual_rejects_rank_five (test_config.ResidualRankCapTests.test_shared_residual_rejects_rank_five) ... ok
+test_variational_and_gated_validate_rank_four (test_config.ResidualRankCapTests.test_variational_and_gated_validate_rank_four) ... ok
+test_deterministic_and_seed_sensitive (test_curriculum_world.CurriculumWorldTests.test_deterministic_and_seed_sensitive) ... ok
+test_length_two_stage_has_two_step_programs (test_curriculum_world.CurriculumWorldTests.test_length_two_stage_has_two_step_programs) ... ok
+test_programs_repeat_and_cover_every_primitive (test_curriculum_world.CurriculumWorldTests.test_programs_repeat_and_cover_every_primitive) ... ok
+test_targets_are_the_teacher_operation (test_curriculum_world.CurriculumWorldTests.test_targets_are_the_teacher_operation) ... ok
+test_ids_never_collide_with_canonical_or_other_stages (test_curriculum_world.TaskIdIsolationTests.test_ids_never_collide_with_canonical_or_other_stages) ... ok
+test_cells_and_labels (test_d1_depth4_formation.D1Tests.test_cells_and_labels) ... ok
+test_stream_composition (test_d1_depth4_formation.D1Tests.test_stream_composition) ... ok
+test_summary_harm_and_nan (test_d1_depth4_formation.D1Tests.test_summary_harm_and_nan) ... ok
+test_cells_labels_summary (test_d2_depth5_formation.D2Tests.test_cells_labels_summary) ... ok
+test_depth5_stream (test_d2_depth5_formation.D2Tests.test_depth5_stream) ... ok
+test_dn_reproduces_d4_at_depth_4 (test_d2_depth5_formation.D2Tests.test_dn_reproduces_d4_at_depth_4) ... ok
+test_depth5_route_is_the_split_argmin_and_its_mse_is_direct (test_deep_reroute.DeepRerouteTests.test_depth5_route_is_the_split_argmin_and_its_mse_is_direct) ... ok
+test_split_equals_all_route_values_and_argmin (test_deep_reroute.DeepRerouteTests.test_split_equals_all_route_values_and_argmin) ... ok
+test_a_rule_that_cannot_detect_the_effect_fails (test_design_adequacy.TestDiscriminatingPower.test_a_rule_that_cannot_detect_the_effect_fails) ... ok
+test_a_rule_that_fires_under_the_null_fails (test_design_adequacy.TestDiscriminatingPower.test_a_rule_that_fires_under_the_null_fails) ... ok
+test_a_separating_rule_passes (test_design_adequacy.TestDiscriminatingPower.test_a_separating_rule_passes) ... ok
+test_both_sample_sets_are_required (test_design_adequacy.TestDiscriminatingPower.test_both_sample_sets_are_required) ... ok
+test_e5_1_first_crossing_always_names_a_horizon (test_design_adequacy.TestHistoricalFailures.test_e5_1_first_crossing_always_names_a_horizon)
+`min{D : X_D > tau}` on pure noise always returns a value. ... ok
+test_e6_macro_threshold_is_cleared_by_almost_everything (test_design_adequacy.TestHistoricalFailures.test_e6_macro_threshold_is_cleared_by_almost_everything)
+`H* = L/(L-1)` is 1.5 uses at L=3, which nearly every pattern clears. ... ok
+test_s0_threshold_registered_without_a_baseline (test_design_adequacy.TestHistoricalFailures.test_s0_threshold_registered_without_a_baseline) ... ok
+test_sealed_c2_denominator_resolves_to_neither (test_design_adequacy.TestHistoricalFailures.test_sealed_c2_denominator_resolves_to_neither)
+"Within 15% in >= 4 of 6 cells" once a cell can be unobservable. ... ok
+test_sg0_borrowed_floor (test_design_adequacy.TestHistoricalFailures.test_sg0_borrowed_floor) ... ok
+test_sg6_bimodal_quality_axis (test_design_adequacy.TestHistoricalFailures.test_sg6_bimodal_quality_axis)
+The real committed numbers: staged ~0.005, control ~1.26. ... ok
+test_sg6_pooled_relation_does_not_survive_within_cluster (test_design_adequacy.TestHistoricalFailures.test_sg6_pooled_relation_does_not_survive_within_cluster) ... ok
+test_audit_aggregates (test_design_adequacy.TestOtherChecks.test_audit_aggregates) ... ok
+test_floor_must_be_built_for_its_statistic (test_design_adequacy.TestOtherChecks.test_floor_must_be_built_for_its_statistic) ... ok
+test_graded_axis_accepts_a_spread_sample (test_design_adequacy.TestOtherChecks.test_graded_axis_accepts_a_spread_sample) ... ok
+test_partition_detects_a_hole_and_an_overlap (test_design_adequacy.TestOtherChecks.test_partition_detects_a_hole_and_an_overlap) ... ok
+test_sg0_triage_partitions_and_discriminates (test_design_adequacy.TestSG0WouldHavePassed.test_sg0_triage_partitions_and_discriminates) ... ok
+test_effective_residual_is_eps_plus_schema_component (test_factorized_learner.FactorizedLearnerTests.test_effective_residual_is_eps_plus_schema_component) ... ok
+test_forget_task_removes_alpha_and_assignment (test_factorized_learner.FactorizedLearnerTests.test_forget_task_removes_alpha_and_assignment) ... ok
+test_forward_changes_with_alpha_and_matches_ordinary_at_zero (test_factorized_learner.FactorizedLearnerTests.test_forward_changes_with_alpha_and_matches_ordinary_at_zero) ... ok
+test_gradients_reach_alpha_eps_and_schema (test_factorized_learner.FactorizedLearnerTests.test_gradients_reach_alpha_eps_and_schema) ... ok
+test_schema_init_is_seeded_and_scaled (test_factorized_learner.FactorizedLearnerTests.test_schema_init_is_seeded_and_scaled) ... C:\Users\Patrick\Downloads\llm\tests\test_factorized_learner.py:82: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:823.)
+  std = float(a.schemas[0].std())
+ok
+test_shared_parameters_and_counts (test_factorized_learner.FactorizedLearnerTests.test_shared_parameters_and_counts) ... ok
+test_round_trip_guard_can_fail (test_factorized_learner.FactorizedSaveLoadTests.test_round_trip_guard_can_fail) ... ok
+test_state_dict_round_trip_is_functionally_exact (test_factorized_learner.FactorizedSaveLoadTests.test_state_dict_round_trip_is_functionally_exact) ... ok
+test_batched_householder_matches_sequential_reflections (test_fast_rotated_learner.FastRotatedLearnerTests.test_batched_householder_matches_sequential_reflections) ... ok
+test_checkpoint_round_trips_between_kinds (test_fast_rotated_learner.FastRotatedLearnerTests.test_checkpoint_round_trips_between_kinds) ... ok
+test_gradients_agree (test_fast_rotated_learner.FastRotatedLearnerTests.test_gradients_agree) ... ok
+test_kind_switch_recovers_the_sequential_class (test_fast_rotated_learner.FastRotatedLearnerTests.test_kind_switch_recovers_the_sequential_class) ... ok
+test_same_parameters_same_state_dict_same_function (test_fast_rotated_learner.FastRotatedLearnerTests.test_same_parameters_same_state_dict_same_function) ... ok
+test_grid (test_g0_generator_census.G0Tests.test_grid) ... ok
+test_judge (test_g0_generator_census.G0Tests.test_judge) ... ok
+test_selection_and_gate (test_g0_generator_census.G0Tests.test_selection_and_gate) ... ok
+test_forms (test_g0f_form_census.FormTests.test_forms) ... ok
+test_grid (test_g0f_form_census.FormTests.test_grid) ... ok
+test_learner_reproduces_teacher_at_init (test_g0f_form_census.FormTests.test_learner_reproduces_teacher_at_init) ... ok
+test_judge (test_g0f_form_census.RuleTests.test_judge) ... ok
+test_selection_gate_refusal (test_g0f_form_census.RuleTests.test_selection_gate_refusal) ... ok
+test_binding_reaches_o2_and_restores (test_g1_formation_probe.G1ProbeTests.test_binding_reaches_o2_and_restores) ... ok
+test_reading_labels (test_g1_formation_probe.G1ProbeTests.test_reading_labels) ... ok
+test_stage_setup_reduces_bitwise_at_m0 (test_g1_formation_probe.G1ProbeTests.test_stage_setup_reduces_bitwise_at_m0) ... ok
+test_recomputes_and_refuses (test_g1_formation_probe.G1ScorerTests.test_recomputes_and_refuses) ... ok
+test_binding_and_restore (test_g1r_tanh_reroute.BindingTests.test_binding_and_restore) ... ok
+test_gates_pass (test_g1r_tanh_reroute.BindingTests.test_gates_pass) ... ok
+test_identity_and_anchor (test_g1r_tanh_reroute.ReadingTests.test_identity_and_anchor) ... ok
+test_labels (test_g1r_tanh_reroute.ReadingTests.test_labels) ... ok
+test_reference_reads_g1s2 (test_g1r_tanh_reroute.ReadingTests.test_reference_reads_g1s2) ... ok
+test_budget_applies_and_restores (test_g1s2_tanh_budget.BudgetTests.test_budget_applies_and_restores) ... ok
+test_gates_pass (test_g1s2_tanh_budget.BudgetTests.test_gates_pass) ... ok
+test_sleep_curve_calls_every_checkpoint (test_g1s2_tanh_budget.BudgetTests.test_sleep_curve_calls_every_checkpoint) ... ok
+test_g1s_anchor_reads_chosen_cells (test_g1s2_tanh_budget.ReadingTests.test_g1s_anchor_reads_chosen_cells) ... ok
+test_identity_anchor_and_compounding (test_g1s2_tanh_budget.ReadingTests.test_identity_anchor_and_compounding) ... ok
+test_labels (test_g1s2_tanh_budget.ReadingTests.test_labels) ... ok
+test_cells_order_wake_first (test_g1s_tanh_sizing.ReadingTests.test_cells_order_wake_first) ... ok
+test_g1t_anchor_reads_world_70 (test_g1s_tanh_sizing.ReadingTests.test_g1t_anchor_reads_world_70) ... ok
+test_identity_filter_and_anchor (test_g1s_tanh_sizing.ReadingTests.test_identity_filter_and_anchor) ... ok
+test_labels (test_g1s_tanh_sizing.ReadingTests.test_labels) ... ok
+test_gain_and_lr_take_effect_and_baseline_is_g1t (test_g1s_tanh_sizing.SettingTests.test_gain_and_lr_take_effect_and_baseline_is_g1t) ... ok
+test_gate_fails_when_gain_is_not_applied (test_g1s_tanh_sizing.SettingTests.test_gate_fails_when_gain_is_not_applied) ... ok
+test_restore (test_g1s_tanh_sizing.SettingTests.test_restore) ... ok
+test_binding_reaches_pipeline_and_restores (test_g1t_tanh_formation.G1TRunnerTests.test_binding_reaches_pipeline_and_restores) ... ok
+test_form_stage_matches_committed_inputs_not_targets (test_g1t_tanh_formation.G1TRunnerTests.test_form_stage_matches_committed_inputs_not_targets) ... ok
+test_reading_labels (test_g1t_tanh_formation.G1TRunnerTests.test_reading_labels) ... ok
+test_rotated_reference_is_g1_m0 (test_g1t_tanh_formation.G1TRunnerTests.test_rotated_reference_is_g1_m0) ... ok
+test_init_depends_on_seed_only_and_keeps_variance (test_g1t_tanh_formation.TanhLearnerTests.test_init_depends_on_seed_only_and_keeps_variance) ... ok
+test_planned_depth_and_search_view_bitwise (test_g1t_tanh_formation.TanhLearnerTests.test_planned_depth_and_search_view_bitwise) ... ok
+test_scale_in_no_decay_group_and_state_roundtrip (test_g1t_tanh_formation.TanhLearnerTests.test_scale_in_no_decay_group_and_state_roundtrip) ... ok
+test_slot_can_fit_teacher_primitive (test_g1t_tanh_formation.TanhLearnerTests.test_slot_can_fit_teacher_primitive)
+Non-vacuity: the slot family contains the teacher form, so gradient fitting must get far below 1. ... ok
+test_gates_pass_and_binding (test_g1v_tanh_probe.BindingTests.test_gates_pass_and_binding) ... ok
+test_g1t_pairing (test_g1v_tanh_probe.ReadingTests.test_g1t_pairing) ... ok
+test_labels_and_denominator (test_g1v_tanh_probe.ReadingTests.test_labels_and_denominator) ... ok
+test_registered_point_not_best_and_identity (test_g1v_tanh_probe.ReadingTests.test_registered_point_not_best_and_identity) ... ok
+test_labels (test_g3a_inference_census.G3aTests.test_labels) ... ok
+test_scorer_recomputes_and_refuses (test_g3a_inference_census.G3aTests.test_scorer_recomputes_and_refuses) ... ok
+test_labels (test_g3b_noise_census.G3bTests.test_labels) ... ok
+test_scorer_recomputes_and_refuses (test_g3b_noise_census.G3bTests.test_scorer_recomputes_and_refuses) ... ok
+test_gain_changes_only_the_preactivation (test_general_world.TestGeneralWorld.test_gain_changes_only_the_preactivation) ... ok
+test_gain_one_is_the_curriculum_world_bitwise (test_general_world.TestGeneralWorld.test_gain_one_is_the_curriculum_world_bitwise) ... ok
+test_gain_one_is_the_rotated_world_bitwise (test_general_world.TestGeneralWorld.test_gain_one_is_the_rotated_world_bitwise) ... ok
+test_other_existing_knobs_pass_through (test_general_world.TestGeneralWorld.test_other_existing_knobs_pass_through) ... ok
+test_shared_rotation_makes_primitives_similar (test_general_world.TestGeneralWorld.test_shared_rotation_makes_primitives_similar) ... ok
+test_oracle_is_zero_on_observed_inputs (test_h28_adapter_pilot.AdapterPilotTests.test_oracle_is_zero_on_observed_inputs) ... ok
+test_smoke_has_no_query_selection (test_h28_adapter_pilot.AdapterPilotTests.test_smoke_has_no_query_selection) ... ok
+test_true_angles_fit_support_better_than_zero (test_h28_adapter_pilot.AdapterPilotTests.test_true_angles_fit_support_better_than_zero) ... ok
+test_analytic_jacobian_matches_independent_difference (test_h28_coordinate_gate.CoordinateGateTests.test_analytic_jacobian_matches_independent_difference) ... ok
+test_bad_coordinate_matrices_rejected (test_h28_coordinate_gate.CoordinateGateTests.test_bad_coordinate_matrices_rejected) ... ok
+test_deterministic_fixture_and_disjoint_streams (test_h28_coordinate_gate.CoordinateGateTests.test_deterministic_fixture_and_disjoint_streams) ... ok
+test_full_nonlinear_conjugacy (test_h28_coordinate_gate.CoordinateGateTests.test_full_nonlinear_conjugacy) ... ok
+test_gate_payload_and_complete_boundaries (test_h28_coordinate_gate.CoordinateGateTests.test_gate_payload_and_complete_boundaries) ... ok
+test_identity_core_cannot_hide_computation (test_h28_coordinate_gate.CoordinateGateTests.test_identity_core_cannot_hide_computation) ... ok
+test_nonconjugate_trace_witness (test_h28_coordinate_gate.CoordinateGateTests.test_nonconjugate_trace_witness) ... ok
+test_program_order_matters (test_h28_coordinate_gate.CoordinateGateTests.test_program_order_matters) ... ok
+test_transported_metric_ignores_observation_scaling (test_h28_coordinate_gate.CoordinateGateTests.test_transported_metric_ignores_observation_scaling) ... ok
+test_weight_only_wrong_for_mixing_but_correct_for_permutation (test_h28_coordinate_gate.CoordinateGateTests.test_weight_only_wrong_for_mixing_but_correct_for_permutation) ... ok
+test_zero_or_nonfinite_targets_rejected (test_h28_coordinate_gate.CoordinateGateTests.test_zero_or_nonfinite_targets_rejected) ... ok
+test_controls_are_non_vacuous_and_finite (test_h28_learner_opportunity.LearnerOpportunityTests.test_controls_are_non_vacuous_and_finite) ... ok
+test_shared_adapter_beats_no_adapter_in_smoke (test_h28_learner_opportunity.LearnerOpportunityTests.test_shared_adapter_beats_no_adapter_in_smoke) ... ok
+test_smoke_has_registered_controls_but_is_not_a_verdict (test_h28_learner_opportunity.LearnerOpportunityTests.test_smoke_has_registered_controls_but_is_not_a_verdict) ... ok
+test_closed_has_predictive_signal (test_h28_t0.ExactControlTests.test_closed_has_predictive_signal) ... ok
+test_fair_bit_entropy (test_h28_t0.ExactControlTests.test_fair_bit_entropy) ... ok
+test_grouping_duplicate_rows_preserves_entropy (test_h28_t0.ExactControlTests.test_grouping_duplicate_rows_preserves_entropy) ... ok
+test_invalid_joint_mass (test_h28_t0.ExactControlTests.test_invalid_joint_mass) ... ok
+test_inventory_checks_prior_model_hash (test_h28_t0.ExactControlTests.test_inventory_checks_prior_model_hash) ... ok
+test_inventory_rejects_wrong_seed_before_model_access (test_h28_t0.ExactControlTests.test_inventory_rejects_wrong_seed_before_model_access) ... ok
+test_joint_only_leakage_is_not_missed (test_h28_t0.ExactControlTests.test_joint_only_leakage_is_not_missed) ... ok
+test_micro_and_world_controls_are_distinct (test_h28_t0.ExactControlTests.test_micro_and_world_controls_are_distinct) ... ok
+test_missing_inventory_never_substitutes_world (test_h28_t0.ExactControlTests.test_missing_inventory_never_substitutes_world) ... ok
+test_rotation_and_permutation (test_h28_t0.ExactControlTests.test_rotation_and_permutation) ... ok
+test_seed_parser_fails_closed (test_h28_t0.ExactControlTests.test_seed_parser_fails_closed) ... ok
+test_singular_gaussian_rejected (test_h28_t0.ExactControlTests.test_singular_gaussian_rejected) ... ok
+test_trivial_encoders_rejected (test_h28_t0.ExactControlTests.test_trivial_encoders_rejected) ... ok
+test_weak_probe_false_zero_exposed (test_h28_t0.ExactControlTests.test_weak_probe_false_zero_exposed) ... ok
+test_classification_ladder (test_j0_library_quality.J0Tests.test_classification_ladder) ... ok
+test_independent_spearman_matches_scipy_with_ties (test_j0_library_quality.J0Tests.test_independent_spearman_matches_scipy_with_ties) ... ok
+test_ari (test_j1_search_loop.J1Tests.test_ari) ... ok
+test_classification (test_j1_search_loop.J1Tests.test_classification) ... ok
+test_loop_with_hook_off_is_bitwise_offline_cell (test_j1_search_loop.J1Tests.test_loop_with_hook_off_is_bitwise_offline_cell) ... ok
+test_sham_is_a_permutation_of_the_same_routes (test_j1_search_loop.J1Tests.test_sham_is_a_permutation_of_the_same_routes) ... ok
+test_classification_and_transfer_guards (test_j1c_curriculum.J1cTests.test_classification_and_transfer_guards) ... ok
+test_stage3_loop_matches_offline_cell_learned_routes (test_j1c_curriculum.J1cTests.test_stage3_loop_matches_offline_cell_learned_routes) ... ok
+test_stage_setup_lengths_tasks_and_disjoint_ids (test_j1c_curriculum.J1cTests.test_stage_setup_lengths_tasks_and_disjoint_ids) ... ok
+test_classification_ladder_and_guards (test_j1cr_replication.J1cRTests.test_classification_ladder_and_guards) ... ok
+test_non_staged_budget_equals_the_staged_total (test_j1cr_replication.J1cRTests.test_non_staged_budget_equals_the_staged_total) ... ok
+test_second_initialization_reaches_the_model (test_j1cr_replication.J1cRTests.test_second_initialization_reaches_the_model) ... ok
+test_classification_ladder (test_j2a_staged_library.J2ATests.test_classification_ladder) ... ok
+test_harness_guards (test_j2a_staged_library.J2ATests.test_harness_guards) ... ok
+test_held_out_programs_are_unseen_distinct_and_reproducible (test_j2a_staged_library.J2ATests.test_held_out_programs_are_unseen_distinct_and_reproducible) ... ok
+test_held_out_targets_follow_the_teacher_program (test_j2a_staged_library.J2ATests.test_held_out_targets_follow_the_teacher_program) ... ok
+test_independent_scorer_rejects_changed_report (test_l0d_ambiguity_gate.AmbiguityGateTests.test_independent_scorer_rejects_changed_report) ... ok
+test_summary_preserves_favorable_and_unfavorable_differences (test_l0d_ambiguity_gate.AmbiguityGateTests.test_summary_preserves_favorable_and_unfavorable_differences) ... ok
+test_validate_rejects_missing_and_inconsistent_observations (test_l0d_ambiguity_gate.AmbiguityGateTests.test_validate_rejects_missing_and_inconsistent_observations) ... ok
+test_depth_four_terminal_tensor_shape_and_route_index (test_l0d_depth4_execution_gate.Depth4Tests.test_depth_four_terminal_tensor_shape_and_route_index) ... ok
+test_chunked_route_losses_match_complete_depth_three_vector (test_l0d_depth5_memory_gate.Depth5MemoryTests.test_chunked_route_losses_match_complete_depth_three_vector) ... ok
+test_expected_block_count_and_lower_bound (test_l0d_depth5_memory_gate.Depth5MemoryTests.test_expected_block_count_and_lower_bound) ... ok
+test_ambiguity_and_mapping_are_diagnostics_not_gates (test_l0d_preflight.L0DPreflightTests.test_ambiguity_and_mapping_are_diagnostics_not_gates) ... ok
+test_independent_scorer_rejects_wrong_aggregate_and_failed_exit (test_l0d_preflight.L0DPreflightTests.test_independent_scorer_rejects_wrong_aggregate_and_failed_exit) ... ok
+test_memory_lower_bound_includes_examples_and_dimensions (test_l0d_preflight.L0DPreflightTests.test_memory_lower_bound_includes_examples_and_dimensions) ... ok
+test_negative_gates_and_missing_observations (test_l0d_preflight.L0DPreflightTests.test_negative_gates_and_missing_observations) ... ok
+test_resume_refuses_corrupt_or_incomplete_cells (test_l0d_preflight.L0DPreflightTests.test_resume_refuses_corrupt_or_incomplete_cells) ... ok
+test_resume_reuses_cell_bytes_and_rebuilds_aggregate (test_l0d_preflight.L0DPreflightTests.test_resume_reuses_cell_bytes_and_rebuilds_aggregate) ... ok
+test_variable_forward_and_gradients_at_new_depths (test_l0d_preflight.L0DPreflightTests.test_variable_forward_and_gradients_at_new_depths) ... ok
+test_batch_eight_splits_evenly_at_one_to_one_replay (test_learned_models.LearnedModelTests.test_batch_eight_splits_evenly_at_one_to_one_replay) ... ok
+test_continuous_basis_codes_receive_gradients (test_learned_models.LearnedModelTests.test_continuous_basis_codes_receive_gradients) ... ok
+test_continuous_identity_slot_adds_code_capacity_not_shared_weights (test_learned_models.LearnedModelTests.test_continuous_identity_slot_adds_code_capacity_not_shared_weights) ... ok
+test_dense_uses_identically_initialized_task_codes (test_learned_models.LearnedModelTests.test_dense_uses_identically_initialized_task_codes) ... ok
+test_discrete_library_trains_soft_and_evaluates_hard (test_learned_models.LearnedModelTests.test_discrete_library_trains_soft_and_evaluates_hard) ... ok
+test_hypernetwork_matches_task_state_budget_and_receives_code_gradients (test_learned_models.LearnedModelTests.test_hypernetwork_matches_task_state_budget_and_receives_code_gradients) ... ok
+test_hypernetwork_zero_code_generates_shared_base_operator (test_learned_models.LearnedModelTests.test_hypernetwork_zero_code_generates_shared_base_operator) ... ok
+test_presence_gated_library_penalizes_and_excludes_inactive_slots (test_learned_models.LearnedModelTests.test_presence_gated_library_penalizes_and_excludes_inactive_slots) ... ok
+test_rotated_library_maps_are_orthogonal_trainable_and_cover_both_components (test_learned_models.LearnedModelTests.test_rotated_library_maps_are_orthogonal_trainable_and_cover_both_components) ... ok
+test_shared_parent_residual_is_identical_and_near_zero_at_task_start (test_learned_models.LearnedModelTests.test_shared_parent_residual_is_identical_and_near_zero_at_task_start) ... ok
+test_shared_parent_residual_penalty_and_predictions_backpropagate (test_learned_models.LearnedModelTests.test_shared_parent_residual_penalty_and_predictions_backpropagate) ... ok
+test_split_replay_rng_keeps_buffer_construction_independent_of_sampling (test_learned_models.LearnedModelTests.test_split_replay_rng_keeps_buffer_construction_independent_of_sampling) ... ok
+test_true_route_operator_diagnostic_does_not_require_future_task_codes (test_learned_models.LearnedModelTests.test_true_route_operator_diagnostic_does_not_require_future_task_codes) ... ok
+test_variable_task_batches_preserve_shape (test_learned_models.LearnedModelTests.test_variable_task_batches_preserve_shape) ... ok
+test_distinct_abstractions_are_both_kept (test_lifecycle_learner.LifecycleOperatorTest.test_distinct_abstractions_are_both_kept) ... ok
+test_every_edit_is_recorded (test_lifecycle_learner.LifecycleOperatorTest.test_every_edit_is_recorded) ... ok
+test_grace_period_protects_newborns (test_lifecycle_learner.LifecycleOperatorTest.test_grace_period_protects_newborns) ... ok
+test_load_bearing_abstractions_are_never_stranded (test_lifecycle_learner.LifecycleOperatorTest.test_load_bearing_abstractions_are_never_stranded) ... ok
+test_redundant_abstraction_is_rehomed_and_retired (test_lifecycle_learner.LifecycleOperatorTest.test_redundant_abstraction_is_rehomed_and_retired) ... ok
+test_retirement_leaves_the_final_description (test_lifecycle_learner.LifecycleOperatorTest.test_retirement_leaves_the_final_description) ... ok
+test_abstractions_never_train_so_p2_equals_p1 (test_lifecycle_learner.PromotionSnapshotTest.test_abstractions_never_train_so_p2_equals_p1) ... ok
+test_snapshot_records_members_and_the_born_abstraction (test_lifecycle_learner.PromotionSnapshotTest.test_snapshot_records_members_and_the_born_abstraction) ... ok
+test_null_edit_is_never_within_tolerance (test_lifecycle_learner.ToleranceScalingTest.test_null_edit_is_never_within_tolerance)
+Dropping an abstraction costs exactly its own contribution. ... ok
+test_weak_but_distinct_abstractions_are_not_consolidated (test_lifecycle_learner.ToleranceScalingTest.test_weak_but_distinct_abstractions_are_not_consolidated) ... ok
+test_constant_halting_control (test_loop_gated.LoopLearnerTests.test_constant_halting_control) ... ok
+test_depth2_body (test_loop_gated.LoopLearnerTests.test_depth2_body)
+body_depth=2: a depth-2 loop task's body is its whole two-step route; evaluation equals iterating the ... ok
+test_detach_halt_input (test_loop_gated.LoopLearnerTests.test_detach_halt_input)
+Detached predicate input: same evaluation; in training the halting still learns but the library gradient ... ok
+test_eval_semantics_and_train_limits (test_loop_gated.LoopLearnerTests.test_eval_semantics_and_train_limits) ... ok
+test_halt_init_starts_at_one_step (test_loop_gated.LoopLearnerTests.test_halt_init_starts_at_one_step)
+halt_init=c: per-step biases start at [+c, -c, ...]; at c = 60 a fresh candidate is the single route in ... ok
+test_step_bias_nests_count_and_decay_group (test_loop_gated.LoopLearnerTests.test_step_bias_nests_count_and_decay_group)
+step_bias: h = 0 with biases [+, -, ...] is the single route (count 1) in evaluation and nearly so in ... ok
+test_stream (test_loop_gated.LoopLearnerTests.test_stream) ... ok
+test_switch_is_parent (test_loop_gated.LoopLearnerTests.test_switch_is_parent) ... ok
+test_agrees_with_runner (test_m2_motif_cycle.ScorerTest.test_agrees_with_runner) ... ok
+test_refuses_incomplete_and_wrong_constants (test_m2_motif_cycle.ScorerTest.test_refuses_incomplete_and_wrong_constants) ... ok
+test_refuses_short_branch (test_m2_motif_cycle.ScorerTest.test_refuses_short_branch) ... ok
+test_discrimination_runs (test_m2_motif_cycle.SummarizeTest.test_discrimination_runs) ... ok
+test_eight_of_nine (test_m2_motif_cycle.SummarizeTest.test_eight_of_nine) ... ok
+test_labels (test_m2_motif_cycle.SummarizeTest.test_labels) ... ok
+test_solved_bar_is_strict (test_m2_motif_cycle.SummarizeTest.test_solved_bar_is_strict) ... ok
+test_fit_slot_on_frozen_parameters (test_m3_fork_cycle.ForkTest.test_fit_slot_on_frozen_parameters) ... ok
+test_op_apply_matches_frozen_library (test_m3_fork_cycle.ForkTest.test_op_apply_matches_frozen_library) ... ok
+test_agrees_with_runner (test_m3_fork_cycle.ScorerTest.test_agrees_with_runner) ... ok
+test_refuses (test_m3_fork_cycle.ScorerTest.test_refuses) ... ok
+test_discrimination_runs (test_m3_fork_cycle.SummarizeTest.test_discrimination_runs) ... ok
+test_harm_and_rescue_counts (test_m3_fork_cycle.SummarizeTest.test_harm_and_rescue_counts) ... ok
+test_labels (test_m3_fork_cycle.SummarizeTest.test_labels) ... ok
+test_sealed_band_and_m3_construction (test_m4_sealed_motif_cycle.ProtocolTest.test_sealed_band_and_m3_construction) ... ok
+test_agrees_with_runner_on_every_scenario (test_m4_sealed_motif_cycle.ScorerTest.test_agrees_with_runner_on_every_scenario) ... ok
+test_formation_and_harm_stops (test_m4_sealed_motif_cycle.ScorerTest.test_formation_and_harm_stops) ... ok
+test_primary_futility_stop_cannot_be_positive (test_m4_sealed_motif_cycle.ScorerTest.test_primary_futility_stop_cannot_be_positive) ... ok
+test_refuses_incomplete_without_stop (test_m4_sealed_motif_cycle.ScorerTest.test_refuses_incomplete_without_stop) ... ok
+test_refuses_wrong_constants_and_false_anchor_stop (test_m4_sealed_motif_cycle.ScorerTest.test_refuses_wrong_constants_and_false_anchor_stop) ... ok
+test_anchor_comparison_excludes_only_timing (test_m4_sealed_motif_cycle.SummaryTest.test_anchor_comparison_excludes_only_timing) ... ok
+test_discrimination_runs_actual_rule (test_m4_sealed_motif_cycle.SummaryTest.test_discrimination_runs_actual_rule) ... ok
+test_positive_requires_all_thirty (test_m4_sealed_motif_cycle.SummaryTest.test_positive_requires_all_thirty) ... ok
+test_registered_labels (test_m4_sealed_motif_cycle.SummaryTest.test_registered_labels) ... ok
+test_family_assignment_is_contiguous_after_the_onset (test_meta_world.MetaFamilyGeneratorTest.test_family_assignment_is_contiguous_after_the_onset) ... ok
+test_hidden_features_are_shared_across_families (test_meta_world.MetaFamilyGeneratorTest.test_hidden_features_are_shared_across_families) ... ok
+test_operator_norm_is_exactly_invariant_to_r_meta (test_meta_world.MetaFamilyGeneratorTest.test_operator_norm_is_exactly_invariant_to_r_meta) ... ok
+test_provenance_records_the_knob (test_meta_world.MetaFamilyGeneratorTest.test_provenance_records_the_knob) ... ok
+test_r_meta_one_puts_every_family_in_one_subspace (test_meta_world.MetaFamilyGeneratorTest.test_r_meta_one_puts_every_family_in_one_subspace) ... ok
+test_r_meta_zero_gives_independent_operators (test_meta_world.MetaFamilyGeneratorTest.test_r_meta_zero_gives_independent_operators) ... ok
+test_spec_validation (test_meta_world.MetaFamilyGeneratorTest.test_spec_validation) ... ok
+test_task_count_must_match_the_family_layout (test_meta_world.MetaFamilyGeneratorTest.test_task_count_must_match_the_family_layout) ... ok
+test_world_uses_the_family_operator_at_a_fixed_position (test_meta_world.MetaFamilyGeneratorTest.test_world_uses_the_family_operator_at_a_fixed_position) ... ok
+test_examples_to_criterion_and_censoring (test_metrics.MetricTests.test_examples_to_criterion_and_censoring) ... ok
+test_gaussian_nll_prefers_exact_prediction (test_metrics.MetricTests.test_gaussian_nll_prefers_exact_prediction) ... ok
+test_perfect_nmse_is_zero (test_metrics.MetricTests.test_perfect_nmse_is_zero) ... ok
+test_scratch_summary_reports_censoring_and_reverse_trend (test_metrics.MetricTests.test_scratch_summary_reports_censoring_and_reverse_trend) ... ok
+test_exact_reuse_primitive_shared_others_perturbed (test_mixed_world.MixedWorldTest.test_exact_reuse_primitive_shared_others_perturbed) ... ok
+test_novel_task_library_uses_profile (test_mixed_world.MixedWorldTest.test_novel_task_library_uses_profile) ... ok
+test_per_primitive_recurrence_orders_with_profile (test_mixed_world.MixedWorldTest.test_per_primitive_recurrence_orders_with_profile) ... ok
+test_uniform_profile_reproduces_homogeneous_world (test_mixed_world.MixedWorldTest.test_uniform_profile_reproduces_homogeneous_world) ... ok
+test_usage_gate_returns_bounded_correlations (test_mixed_world.MixedWorldTest.test_usage_gate_returns_bounded_correlations) ... ok
+test_constant_assignment_scores_zero_not_one (test_n1_anchor_difficulty_gate.ARIComparabilityTests.test_constant_assignment_scores_zero_not_one)
+Every task routed to one slot is no clustering at all. ... ok
+test_perfect_agreement_is_one (test_n1_anchor_difficulty_gate.ARIComparabilityTests.test_perfect_agreement_is_one) ... ok
+test_random_assignment_is_near_zero_at_both_depths (test_n1_anchor_difficulty_gate.ARIComparabilityTests.test_random_assignment_is_near_zero_at_both_depths)
+The whole point: 12 routes and 1,728 routes must score the same at chance. ... ok
+test_relabelling_does_not_change_ari (test_n1_anchor_difficulty_gate.ARIComparabilityTests.test_relabelling_does_not_change_ari)
+Slot indices and primitive indices live in different spaces. ... ok
+test_rule_requires_every_world (test_n1_anchor_difficulty_gate.GateRuleTests.test_rule_requires_every_world)
+One world clustering more at depth 3 must fail the premise. ... ok
+test_selected_slots_returns_one_slot_per_step (test_n1_anchor_difficulty_gate.GateRuleTests.test_selected_slots_returns_one_slot_per_step) ... ok
+test_budget_is_the_registered_invariant (test_n1_anchor_supply.ConstructionTests.test_budget_is_the_registered_invariant) ... ok
+test_every_arm_is_scored_on_the_same_canonical_tasks (test_n1_anchor_supply.ConstructionTests.test_every_arm_is_scored_on_the_same_canonical_tasks) ... ok
+test_interleaved_and_sham_are_pool_matched (test_n1_anchor_supply.ConstructionTests.test_interleaved_and_sham_are_pool_matched) ... ok
+test_interleaved_carries_the_anchors_and_sham_does_not (test_n1_anchor_supply.ConstructionTests.test_interleaved_carries_the_anchors_and_sham_does_not) ... ok
+test_none_is_the_published_sixty_four_task_floor (test_n1_anchor_supply.ConstructionTests.test_none_is_the_published_sixty_four_task_floor) ... ok
+test_sham_extra_programs_are_distinct_and_not_canonical (test_n1_anchor_supply.ConstructionTests.test_sham_extra_programs_are_distinct_and_not_canonical)
+124 distinct length-3 programs, none of them a canonical task. ... ok
+test_second_launch_reuses_the_completed_cell (test_n1_anchor_supply.RestartTests.test_second_launch_reuses_the_completed_cell) ... ok
+test_tampered_cell_is_refused (test_n1_anchor_supply.RestartTests.test_tampered_cell_is_refused) ... ok
+test_low_sham_is_uninterpretable_not_insufficient (test_n1_anchor_supply.TriageTests.test_low_sham_is_uninterpretable_not_insufficient)
+A ratio test whose denominator collapses gives a false negative. ... ok
+test_null_reads_insufficient (test_n1_anchor_supply.TriageTests.test_null_reads_insufficient) ... ok
+test_partial_fires_on_the_ratio (test_n1_anchor_supply.TriageTests.test_partial_fires_on_the_ratio) ... ok
+test_suffice_needs_two_of_three_worlds (test_n1_anchor_supply.TriageTests.test_suffice_needs_two_of_three_worlds) ... ok
+test_scoring_on_the_wrong_set_is_refused (test_n1_anchor_supply.ValidationTests.test_scoring_on_the_wrong_set_is_refused) ... ok
+test_sham_with_anchors_is_refused (test_n1_anchor_supply.ValidationTests.test_sham_with_anchors_is_refused) ... ok
+test_wrong_pool_size_is_refused (test_n1_anchor_supply.ValidationTests.test_wrong_pool_size_is_refused) ... ok
+test_dose_subsets_are_nested_and_in_n1_order (test_n1b_anchor_dose.ConstructionTests.test_dose_subsets_are_nested_and_in_n1_order) ... ok
+test_every_arm_holds_the_registered_pool (test_n1b_anchor_dose.ConstructionTests.test_every_arm_holds_the_registered_pool) ... ok
+test_fillers_are_length_three_and_distinct (test_n1b_anchor_dose.ConstructionTests.test_fillers_are_length_three_and_distinct) ... ok
+test_all_anchors_is_n1_interleaved (test_n1b_anchor_dose.EndpointIdentityTests.test_all_anchors_is_n1_interleaved) ... ok
+test_no_anchors_is_n1_sham (test_n1b_anchor_dose.EndpointIdentityTests.test_no_anchors_is_n1_sham) ... ok
+test_prefix_training_is_bitwise_identical_to_n1 (test_n1b_anchor_dose.EndpointIdentityTests.test_prefix_training_is_bitwise_identical_to_n1) ... ok
+test_completed_cells_are_reused_and_nothing_recomputed (test_n1b_anchor_dose.RestartTests.test_completed_cells_are_reused_and_nothing_recomputed) ... ok
+test_tampered_cell_is_refused (test_n1b_anchor_dose.RestartTests.test_tampered_cell_is_refused) ... ok
+test_near_threshold_cells_are_listed (test_n1b_anchor_dose.TriageTests.test_near_threshold_cells_are_listed) ... ok
+test_non_monotone_is_flagged_not_hidden (test_n1b_anchor_dose.TriageTests.test_non_monotone_is_flagged_not_hidden) ... ok
+test_persistence_rule_and_length_outcomes (test_n1b_anchor_dose.TriageTests.test_persistence_rule_and_length_outcomes) ... ok
+test_both_incomplete_arms_exclude_the_same_operation (test_n1c_anchor_coverage.ConstructionTests.test_both_incomplete_arms_exclude_the_same_operation) ... ok
+test_every_arm_holds_its_registered_count_and_coverage (test_n1c_anchor_coverage.ConstructionTests.test_every_arm_holds_its_registered_count_and_coverage) ... ok
+test_primary_contrast_differs_only_in_coverage (test_n1c_anchor_coverage.ConstructionTests.test_primary_contrast_differs_only_in_coverage)
+COVER6_K6 and COVER5_K6: same count, one covers the excluded op. ... ok
+test_selection_is_deterministic (test_n1c_anchor_coverage.ConstructionTests.test_selection_is_deterministic) ... ok
+test_short_prefix_trains_and_draws_match_across_arms (test_n1c_anchor_coverage.ConstructionTests.test_short_prefix_trains_and_draws_match_across_arms) ... ok
+test_zero_anchors_would_be_n1_sham (test_n1c_anchor_coverage.ConstructionTests.test_zero_anchors_would_be_n1_sham) ... ok
+test_completed_cells_are_reused (test_n1c_anchor_coverage.RestartTests.test_completed_cells_are_reused) ... ok
+test_tampered_cell_is_refused (test_n1c_anchor_coverage.RestartTests.test_tampered_cell_is_refused) ... ok
+test_every_primary_outcome_is_reachable (test_n1c_anchor_coverage.SplitAndTriageTests.test_every_primary_outcome_is_reachable) ... ok
+test_local_versus_global_split (test_n1c_anchor_coverage.SplitAndTriageTests.test_local_versus_global_split) ... ok
+test_split_partitions_the_canonical_tasks (test_n1c_anchor_coverage.SplitAndTriageTests.test_split_partitions_the_canonical_tasks) ... ok
+test_a_task_that_elicits_passes_every_check (test_necessity_gate.TestAudit.test_a_task_that_elicits_passes_every_check) ... ok
+test_audit_reports_every_failure (test_necessity_gate.TestAudit.test_audit_reports_every_failure) ... ok
+test_a_capacity_where_splitting_wins_passes (test_necessity_gate.TestCapacity.test_a_capacity_where_splitting_wins_passes) ... ok
+test_review_68_one_channel_absorbs_two_subspaces (test_necessity_gate.TestCapacity.test_review_68_one_channel_absorbs_two_subspaces)
+1x64 matched or beat 2x32; the learner ignored true orthogonal groups. ... ok
+test_direction_flag_is_not_cosmetic (test_necessity_gate.TestDifficultyBand.test_direction_flag_is_not_cosmetic)
+The same score and band read oppositely under the two directions. ... ok
+test_empty_band_is_refused (test_necessity_gate.TestDifficultyBand.test_empty_band_is_refused) ... ok
+test_in_band_passes (test_necessity_gate.TestDifficultyBand.test_in_band_passes) ... ok
+test_sg0_route_identification_is_too_easy (test_necessity_gate.TestDifficultyBand.test_sg0_route_identification_is_too_easy)
+Staged median identifiability 53.9: the runner-up is ~54x worse. ... ok
+test_the_control_arm_is_in_band_on_the_same_scale (test_necessity_gate.TestDifficultyBand.test_the_control_arm_is_in_band_on_the_same_scale)
+Control median identifiability 0.025: ambiguous, and readable. ... ok
+test_too_easy_end (test_necessity_gate.TestDifficultyBand.test_too_easy_end) ... ok
+test_unreachable_end_is_uninterpretable_not_negative (test_necessity_gate.TestDifficultyBand.test_unreachable_end_is_uninterpretable_not_negative) ... ok
+test_e6_macro_matches_the_loop (test_necessity_gate.TestImpostor.test_e6_macro_matches_the_loop)
+A trace-compressing macro is the expected impostor for a loop. ... ok
+test_no_impostor_evaluated_is_a_failure_not_a_pass (test_necessity_gate.TestImpostor.test_no_impostor_evaluated_is_a_failure_not_a_pass) ... ok
+test_target_must_beat_the_cheapest_simpler_construct (test_necessity_gate.TestImpostor.test_target_must_beat_the_cheapest_simpler_construct) ... ok
+test_v4_2_factorization_lost_to_compress_at_equal_bits (test_necessity_gate.TestImpostor.test_v4_2_factorization_lost_to_compress_at_equal_bits) ... ok
+test_a_ratio_that_looks_like_degradation_is_not_one (test_necessity_gate.TestIncumbent.test_a_ratio_that_looks_like_degradation_is_not_one)
+The same 3.3x cost growth passes when the axis grows only 10x. ... ok
+test_e5_1_search_does_not_degrade (test_necessity_gate.TestIncumbent.test_e5_1_search_does_not_degrade)
+Space grew 3.58e7-fold; route-optimization seconds grew 3.30-fold. ... ok
+test_exhaustive_enumeration_scales_with_the_space (test_necessity_gate.TestIncumbent.test_exhaustive_enumeration_scales_with_the_space)
+ENUM/OPT seconds went 0.04x, 0.42x, 4.66x: enumeration does degrade. ... ok
+test_mismatched_series_are_refused (test_necessity_gate.TestIncumbent.test_mismatched_series_are_refused) ... ok
+test_a_costly_refusal_passes (test_necessity_gate.TestRefusalCost.test_a_costly_refusal_passes) ... ok
+test_a_free_refusal_fails (test_necessity_gate.TestRefusalCost.test_a_free_refusal_fails) ... ok
+test_h48b_the_denied_learner_beat_the_oracle (test_necessity_gate.TestRefusalCost.test_h48b_the_denied_learner_beat_the_oracle)
+Review 68: label-free learner ~500 nats BETTER than the told oracle. ... ok
+test_scale_is_the_contribution_not_the_total (test_necessity_gate.TestRefusalCost.test_scale_is_the_contribution_not_the_total)
+V4.1 divided by total output variance while the object contributed ~0.2%. ... ok
+test_labels_partition_and_agree (test_o10_rw_sleep.O10Tests.test_labels_partition_and_agree) ... ok
+test_summary_nan_counts_as_broken (test_o10_rw_sleep.O10Tests.test_summary_nan_counts_as_broken) ... ok
+test_target_is_o9_failures (test_o10_rw_sleep.O10Tests.test_target_is_o9_failures) ... ok
+test_cells_and_constants (test_o11_sealed_instream_sleep.O11Tests.test_cells_and_constants) ... ok
+test_labels_agree (test_o11_sealed_instream_sleep.O11Tests.test_labels_agree) ... ok
+test_summary (test_o11_sealed_instream_sleep.O11Tests.test_summary) ... ok
+test_plan_sets_depth_through_the_argumentless_begin_task (test_o1_online_anchor.LearnerTests.test_plan_sets_depth_through_the_argumentless_begin_task) ... ok
+test_planned_learner_matches_the_fast_learner_at_init (test_o1_online_anchor.LearnerTests.test_planned_learner_matches_the_fast_learner_at_init) ... ok
+test_completed_cells_are_reused (test_o1_online_anchor.RestartTests.test_completed_cells_are_reused) ... ok
+test_tampered_cell_is_refused (test_o1_online_anchor.RestartTests.test_tampered_cell_is_refused) ... ok
+test_shuffled_is_the_staged_multiset_in_another_order (test_o1_online_anchor.StreamTests.test_shuffled_is_the_staged_multiset_in_another_order) ... ok
+test_stream_is_deterministic (test_o1_online_anchor.StreamTests.test_stream_is_deterministic) ... ok
+test_streams_hold_the_registered_tasks (test_o1_online_anchor.StreamTests.test_streams_hold_the_registered_tasks) ... ok
+test_streams_interleave_rather_than_stage (test_o1_online_anchor.StreamTests.test_streams_interleave_rather_than_stage) ... ok
+test_decision (test_o1_online_anchor.ValidationAndSummaryTests.test_decision) ... ok
+test_route_length_mismatch_is_refused (test_o1_online_anchor.ValidationAndSummaryTests.test_route_length_mismatch_is_refused) ... ok
+test_wrong_scored_set_is_refused (test_o1_online_anchor.ValidationAndSummaryTests.test_wrong_scored_set_is_refused) ... ok
+test_floor_clause (test_o2_online_reliability.DecisionTests.test_floor_clause) ... ok
+test_labels_partition_and_agree_with_scorer (test_o2_online_reliability.DecisionTests.test_labels_partition_and_agree_with_scorer) ... ok
+test_non_finite_counts_as_not_passing (test_o2_online_reliability.DecisionTests.test_non_finite_counts_as_not_passing) ... ok
+test_summary (test_o2_online_reliability.DecisionTests.test_summary) ... ok
+test_completed_cells_are_reused (test_o2_online_reliability.RestartTests.test_completed_cells_are_reused) ... ok
+test_launch_refuses_without_gates (test_o2_online_reliability.RestartTests.test_launch_refuses_without_gates) ... ok
+test_tampered_cell_is_refused (test_o2_online_reliability.RestartTests.test_tampered_cell_is_refused) ... ok
+test_lean_changes_only_diagnostics (test_o2_online_reliability.SeedAndCellTests.test_lean_changes_only_diagnostics) ... ok
+test_registered_cells (test_o2_online_reliability.SeedAndCellTests.test_registered_cells) ... ok
+test_replay_seeds (test_o2_online_reliability.SeedAndCellTests.test_replay_seeds) ... ok
+test_every_registered_single_lifetime_stream_interleaves (test_o2_online_reliability.StreamTests.test_every_registered_single_lifetime_stream_interleaves) ... ok
+test_stream_zero_is_o1_bitwise (test_o2_online_reliability.StreamTests.test_stream_zero_is_o1_bitwise) ... ok
+test_streams_reorder_the_same_multiset (test_o2_online_reliability.StreamTests.test_streams_reorder_the_same_multiset) ... ok
+test_refusals (test_o2_online_reliability.ValidationTests.test_refusals) ... ok
+test_valid_record_passes (test_o2_online_reliability.ValidationTests.test_valid_record_passes) ... ok
+test_cells (test_o2c_consolidation.O2CTests.test_cells) ... ok
+test_labels_partition_and_agree (test_o2c_consolidation.O2CTests.test_labels_partition_and_agree) ... ok
+test_reconstruction_is_deterministic_and_sized (test_o2c_consolidation.O2CTests.test_reconstruction_is_deterministic_and_sized) ... ok
+test_replay_seed_matches_lifetime_default (test_o2c_consolidation.O2CTests.test_replay_seed_matches_lifetime_default) ... ok
+test_cells (test_o2d_sleep_memory.O2DTests.test_cells) ... ok
+test_labels_partition_and_agree (test_o2d_sleep_memory.O2DTests.test_labels_partition_and_agree) ... ok
+test_reservoir_sizes_and_nesting_free_selection (test_o2d_sleep_memory.O2DTests.test_reservoir_sizes_and_nesting_free_selection) ... ok
+test_cells (test_o2e_sleep_protocols.O2ETests.test_cells) ... ok
+test_labels_agree (test_o2e_sleep_protocols.O2ETests.test_labels_agree) ... ok
+test_staged_terminal_reloads_exactly (test_o2e_sleep_protocols.O2ETests.test_staged_terminal_reloads_exactly) ... C:\Users\Patrick\Downloads\llm\tests\test_o2e_sleep_protocols.py:21: ResourceWarning: unclosed file <_io.TextIOWrapper name='reports/o2_online_reliability.json' mode='r' encoding='cp1252'>
+  report = json.load(open('reports/o2_online_reliability.json'))['cells']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ERROR
+test_labels_agree_and_partition (test_o2g_stage3_collapse.O2GTests.test_labels_agree_and_partition) ... ok
+test_registered_collapsed_cells (test_o2g_stage3_collapse.O2GTests.test_registered_collapsed_cells) ... ok
+test_rerun_seeds_distinct (test_o2g_stage3_collapse.O2GTests.test_rerun_seeds_distinct) ... ok
+test_stage2_reloads_strictly (test_o2g_stage3_collapse.O2GTests.test_stage2_reloads_strictly) ... ERROR
+test_cells (test_o3_online_sleep.O3Tests.test_cells) ... ok
+test_contrast_rule_and_agreement (test_o3_online_sleep.O3Tests.test_contrast_rule_and_agreement) ... ok
+test_labels_agree (test_o3_online_sleep.O3Tests.test_labels_agree) ... ok
+test_nonfinite_r (test_o3_online_sleep.O3Tests.test_nonfinite_r) ... ok
+test_schedule_is_exact (test_o3_online_sleep.O3Tests.test_schedule_is_exact) ... ok
+test_summary_floor (test_o3_online_sleep.O3Tests.test_summary_floor) ... ok
+test_extra_updates_enforced (test_o3_online_sleep.ValidateTests.test_extra_updates_enforced) ... ok
+test_shuffled_anchor_still_enforced (test_o3_online_sleep.ValidateTests.test_shuffled_anchor_still_enforced) ... ok
+test_v1_failure_is_now_valid_for_interleaved (test_o3_online_sleep.ValidateTests.test_v1_failure_is_now_valid_for_interleaved) ... ok
+test_cells_and_sealed_worlds (test_o4_sealed_confirmation.O4Tests.test_cells_and_sealed_worlds) ... ok
+test_label_boundary_and_agreement (test_o4_sealed_confirmation.O4Tests.test_label_boundary_and_agreement) ... ok
+test_cells (test_o5_reroute_sleep.O5Tests.test_cells) ... ok
+test_enumeration_matches_brute_force_at_every_depth (test_o5_reroute_sleep.O5Tests.test_enumeration_matches_brute_force_at_every_depth) ... ERROR
+test_labels_partition_and_agree (test_o5_reroute_sleep.O5Tests.test_labels_partition_and_agree) ... ok
+test_reroute_changes_code_to_searched_route (test_o5_reroute_sleep.O5Tests.test_reroute_changes_code_to_searched_route) ... ERROR
+test_attribution_counts_strict_improvement_and_nan (test_o6_sealed_reroute.O6Tests.test_attribution_counts_strict_improvement_and_nan) ... ok
+test_cells_and_sealed_worlds (test_o6_sealed_reroute.O6Tests.test_cells_and_sealed_worlds) ... ok
+test_dependent_order_and_validate (test_o6_sealed_reroute.O6Tests.test_dependent_order_and_validate) ... ok
+test_primary_boundary_uses_reroute_arm (test_o6_sealed_reroute.O6Tests.test_primary_boundary_uses_reroute_arm) ... ok
+test_cells_match_scorer_and_plan (test_o7_gradient_reroute.O7Tests.test_cells_match_scorer_and_plan) ... ok
+test_labels_partition_and_agree (test_o7_gradient_reroute.O7Tests.test_labels_partition_and_agree) ... ok
+test_safe_chooser_never_worse_on_support (test_o7_gradient_reroute.O7Tests.test_safe_chooser_never_worse_on_support) ... ERROR
+test_summary_counts_nan_as_failing (test_o7_gradient_reroute.O7Tests.test_summary_counts_nan_as_failing) ... ok
+test_cells_and_constants_match_plan (test_o8_instream_reroute.O8Tests.test_cells_and_constants_match_plan) ... ok
+test_labels_partition_and_agree_with_scorer (test_o8_instream_reroute.O8Tests.test_labels_partition_and_agree_with_scorer) ... ok
+test_rerouter_reservoir_matches_o2d_and_swap_takes (test_o8_instream_reroute.O8Tests.test_rerouter_reservoir_matches_o2d_and_swap_takes)
+On a saved terminal: the hook's reservoir is o2d's draw, re-routing earlier tasks installs the ... ERROR
+test_summary_counts_nan_as_failing_and_never_better (test_o8_instream_reroute.O8Tests.test_summary_counts_nan_as_failing_and_never_better) ... ok
+test_validate_rejects_broken_constructions (test_o8_instream_reroute.O8Tests.test_validate_rejects_broken_constructions) ... ok
+test_cells_and_constants_match_plan (test_o9_sealed_online.O9Tests.test_cells_and_constants_match_plan) ... ok
+test_labels_partition_and_agree_with_scorer (test_o9_sealed_online.O9Tests.test_labels_partition_and_agree_with_scorer) ... ok
+test_summary_rules_and_nan (test_o9_sealed_online.O9Tests.test_summary_rules_and_nan) ... ok
+test_forward_shapes_and_parameter_count (test_oracle.OracleModelTests.test_forward_shapes_and_parameter_count) ... ok
+test_variable_route_batch_backpropagates (test_oracle.OracleModelTests.test_variable_route_batch_backpropagates) ... ok
+test_validation_rejects_incomplete_worlds (test_plot_checkpoint_replication.PlotCheckpointReplicationTests.test_validation_rejects_incomplete_worlds) ... ok
+test_requires_eight_bins_and_ten_worlds (test_plot_forward_transfer.PlotForwardTransferTests.test_requires_eight_bins_and_ten_worlds) ... ok
+test_validation_requires_all_development_worlds (test_plot_operator_checkpoints.PlotOperatorCheckpointsTests.test_validation_requires_all_development_worlds) ... ok
+test_requires_one_record_per_world_and_condition (test_plot_robustness.PlotRobustnessTests.test_requires_one_record_per_world_and_condition) ... ok
+test_requires_all_development_worlds (test_plot_structural_controls.PlotStructuralControlsTests.test_requires_all_development_worlds) ... ok
+test_callback_failure_stops_dispatch (test_pool.PoolBudgetTests.test_callback_failure_stops_dispatch) ... ok
+test_cap_is_memory_bound_then_core_bound (test_pool.PoolBudgetTests.test_cap_is_memory_bound_then_core_bound) ... ok
+test_dispatch_is_checked_against_live_free_memory (test_pool.PoolBudgetTests.test_dispatch_is_checked_against_live_free_memory) ... ok
+test_empty_resume_has_no_workers_and_no_memory_requirement (test_pool.PoolBudgetTests.test_empty_resume_has_no_workers_and_no_memory_requirement) ... ok
+test_failed_cell_fails_the_batch (test_pool.PoolBudgetTests.test_failed_cell_fails_the_batch) ... ok
+test_hard_cap_and_measured_rss_required (test_pool.PoolBudgetTests.test_hard_cap_and_measured_rss_required) ... ok
+test_no_room_refuses_to_start (test_pool.PoolBudgetTests.test_no_room_refuses_to_start) ... ok
+test_success_is_delivered_before_later_failure (test_pool.PoolBudgetTests.test_success_is_delivered_before_later_failure) ... ok
+test_compose_teacher_is_sequential_application (test_probe_compositional_closure.CompositionalClosureHelpers.test_compose_teacher_is_sequential_application) ... ok
+test_saturation_fraction (test_probe_compositional_closure.CompositionalClosureHelpers.test_saturation_fraction) ... ok
+test_world_config_still_caps_tasks_at_program_count (test_probe_compositional_closure.CompositionalClosureHelpers.test_world_config_still_caps_tasks_at_program_count) ... ok
+test_crossing_interpolates (test_probe_compositional_closure.CrossingHelper.test_crossing_interpolates) ... ok
+test_no_crossing_when_always_negative (test_probe_compositional_closure.CrossingHelper.test_no_crossing_when_always_negative) ... ok
+test_behavior_is_preserved_within_epsilon (test_promoting_learner.PromotingLearnerTest.test_behavior_is_preserved_within_epsilon) ... ok
+test_ledger_records_refusals_too (test_promoting_learner.PromotingLearnerTest.test_ledger_records_refusals_too) ... ok
+test_migration_signature (test_promoting_learner.PromotingLearnerTest.test_migration_signature) ... ok
+test_promotes_a_planted_family_and_excludes_strangers (test_promoting_learner.PromotingLearnerTest.test_promotes_a_planted_family_and_excludes_strangers) ... ok
+test_promotion_survives_a_deep_copy (test_promoting_learner.PromotingLearnerTest.test_promotion_survives_a_deep_copy) ... ok
+test_refuses_when_there_is_no_recurring_structure (test_promoting_learner.PromotingLearnerTest.test_refuses_when_there_is_no_recurring_structure) ... ok
+test_default_inner_optimizer_is_adam (test_prospective_learner.InnerAdaptationTest.test_default_inner_optimizer_is_adam) ... ok
+test_inner_loop_materially_reduces_support_loss (test_prospective_learner.InnerAdaptationTest.test_inner_loop_materially_reduces_support_loss) ... ok
+test_more_adaptation_lowers_the_charged_cost (test_prospective_learner.NestedObjectiveNonVacuityTest.test_more_adaptation_lowers_the_charged_cost) ... ok
+test_zero_step_and_full_step_objectives_differ (test_prospective_learner.NestedObjectiveNonVacuityTest.test_zero_step_and_full_step_objectives_differ) ... ok
+test_adaptation_reduces_support_loss (test_prospective_learner.ProspectivePenaltyTest.test_adaptation_reduces_support_loss) ... ok
+test_existing_task_state_is_restored (test_prospective_learner.ProspectivePenaltyTest.test_existing_task_state_is_restored) ... ok
+test_gradient_reaches_the_shared_representation (test_prospective_learner.ProspectivePenaltyTest.test_gradient_reaches_the_shared_representation) ... ok
+test_penalty_is_finite_and_positive (test_prospective_learner.ProspectivePenaltyTest.test_penalty_is_finite_and_positive) ... ok
+test_the_sibling_leaves_no_trace (test_prospective_learner.ProspectivePenaltyTest.test_the_sibling_leaves_no_trace) ... ok
+test_hash_treats_yaml_list_and_python_tuple_equally (test_provenance.ProvenanceTests.test_hash_treats_yaml_list_and_python_tuple_equally) ... ok
+test_validation_accepts_numerically_equal_int_and_float (test_provenance.ProvenanceTests.test_validation_accepts_numerically_equal_int_and_float) ... ok
+test_validation_backfills_legacy_fingerprint (test_provenance.ProvenanceTests.test_validation_backfills_legacy_fingerprint) ... ok
+test_validation_rejects_architecture_mismatch (test_provenance.ProvenanceTests.test_validation_rejects_architecture_mismatch) ... ok
+test_frozen_matrices_alpha_learns_but_directions_do_not (test_pslot_learner.FreezeMatricesTests.test_frozen_matrices_alpha_learns_but_directions_do_not) ... ok
+test_second_slot_argument_changes_output_and_gets_gradient (test_pslot_learner.MultiSlotTests.test_second_slot_argument_changes_output_and_gets_gradient) ... ok
+test_two_slots_at_zero_alpha_equal_ordinary_and_single_slot_layout_unchanged (test_pslot_learner.MultiSlotTests.test_two_slots_at_zero_alpha_equal_ordinary_and_single_slot_layout_unchanged) ... ok
+test_alpha_changes_output_and_gradients_flow_at_zero (test_pslot_learner.PSlotTests.test_alpha_changes_output_and_gradients_flow_at_zero) ... ok
+test_counts_and_forget (test_pslot_learner.PSlotTests.test_counts_and_forget) ... ok
+test_frozen_args_is_bitwise_the_ordinary_learner (test_pslot_learner.PSlotTests.test_frozen_args_is_bitwise_the_ordinary_learner) ... ok
+test_state_dict_round_trip_exact_and_guard_can_fail (test_pslot_learner.PSlotTests.test_state_dict_round_trip_exact_and_guard_can_fail) ... ok
+test_mask_moves_all_parameterized_mass_and_keeps_plain_mass (test_pslot_learner.RoutePolicyTests.test_mask_moves_all_parameterized_mass_and_keeps_plain_mass) ... ok
+test_policies_off_are_bitwise_plain_softmax (test_pslot_learner.RoutePolicyTests.test_policies_off_are_bitwise_plain_softmax) ... ok
+test_temperature_sharpens_conditional_only (test_pslot_learner.RoutePolicyTests.test_temperature_sharpens_conditional_only) ... ok
+test_builds_and_accounts_for_hypernetwork_artifact (test_quantization.QuantizationTests.test_builds_and_accounts_for_hypernetwork_artifact) ... ok
+test_symmetric_quantization_is_bounded_and_preserves_zero (test_quantization.QuantizationTests.test_symmetric_quantization_is_bounded_and_preserves_zero) ... ok
+test_decision_ladder_prefers_role_conditioned_rung (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_decision_ladder_prefers_role_conditioned_rung) ... ok
+test_feature_arms_are_label_blind (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_feature_arms_are_label_blind) ... ok
+test_independent_scorer_recomputes_confusion (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_independent_scorer_recomputes_confusion) ... ok
+test_position_permutation_preserves_each_position_multiset (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_position_permutation_preserves_each_position_multiset) ... ok
+test_recursive_finite_check_rejects_nan (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_recursive_finite_check_rejects_nan) ... ok
+test_registered_synthetic_controls (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_registered_synthetic_controls) ... ok
+test_ridge_recovers_linearly_separable_classes (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_ridge_recovers_linearly_separable_classes) ... ok
+test_ridge_with_all_classes (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_ridge_with_all_classes) ... ok
+test_role_vector_boundaries_and_depth_one (test_rf0a_semantic_recoverability.RF0aSemanticRecoverabilityTests.test_role_vector_boundaries_and_depth_one) ... ok
+test_decision_ladder_detects_full_ceiling (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_decision_ladder_detects_full_ceiling) ... ok
+test_decision_ladder_detects_horizon (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_decision_ladder_detects_horizon) ... ok
+test_empty_occurrences_builds_only_declared_route_fields (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_empty_occurrences_builds_only_declared_route_fields) ... ok
+test_independent_scorer_recomputes_joint_rates (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_independent_scorer_recomputes_joint_rates) ... ok
+test_joint_score_is_not_mean_position_accuracy (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_joint_score_is_not_mean_position_accuracy) ... ok
+test_phi_reports_degenerate_binary_vector_as_null (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_phi_reports_degenerate_binary_vector_as_null) ... ok
+test_synthetic_controls_pass (test_rf0b_semantic_motif.RF0bSemanticMotifTests.test_synthetic_controls_pass) ... ok
+test_comparability_label_never_calls_a_failed_gate_learnable (test_rotated_g5r.TestRotatedG5R.test_comparability_label_never_calls_a_failed_gate_learnable) ... ok
+test_tiny_lifetime_persists_reloads_and_resumes_matched_learner (test_rotated_g5r.TestRotatedG5R.test_tiny_lifetime_persists_reloads_and_resumes_matched_learner) ... ok
+test_assignment_is_unique_and_matches_determinant_component (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_assignment_is_unique_and_matches_determinant_component) ... ok
+test_constructive_householder_decomposition_covers_both_components (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_constructive_householder_decomposition_covers_both_components) ... ok
+test_lbfgs_objective_has_no_unregistered_penalty (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_lbfgs_objective_has_no_unregistered_penalty) ... ok
+test_projected_arm_starts_identically_and_retracts (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_projected_arm_starts_identically_and_retracts) ... ok
+test_short_stage_b_cells_are_finite_and_projected_q_stays_orthogonal (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_short_stage_b_cells_are_finite_and_projected_q_stays_orthogonal) ... ok
+test_stage_a_constructs_the_teacher_to_registered_tolerance (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_stage_a_constructs_the_teacher_to_registered_tolerance) ... ok
+test_tiny_stage_c_oracle_executor_is_finite (test_rotated_g5r_diagnosis.G5RDiagnosisTests.test_tiny_stage_c_oracle_executor_is_finite) ... ok
+test_classification_ladder_truth_table (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_classification_ladder_truth_table) ... ok
+test_offline_learned_cell_moves_codes_and_is_reproducible (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_offline_learned_cell_moves_codes_and_is_reproducible) ... ok
+test_offline_oracle_cell_keeps_routes_and_moves_shared_parameters (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_offline_oracle_cell_keeps_routes_and_moves_shared_parameters) ... ok
+test_online_oracle_lifetime_pins_routes_persists_and_anchors (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_online_oracle_lifetime_pins_routes_persists_and_anchors) ... ok
+test_pinned_code_is_exactly_one_hot_across_the_temperature_range (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_pinned_code_is_exactly_one_hot_across_the_temperature_range) ... ok
+test_scorer_uses_argmax_routes_in_eval_mode (test_rotated_g5r_interference.RotatedG5RInterferenceTests.test_scorer_uses_argmax_routes_in_eval_mode) ... ok
+test_Q_is_orthogonal_and_deterministic (test_rotated_world.TestRotatedWorld.test_Q_is_orthogonal_and_deterministic) ... ok
+test_iterates_do_not_converge (test_rotated_world.TestRotatedWorld.test_iterates_do_not_converge)
+The property the substrate exists for: no fixed point. ... ok
+test_reduces_to_the_standard_primitive_when_Q_is_identity (test_rotated_world.TestRotatedWorld.test_reduces_to_the_standard_primitive_when_Q_is_identity)
+The rotation replaces the outer tanh; with Q = I only that differs. ... ok
+test_refuses_rho_below_one_rather_than_dropping_the_rotation (test_rotated_world.TestRotatedWorld.test_refuses_rho_below_one_rather_than_dropping_the_rotation) ... ok
+test_world_generates_and_targets_are_finite (test_rotated_world.TestRotatedWorld.test_world_generates_and_targets_are_finite) ... ok
+test_dose_streams_nested_and_dose60_is_o2 (test_sc0_anchor_dose.SC0Tests.test_dose_streams_nested_and_dose60_is_o2) ... ok
+test_labels (test_sc0_anchor_dose.SC0Tests.test_labels) ... ok
+test_scorer_agrees_and_refuses (test_sc0_anchor_dose.SC0Tests.test_scorer_agrees_and_refuses) ... ok
+test_anchor_mismatch_is_uninterpretable (test_sc0b_anchor_threshold.SC0bTests.test_anchor_mismatch_is_uninterpretable) ... ok
+test_cells_nest_with_sc0 (test_sc0b_anchor_threshold.SC0bTests.test_cells_nest_with_sc0) ... ok
+test_labels_and_threshold (test_sc0b_anchor_threshold.SC0bTests.test_labels_and_threshold) ... ok
+test_scorer_agrees_and_refuses (test_sc0b_anchor_threshold.SC0bTests.test_scorer_agrees_and_refuses) ... ok
+test_labels_partition_as_registered (test_score_o2f_anchor_timing.LabelTests.test_labels_partition_as_registered) ... ok
+test_predictors_rederive_from_order_seeds (test_score_o2f_anchor_timing.LabelTests.test_predictors_rederive_from_order_seeds) ... ok
+test_registered_plan_hash_verifies (test_score_o2f_anchor_timing.LabelTests.test_registered_plan_hash_verifies) ... ok
+test_training_reduces_loss_on_fixed_batch (test_scratch_model.ScratchModelTests.test_training_reduces_loss_on_fixed_batch) ... ok
+test_argmin_route_breaks_ties_to_lowest_index (test_sg0_headroom_gate.SG0EstimandTests.test_argmin_route_breaks_ties_to_lowest_index)
+The registered tie rule, checked on a deliberately tied input. ... ok
+test_dry_run_cell_is_the_registered_decisive_cell (test_sg0_headroom_gate.SG0EstimandTests.test_dry_run_cell_is_the_registered_decisive_cell) ... ok
+test_full_grid_has_the_registered_denominators (test_sg0_headroom_gate.SG0EstimandTests.test_full_grid_has_the_registered_denominators)
+36 staged and 36 control cells at depths 3-4, per the plan. ... ok
+test_full_reduction_reproduces_all_route_support_mse (test_sg0_headroom_gate.SG0EstimandTests.test_full_reduction_reproduces_all_route_support_mse)
+Reducing the matrix over every example must equal the existing evaluator. ... ok
+test_identical_routes_give_exactly_zero_regret (test_sg0_headroom_gate.SG0EstimandTests.test_identical_routes_give_exactly_zero_regret)
+Validation must reject a row claiming identical routes and nonzero regret. ... ok
+test_matrix_row_matches_direct_hard_execution (test_sg0_headroom_gate.SG0EstimandTests.test_matrix_row_matches_direct_hard_execution)
+A single route's error from the matrix must equal hard() on the same route. ... ok
+test_partial_run_refuses_to_report_a_triage (test_sg0_headroom_gate.SG0EstimandTests.test_partial_run_refuses_to_report_a_triage)
+A dry run must not present itself as the registered 36-cell triage. ... ok
+test_subset_mean_equals_recomputation_on_that_subset (test_sg0_headroom_gate.SG0EstimandTests.test_subset_mean_equals_recomputation_on_that_subset)
+The subset-mean shortcut must equal re-executing on the subset alone. ... ok
+test_depth_three_only_grid_is_not_the_full_denominator (test_sg0_headroom_gate.SG0LabelTests.test_depth_three_only_grid_is_not_the_full_denominator) ... ok
+test_only_the_registered_grid_is_full (test_sg0_headroom_gate.SG0LabelTests.test_only_the_registered_grid_is_full) ... ok
+test_program_length_equals_the_depth_being_searched (test_sg0_headroom_gate.SG0ProgramLengthTests.test_program_length_equals_the_depth_being_searched) ... ok
+test_unregistered_depth_is_refused (test_sg0_headroom_gate.SG0ProgramLengthTests.test_unregistered_depth_is_refused) ... ok
+test_cell_record_carries_library_hash_and_seeds (test_sg0_headroom_gate.SG0QuantityTests.test_cell_record_carries_library_hash_and_seeds) ... ok
+test_every_planned_quantity_is_produced (test_sg0_headroom_gate.SG0QuantityTests.test_every_planned_quantity_is_produced) ... ok
+test_committed_grid_reads_saturated (test_sg0_subtriage.TestAgainstCommittedReport.test_committed_grid_reads_saturated) ... ok
+test_band_boundary_two_cells_is_still_saturated (test_sg0_subtriage.TestSubtriage.test_band_boundary_two_cells_is_still_saturated) ... ok
+test_eps_curve_is_an_upper_bound_on_j (test_sg0_subtriage.TestSubtriage.test_eps_curve_is_an_upper_bound_on_j) ... ok
+test_evidential_when_staged_cells_clear_the_band (test_sg0_subtriage.TestSubtriage.test_evidential_when_staged_cells_clear_the_band) ... ok
+test_non_vacuity_fails_when_controls_are_silent (test_sg0_subtriage.TestSubtriage.test_non_vacuity_fails_when_controls_are_silent) ... ok
+test_partial_or_incomplete_reports_are_refused (test_sg0_subtriage.TestSubtriage.test_partial_or_incomplete_reports_are_refused) ... ok
+test_saturated_when_staged_has_no_near_ties (test_sg0_subtriage.TestSubtriage.test_saturated_when_staged_has_no_near_ties) ... ok
+test_spread_clause_requires_the_floor_to_be_exceeded (test_sg0_subtriage.TestSubtriage.test_spread_clause_requires_the_floor_to_be_exceeded)
+A rival that does not beat its floor must not make a cell count. ... ok
+test_wrong_staged_cell_count_is_refused (test_sg0_subtriage.TestSubtriage.test_wrong_staged_cell_count_is_refused) ... ok
+test_held_artifacts_have_no_graded_quality_axis (test_sg6_quality_gate.TestAgainstCommittedReport.test_held_artifacts_have_no_graded_quality_axis) ... ok
+test_bimodal_without_within_cluster_relation_is_not_measurable (test_sg6_quality_gate.TestGate.test_bimodal_without_within_cluster_relation_is_not_measurable) ... ok
+test_graded_axis_with_within_cluster_relation_passes (test_sg6_quality_gate.TestGate.test_graded_axis_with_within_cluster_relation_passes)
+Worse quality (higher nmse) with lower identifiability, inside both clusters. ... ok
+test_only_the_anchor_cells_are_read (test_sg6_quality_gate.TestGate.test_only_the_anchor_cells_are_read) ... ok
+test_partial_report_is_refused (test_sg6_quality_gate.TestGate.test_partial_report_is_refused) ... ok
+test_wrong_sign_within_cluster_does_not_pass (test_sg6_quality_gate.TestGate.test_wrong_sign_within_cluster_does_not_pass) ... ok
+test_constant_input_is_nan_not_one (test_sg6_quality_gate.TestSpearman.test_constant_input_is_nan_not_one) ... ok
+test_perfect_inversion (test_sg6_quality_gate.TestSpearman.test_perfect_inversion) ... ok
+test_ties_use_average_ranks (test_sg6_quality_gate.TestSpearman.test_ties_use_average_ranks) ... ok
+test_axis_isolation_flags_pairs_holding_two_axes_fixed (test_so0_census.SO0CensusTests.test_axis_isolation_flags_pairs_holding_two_axes_fixed) ... ok
+test_budget_row_example_gradients (test_so0_census.SO0CensusTests.test_budget_row_example_gradients) ... ok
+test_expected_distinct_tasks_matches_plan_constants (test_so0_census.SO0CensusTests.test_expected_distinct_tasks_matches_plan_constants) ... ok
+test_persistence_rule_needs_two_later_checkpoints (test_so0_census.SO0CensusTests.test_persistence_rule_needs_two_later_checkpoints) ... ok
+test_divergent_when_perturbation_is_stable (test_so1_anchor_diagnostic.ClassificationTests.test_divergent_when_perturbation_is_stable) ... ok
+test_equivalent (test_so1_anchor_diagnostic.ClassificationTests.test_equivalent) ... ok
+test_harness_failed_on_imperfect_reproduction (test_so1_anchor_diagnostic.ClassificationTests.test_harness_failed_on_imperfect_reproduction) ... ok
+test_matched_stream_100_miss_counts (test_so1_anchor_diagnostic.ClassificationTests.test_matched_stream_100_miss_counts) ... ok
+test_trajectory_sensitive (test_so1_anchor_diagnostic.ClassificationTests.test_trajectory_sensitive) ... ok
+test_eps_zero_is_bitwise_and_eps_positive_moves_only_shared (test_so1_anchor_diagnostic.PerturbationTests.test_eps_zero_is_bitwise_and_eps_positive_moves_only_shared) ... ok
+test_anchor_requires_tolerance_and_matching_verdict (test_so1_budget_bracket.SO1BracketTests.test_anchor_requires_tolerance_and_matching_verdict) ... ok
+test_checkpoints_are_five_fractions_of_the_cell_budget (test_so1_budget_bracket.SO1BracketTests.test_checkpoints_are_five_fractions_of_the_cell_budget) ... ok
+test_decision_ladder (test_so1_budget_bracket.SO1BracketTests.test_decision_ladder) ... ok
+test_envelope_ignores_incomplete_cells (test_so1_budget_bracket.SO1BracketTests.test_envelope_ignores_incomplete_cells) ... ok
+test_envelope_reports_both_persistence_readings (test_so1_budget_bracket.SO1BracketTests.test_envelope_reports_both_persistence_readings) ... ok
+test_grid_holds_one_axis_fixed_in_each_direction (test_so1_budget_bracket.SO1BracketTests.test_grid_holds_one_axis_fixed_in_each_direction) ... ok
+test_paired_difference_is_b2_minus_b64_per_world (test_so1_budget_bracket.SO1BracketTests.test_paired_difference_is_b2_minus_b64_per_world) ... ok
+test_persistence_needs_two_later_sub_threshold_checkpoints (test_so1_budget_bracket.SO1BracketTests.test_persistence_needs_two_later_sub_threshold_checkpoints) ... ok
+test_sampling_streams_are_unique_and_disjoint_from_stage_d (test_so1_budget_bracket.SO1BracketTests.test_sampling_streams_are_unique_and_disjoint_from_stage_d) ... ok
+test_anchor_failure_is_verified_as_instrument_failure_never_science (test_so1_restart.SO1RestartTests.test_anchor_failure_is_verified_as_instrument_failure_never_science) ... ok
+test_durable_cell_survives_parent_interruption_and_rejects_corruption (test_so1_restart.SO1RestartTests.test_durable_cell_survives_parent_interruption_and_rejects_corruption) ... ok
+test_full_config_changes_are_fingerprinted (test_so1_restart.SO1RestartTests.test_full_config_changes_are_fingerprinted) ... ok
+test_independent_ladder_and_dose_monotonicity (test_so1_restart.SO1RestartTests.test_independent_ladder_and_dose_monotonicity) ... ok
+test_independent_persistence_negative_and_nonmonotone_controls (test_so1_restart.SO1RestartTests.test_independent_persistence_negative_and_nonmonotone_controls) ... ok
+test_interrupted_relaunch_resumes_without_rerunning_a_cell (test_so1_restart.SO1RestartTests.test_interrupted_relaunch_resumes_without_rerunning_a_cell) ... LAUNCH SO1-budget-bracket-v3-relaunch at test
+PHASE oracle grid: 30 cells to run
+[O_b2_g262144 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g262144 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g262144 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g131072 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g131072 w1] saved: median 0.0400 passes True not crossed (1.0s)
+FAILED: RuntimeError('simulated interruption')
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\audit_so1_budget_bracket.py", line 486, in run_grid
+    run_and_record(pending_jobs(True, ORACLE_CELL_INDEX.items()), "oracle grid")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\audit_so1_budget_bracket.py", line 482, in run_and_record
+    run_pool(run_job, jobs, budget, free_probe=available, on_result=record,
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             log=lambda m: log_line(run_log, m))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1175, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1179, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1240, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Users\Patrick\Downloads\llm\tests\test_so1_restart.py", line 149, in pool
+    raise RuntimeError("simulated interruption")
+RuntimeError: simulated interruption
+
+RESUME: 5 cells already recorded
+PHASE oracle grid: 25 cells to run
+[O_b2_g131072 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+oracle grid complete; envelope {'2': {'lowest_passing': 16384, 'lowest_passing_excluding_unobservable': None}, '64': {'lowest_passing': 16384, 'lowest_passing_excluding_unobservable': None}}
+PHASE stage 2 learned routes: 6 cells to run
+[L_b2_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b2_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b2_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+COMPLETE classification ORACLE_AND_LEARNED_PASS
+ok
+test_relaunch_runs_whole_grid_longest_first_and_pairs_conditional_streams (test_so1_restart.SO1RestartTests.test_relaunch_runs_whole_grid_longest_first_and_pairs_conditional_streams) ... LAUNCH SO1-budget-bracket-v3-relaunch at test
+PHASE oracle grid: 30 cells to run
+[O_b2_g262144 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g262144 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g262144 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g131072 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g131072 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g131072 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g262144 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g65536 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g131072 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g32768 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g65536 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b2_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g32768 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[O_b64_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+oracle grid complete; envelope {'2': {'lowest_passing': 16384, 'lowest_passing_excluding_unobservable': None}, '64': {'lowest_passing': 16384, 'lowest_passing_excluding_unobservable': None}}
+PHASE stage 2 learned routes: 6 cells to run
+[L_b2_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b2_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b2_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w0] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w1] saved: median 0.0400 passes True not crossed (1.0s)
+[L_b64_g16384 w2] saved: median 0.0400 passes True not crossed (1.0s)
+COMPLETE classification ORACLE_AND_LEARNED_PASS
+ok
+test_writer_lock_excludes_second_writer_and_releases (test_so1_restart.SO1RestartTests.test_writer_lock_excludes_second_writer_and_releases) ... ok
+test_classification_ladder (test_so1r_route_only.SO1RTests.test_classification_ladder) ... ok
+test_enumeration_order_matches_hard_forward (test_so1r_route_only.SO1RTests.test_enumeration_order_matches_hard_forward) ... ok
+test_hard_forward_matches_model_bitwise (test_so1r_route_only.SO1RTests.test_hard_forward_matches_model_bitwise) ... ok
+test_adapt_cell_reports_query_nmse (test_so2_online_gate.AdaptCellContractTests.test_adapt_cell_reports_query_nmse)
+The margin reads `query_nmse`; a renamed key must fail here, not mid-run. ... ok
+test_classification_ladder_and_transfer_guards (test_so2_online_gate.SO2Tests.test_classification_ladder_and_transfer_guards) ... ok
+test_margin_is_natural_log_of_geometric_means (test_so2_online_gate.SO2Tests.test_margin_is_natural_log_of_geometric_means) ... ok
+test_probe_reports_unavailable_when_every_program_is_used (test_so2_online_gate.SO2Tests.test_probe_reports_unavailable_when_every_program_is_used) ... ok
+test_stage_worlds_are_the_registered_ones (test_so2_online_gate.SO2Tests.test_stage_worlds_are_the_registered_ones) ... ok
+test_each_arm_changes_exactly_its_field (test_so2p_plasticity.ConfigTests.test_each_arm_changes_exactly_its_field) ... ok
+test_all_gates_pass (test_so2p_plasticity.GateTests.test_all_gates_pass) ... ok
+test_g0_fails_on_per_task_drift (test_so2p_plasticity.GateTests.test_g0_fails_on_per_task_drift) ... ok
+test_g1_fails_when_arm_did_not_change_library_or_changed_extra_field (test_so2p_plasticity.GateTests.test_g1_fails_when_arm_did_not_change_library_or_changed_extra_field) ... ok
+test_disfavoured_when_drift_falls_but_nothing_improves (test_so2p_plasticity.TriageTests.test_disfavoured_when_drift_falls_but_nothing_improves) ... ok
+test_improvement_without_lower_drift_is_not_partial (test_so2p_plasticity.TriageTests.test_improvement_without_lower_drift_is_not_partial) ... ok
+test_live (test_so2p_plasticity.TriageTests.test_live) ... ok
+test_live_refused_when_acquisition_slows (test_so2p_plasticity.TriageTests.test_live_refused_when_acquisition_slows) ... ok
+test_partial_by_lost_count (test_so2p_plasticity.TriageTests.test_partial_by_lost_count) ... ok
+test_uninformative_when_drift_not_monotone_or_gate_fails (test_so2p_plasticity.TriageTests.test_uninformative_when_drift_not_monotone_or_gate_fails) ... ok
+test_arm_configs_change_one_field (test_so3_consolidation.ConstructionTests.test_arm_configs_change_one_field) ... ok
+test_stream_seeds (test_so3_consolidation.ConstructionTests.test_stream_seeds) ... ok
+test_harness_failed_on_gate_or_missing_cell (test_so3_consolidation.LadderTests.test_harness_failed_on_gate_or_missing_cell) ... ok
+test_lr_pass_needs_beating_base_in_the_same_worlds (test_so3_consolidation.LadderTests.test_lr_pass_needs_beating_base_in_the_same_worlds) ... ok
+test_partial_and_fails (test_so3_consolidation.LadderTests.test_partial_and_fails) ... ok
+test_store_pass_within_base_stream_spread_is_confounded (test_so3_consolidation.LadderTests.test_store_pass_within_base_stream_spread_is_confounded) ... ok
+test_store_passes_and_is_stream_robust (test_so3_consolidation.LadderTests.test_store_passes_and_is_stream_robust) ... ok
+test_two_of_three_worlds_suffice_and_median_is_over_streams (test_so3_consolidation.LadderTests.test_two_of_three_worlds_suffice_and_median_is_over_streams) ... ok
+test_margin_is_natural_log_of_geometric_means (test_so4_b2_retest.ConstructionTests.test_margin_is_natural_log_of_geometric_means) ... ok
+test_stream_seeds_and_constants (test_so4_b2_retest.ConstructionTests.test_stream_seeds_and_constants) ... ok
+test_acquires_only_when_margin_misses (test_so4_b2_retest.LadderTests.test_acquires_only_when_margin_misses) ... ok
+test_collapse_in_a_non_passing_world_does_not_make_it_fragile (test_so4_b2_retest.LadderTests.test_collapse_in_a_non_passing_world_does_not_make_it_fragile) ... ok
+test_harness_failed (test_so4_b2_retest.LadderTests.test_harness_failed) ... ok
+test_original_sub_clause_was_redundant (test_so4_b2_retest.LadderTests.test_original_sub_clause_was_redundant) ... ok
+test_passes (test_so4_b2_retest.LadderTests.test_passes) ... ok
+test_stream_fragile_can_fire (test_so4_b2_retest.LadderTests.test_stream_fragile_can_fire) ... ok
+test_three_of_four_worlds_suffice (test_so4_b2_retest.LadderTests.test_three_of_four_worlds_suffice) ... ok
+test_route_context_has_no_prior_exposure_for_first_task (test_summarize_forward_transfer.SummarizeForwardTransferTests.test_route_context_has_no_prior_exposure_for_first_task) ... ok
+test_task_bins_preserve_world_replication (test_summarize_forward_transfer.SummarizeForwardTransferTests.test_task_bins_preserve_world_replication) ... ok
+test_second_seeds_are_distinct_from_canonical (test_summarize_model_initializations.SummarizeModelInitializationsTests.test_second_seeds_are_distinct_from_canonical) ... ok
+test_aggregate_requires_constant_accounting (test_summarize_retention.SummarizeRetentionTests.test_aggregate_requires_constant_accounting) ... ok
+test_crossing_interpolates_in_x_space (test_summarize_rho_replication.SummarizeRhoReplicationTests.test_crossing_interpolates_in_x_space) ... ok
+test_effect_summary_reports_world_wins_and_interval (test_summarize_robustness.SummarizeRobustnessTests.test_effect_summary_reports_world_wins_and_interval) ... ok
+test_fixed_envelope_and_residual_prediction (test_summarize_shared_residual.SummarizeSharedResidualTests.test_fixed_envelope_and_residual_prediction) ... ok
+test_development_worlds_are_disjoint_from_confirmation (test_summarize_stage2.SummarizeStageTwoTests.test_development_worlds_are_disjoint_from_confirmation) ... ok
+test_effect_summary_uses_positive_as_named_model_win (test_summarize_structural_controls.SummarizeStructuralControlsTests.test_effect_summary_uses_positive_as_named_model_win) ... ok
+test_aggregate_pairs_models_and_sizes_within_world (test_sweep_batch_sizes.SweepBatchSizesTests.test_aggregate_pairs_models_and_sizes_within_world) ... ok
+test_aggregate_reports_learning_gain_and_pairing (test_sweep_checkpoints.SweepCheckpointsTests.test_aggregate_reports_learning_gain_and_pairing) ... ok
+test_checkpoint_sequence_matches_plan (test_sweep_checkpoints.SweepCheckpointsTests.test_checkpoint_sequence_matches_plan) ... ok
+test_fresh_task_protocol_is_deterministic_and_finite (test_sweep_forward_transfer.SweepForwardTransferTests.test_fresh_task_protocol_is_deterministic_and_finite) ... ok
+test_changes_only_selected_model_seed_and_run_envelope (test_sweep_model_initializations.SweepModelInitializationsTests.test_changes_only_selected_model_seed_and_run_envelope) ... ok
+test_aggregate_preserves_world_replication_and_nullable_future (test_sweep_operator_checkpoints.SweepOperatorCheckpointsTests.test_aggregate_preserves_world_replication_and_nullable_future) ... ok
+test_requires_new_diagnostic_in_every_checkpoint (test_sweep_operator_checkpoints.SweepOperatorCheckpointsTests.test_requires_new_diagnostic_in_every_checkpoint) ... ok
+test_aggregate_pairs_models_within_world (test_sweep_rho.SweepRhoTests.test_aggregate_pairs_models_within_world) ... ok
+test_exact_reuse_roots_match_selected_learning_rates (test_sweep_rho.SweepRhoTests.test_exact_reuse_roots_match_selected_learning_rates) ... ok
+test_rho_label_is_path_safe (test_sweep_rho.SweepRhoTests.test_rho_label_is_path_safe) ... ok
+test_replay_conditions_are_symmetric_across_models (test_sweep_robustness.SweepRobustnessTests.test_replay_conditions_are_symmetric_across_models) ... ok
+test_reverse_preserves_replay_and_changes_order (test_sweep_robustness.SweepRobustnessTests.test_reverse_preserves_replay_and_changes_order) ... ok
+test_record_rejects_escape_hatch_violation (test_sweep_shared_residual.SweepSharedResidualTests.test_record_rejects_escape_hatch_violation) ... ok
+test_rho_label (test_sweep_shared_residual.SweepSharedResidualTests.test_rho_label) ... ok
+test_dormancy_bounds_are_validated (test_task_group_world.DormancyWorldTest.test_dormancy_bounds_are_validated) ... ok
+test_the_family_primitive_is_absent_during_dormancy (test_task_group_world.DormancyWorldTest.test_the_family_primitive_is_absent_during_dormancy) ... ok
+test_the_two_arms_are_identical_until_the_regime_would_return (test_task_group_world.DormancyWorldTest.test_the_two_arms_are_identical_until_the_regime_would_return) ... ok
+test_a_gain_needs_a_gap_that_closes (test_task_group_world.ReturnValueGainTest.test_a_gain_needs_a_gap_that_closes) ... ok
+test_inputs_never_move_with_the_gain (test_task_group_world.ReturnValueGainTest.test_inputs_never_move_with_the_gain) ... ok
+test_only_the_family_primitive_is_scaled (test_task_group_world.ReturnValueGainTest.test_only_the_family_primitive_is_scaled) ... ok
+test_the_gain_is_recorded_in_provenance (test_task_group_world.ReturnValueGainTest.test_the_gain_is_recorded_in_provenance) ... ok
+test_the_gain_touches_returning_tasks_only (test_task_group_world.ReturnValueGainTest.test_the_gain_touches_returning_tasks_only) ... ok
+test_unit_gain_is_bit_exact (test_task_group_world.ReturnValueGainTest.test_unit_gain_is_bit_exact) ... ok
+test_drifting_family_changes_direction_across_blocks (test_task_group_world.TaskGroupWorldTest.test_drifting_family_changes_direction_across_blocks) ... ok
+test_eta_zero_reproduces_the_canonical_mixed_world (test_task_group_world.TaskGroupWorldTest.test_eta_zero_reproduces_the_canonical_mixed_world) ... ok
+test_future_block_is_held_out (test_task_group_world.TaskGroupWorldTest.test_future_block_is_held_out) ... ok
+test_group_structure_grows_with_eta (test_task_group_world.TaskGroupWorldTest.test_group_structure_grows_with_eta) ... ok
+test_groups_are_balanced_and_hidden (test_task_group_world.TaskGroupWorldTest.test_groups_are_balanced_and_hidden) ... ok
+test_regime_change_keeps_the_lifetime_identical (test_task_group_world.TaskGroupWorldTest.test_regime_change_keeps_the_lifetime_identical) ... ok
+test_spec_validation (test_task_group_world.TaskGroupWorldTest.test_spec_validation) ... ok
+test_configures_hypernetwork_without_changing_other_models (test_tune_development.TuneDevelopmentTests.test_configures_hypernetwork_without_changing_other_models) ... ok
+test_dense_task_code_dimension_is_an_explicit_control (test_tune_development.TuneDevelopmentTests.test_dense_task_code_dimension_is_an_explicit_control) ... ok
+test_requires_pruning_and_sufficiency (test_tune_mdl.TuneMDLTests.test_requires_pruning_and_sufficiency) ... ok
+test_selects_shortest_sufficient_library_then_loss (test_tune_mdl.TuneMDLTests.test_selects_shortest_sufficient_library_then_loss) ... ok
+test_selection_rejects_escape_hatch_even_with_better_loss (test_tune_shared_residual.TuneSharedResidualTests.test_selection_rejects_escape_hatch_even_with_better_loss) ... ok
+test_anchor_accepts_selected_metric_and_richer_report_schemas (test_v6r_adaptation_geometry.DecisionRuleTests.test_anchor_accepts_selected_metric_and_richer_report_schemas) ... ok
+test_classifies_optimizer_findability_loss (test_v6r_adaptation_geometry.DecisionRuleTests.test_classifies_optimizer_findability_loss) ... ok
+test_classifies_representational_opportunity_loss_first (test_v6r_adaptation_geometry.DecisionRuleTests.test_classifies_representational_opportunity_loss_first) ... ok
+test_classifies_sparse_identifiability_loss (test_v6r_adaptation_geometry.DecisionRuleTests.test_classifies_sparse_identifiability_loss) ... ok
+test_nonfinite_or_incomplete_protocol_is_ineligible (test_v6r_adaptation_geometry.DecisionRuleTests.test_nonfinite_or_incomplete_protocol_is_ineligible) ... ok
+test_operational_equivalence_requires_all_registered_guards (test_v6r_adaptation_geometry.DecisionRuleTests.test_operational_equivalence_requires_all_registered_guards) ... ok
+test_replicated_worse_requires_three_consistent_worlds (test_v6r_adaptation_geometry.DecisionRuleTests.test_replicated_worse_requires_three_consistent_worlds) ... ok
+test_depth_one_applies_exactly_one_step (test_variable_depth.BitwiseReductionTests.test_depth_one_applies_exactly_one_step)
+A depth-1 task must equal the full model truncated after one step. ... ok
+test_depth_outside_range_is_refused (test_variable_depth.BitwiseReductionTests.test_depth_outside_range_is_refused) ... ok
+test_full_depth_task_matches_the_committed_learner_bitwise (test_variable_depth.BitwiseReductionTests.test_full_depth_task_matches_the_committed_learner_bitwise) ... ok
+test_hard_routes_are_truncated_to_their_own_depth (test_variable_depth.BitwiseReductionTests.test_hard_routes_are_truncated_to_their_own_depth) ... ok
+test_shallow_task_leaves_trailing_code_rows_untouched (test_variable_depth.BitwiseReductionTests.test_shallow_task_leaves_trailing_code_rows_untouched) ... ok
+test_unset_depth_defaults_to_task_steps_and_is_bitwise (test_variable_depth.BitwiseReductionTests.test_unset_depth_defaults_to_task_steps_and_is_bitwise) ... ok
+test_closed_form_prior_tracks_the_population (test_variational_learner.VariationalLearnerTest.test_closed_form_prior_tracks_the_population) ... ok
+test_deepcopy_preserves_behavior (test_variational_learner.VariationalLearnerTest.test_deepcopy_preserves_behavior) ... ok
+test_initial_code_is_precision_not_content (test_variational_learner.VariationalLearnerTest.test_initial_code_is_precision_not_content) ... ok
+test_l1_surrogate_is_disabled (test_variational_learner.VariationalLearnerTest.test_l1_surrogate_is_disabled) ... ok
+test_prior_does_not_run_away_when_repeatedly_updated (test_variational_learner.VariationalLearnerTest.test_prior_does_not_run_away_when_repeatedly_updated) ... ok
+test_prior_scales_are_shared_and_counted_in_shared_state (test_variational_learner.VariationalLearnerTest.test_prior_scales_are_shared_and_counted_in_shared_state) ... ok
+test_prior_update_waits_for_a_population (test_variational_learner.VariationalLearnerTest.test_prior_update_waits_for_a_population) ... ok
+test_pruning_drops_uninformative_coordinates (test_variational_learner.VariationalLearnerTest.test_pruning_drops_uninformative_coordinates) ... ok
+test_relaxing_precision_to_the_prior_empties_the_code (test_variational_learner.VariationalLearnerTest.test_relaxing_precision_to_the_prior_empties_the_code) ... ok
+test_retained_state_matches_shared_residual (test_variational_learner.VariationalLearnerTest.test_retained_state_matches_shared_residual) ... ok
+test_sampling_does_not_touch_global_rng (test_variational_learner.VariationalLearnerTest.test_sampling_does_not_touch_global_rng) ... ok
+test_scoring_paths_are_deterministic_and_use_the_mean (test_variational_learner.VariationalLearnerTest.test_scoring_paths_are_deterministic_and_use_the_mean) ... ok
+test_training_forward_samples (test_variational_learner.VariationalLearnerTest.test_training_forward_samples) ... ok
+test_g1_is_the_default_spec (test_world.SchemaGroupTests.test_g1_is_the_default_spec) ... ok
+test_g2_assigns_groups_and_separates_subspaces (test_world.SchemaGroupTests.test_g2_assigns_groups_and_separates_subspaces) ... ok
+test_invalid_group_counts_are_rejected (test_world.SchemaGroupTests.test_invalid_group_counts_are_rejected) ... ok
+test_different_seed_changes_world (test_world.WorldTests.test_different_seed_changes_world) ... ok
+test_programs_and_task_ids_are_unique (test_world.WorldTests.test_programs_and_task_ids_are_unique) ... ok
+test_public_task_does_not_expose_program (test_world.WorldTests.test_public_task_does_not_expose_program) ... ok
+test_rho_endpoints_control_task_specific_operator_recurrence (test_world.WorldTests.test_rho_endpoints_control_task_specific_operator_recurrence) ... ok
+test_scrambled_ids_preserve_all_task_contents_and_order (test_world.WorldTests.test_scrambled_ids_preserve_all_task_contents_and_order) ... ok
+test_shapes_and_bounds (test_world.WorldTests.test_shapes_and_bounds) ... ok
+test_too_many_tasks_is_rejected (test_world.WorldTests.test_too_many_tasks_is_rejected) ... ok
+test_world_is_deterministic (test_world.WorldTests.test_world_is_deterministic) ... ok
+
+======================================================================
+ERROR: test_staged_terminal_reloads_exactly (test_o2e_sleep_protocols.O2ETests.test_staged_terminal_reloads_exactly)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o2e_sleep_protocols.py", line 23, in test_staged_terminal_reloads_exactly
+    _, model, tasks, canonical = o2e.load_terminal(arm, 13, 1)
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o2e_sleep_protocols.py", line 72, in load_terminal
+    model = _load(build_fast(cfg3), work / 'stage3' / 'model.pt', [t.task_id for t in tasks])
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o2e_sleep_protocols.py", line 57, in _load
+    state = torch.load(path, weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o2_online_reliability\\work\\STAGED_w13_s1\\stage3\\model.pt'
+
+======================================================================
+ERROR: test_stage2_reloads_strictly (test_o2g_stage3_collapse.O2GTests.test_stage2_reloads_strictly)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o2g_stage3_collapse.py", line 24, in test_stage2_reloads_strictly
+    m = o2g.load_stage2(14, 1)
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o2g_stage3_collapse.py", line 70, in load_stage2
+    state = torch.load(O2_WORK / f'STAGED_w{w}_s{s}' / 'stage2' / 'model.pt', weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o2_online_reliability\\work\\STAGED_w14_s1\\stage2\\model.pt'
+
+======================================================================
+ERROR: test_enumeration_matches_brute_force_at_every_depth (test_o5_reroute_sleep.O5Tests.test_enumeration_matches_brute_force_at_every_depth)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o5_reroute_sleep.py", line 28, in test_enumeration_matches_brute_force_at_every_depth
+    cfg3, model, st, canon = o3.load_shuffled_terminal(o5.terminal_path('O3', 20, 0), 20, 0)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o3_online_sleep.py", line 165, in load_shuffled_terminal
+    state = torch.load(path, weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o3_online_sleep_v2\\work\\SHUFFLED_w20_s0\\lifetime\\model.pt'
+
+======================================================================
+ERROR: test_reroute_changes_code_to_searched_route (test_o5_reroute_sleep.O5Tests.test_reroute_changes_code_to_searched_route)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o5_reroute_sleep.py", line 39, in test_reroute_changes_code_to_searched_route
+    cfg3, model, st, canon = o3.load_shuffled_terminal(o5.terminal_path('O4', 911, 0), 911, 0)
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o3_online_sleep.py", line 165, in load_shuffled_terminal
+    state = torch.load(path, weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o4_sealed_confirmation\\work\\SHUFFLED_w911_s0\\lifetime\\model.pt'
+
+======================================================================
+ERROR: test_safe_chooser_never_worse_on_support (test_o7_gradient_reroute.O7Tests.test_safe_chooser_never_worse_on_support)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o7_gradient_reroute.py", line 35, in test_safe_chooser_never_worse_on_support
+    _, model, st, canon = o3.load_shuffled_terminal(o5.terminal_path('O2', 14, 0), 14, 0)
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o3_online_sleep.py", line 165, in load_shuffled_terminal
+    state = torch.load(path, weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o2_online_reliability\\work\\SHUFFLED_w14_s0\\lifetime\\model.pt'
+
+======================================================================
+ERROR: test_rerouter_reservoir_matches_o2d_and_swap_takes (test_o8_instream_reroute.O8Tests.test_rerouter_reservoir_matches_o2d_and_swap_takes)
+On a saved terminal: the hook's reservoir is o2d's draw, re-routing earlier tasks installs the
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Patrick\Downloads\llm\tests\test_o8_instream_reroute.py", line 57, in test_rerouter_reservoir_matches_o2d_and_swap_takes
+    _, model, st, _ = o3.load_shuffled_terminal(o5.terminal_path('O3', w, s), w, s)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\Downloads\llm\src\row\experiments\o3_online_sleep.py", line 165, in load_shuffled_terminal
+    state = torch.load(path, weights_only=True)['model_state_dict']
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 1561, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\Patrick\AppData\Local\Programs\Python\Python314\Lib\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'artifacts\\o3_online_sleep_v2\\work\\SHUFFLED_w20_s0\\lifetime\\model.pt'
+
+----------------------------------------------------------------------
+Ran 770 tests in 181.527s
+
+FAILED (errors=6)

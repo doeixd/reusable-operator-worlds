@@ -9789,3 +9789,30 @@ dry-run logs including the failed attempt at `3927797`). `check_prereg`, `check_
 CYC identical; INC 0.00 x9; forks in w87_s0 (1) and w89_s2 (2), where motif images rose 3->6 and 4->6 and shallow
 medians fell 0.028->0.011 and 0.028->0.012; no-op elsewhere. Reading in PREDICTIONS: the cycle is confirmed at Tier 1
 on fresh worlds; the repair's rescue value is not tested by this sample (plain cycle also 9/9). Next: PI decision 25.
+
+# M4 sealed motif cycle plan frozen (Tier 2, 2026-12-07)
+
+PI decision 25 option (a) approved a sealed test of M3's full repaired motif cycle. New sealed band 1130-1159 was
+verified unused in tracked world/SeedSequence references; M4 uses worlds 1130-1139 x streams 0-2 and leaves
+1140-1159 sealed. No M4 sealed world has been generated. `M4_SEALED_MOTIF_CYCLE_PLAN.md` is frozen with this entry;
+runner `m4_sealed_motif_cycle` calls M3's `run_cell` unchanged. A full-scale M3 w87_s0 anchor must reproduce every
+non-timing field before any sealed cell is submitted. Primary rule: all 30 cells, >=28 formed, >=28 FCYC-solve and
+paired-gain streams, harm <2; incumbent >=28 gives NO_NECESSITY. Futility-only stops cannot yield an early positive.
+
+Sample-size audit replaced the initial 24-stream idea: 22/24 had 11.45% false fire at an 80% null. The registered
+28/30 rule has exact tail 0.04418 at .80 and 0.81218 at .95; the vectorized exact-binomial simulation of the actual
+label rule (20,000 draws/scenario, seed 2713) measured .04510 and .81130. Artifact
+`reports/m4_sealed_design/discrimination.json`. Other write-time checks corrected incomplete-run formation labeling,
+a 5%- versus 30%-harm scenario, and an overbroad early-stop invariance claim; missing cells never count as mechanism
+evidence, and only confirmand rates are claimed invariant under futility stops.
+
+M4's 10 targeted tests pass; independent scorer agreement, wrong constants, missing cells, anchor reproduction and
+every futility stop are exercised. Full suite: 770 tests, 764 without error, six historical O2/O3/O4 loaders erroring
+on previously deleted terminals (`reports/m4_sealed_design/full_tests_20261207.txt`). `check_adequacy`,
+`check_prereg`, `check_invalid` and `git diff --check` pass. Pre-data forecasts are appended to PREDICTIONS.
+Remote-preparation review found that M4's dry references initially pointed into untracked local artifacts, which a
+fresh Colab clone could not read. Verbatim tracked copies now live in `reports/m3_fork_cycle_20261029/dry_cells/`
+(SHA-256 matched the originals) and are included in M4's input fingerprint. `COLAB.md` documents the CPU-only current
+implementation, Google AI Ultra CCUs, clean-commit setup, one-way Drive checkpoint/resume, and M4's exact anchor gate.
+Next: protect the plan hash, dry-run both M3 dry cells at scale 16 with exact non-timing reproduction, interrupt and
+restart after one cell with orphan cleanup, then launch detached if all gates pass. No commits during the run.

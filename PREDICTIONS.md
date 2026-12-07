@@ -12216,3 +12216,17 @@ repaired solves 9, paired gain 9, harm 0, rescue 0; forked streams 2. `FCYC` sol
   re-routing fails". A sealed test needs a new band and is a PI decision (decision 25). A test of the repair's rescue
   value needs streams that fail formation, which fresh worlds supplied at 0/9 here; that would need either many more
   streams or a stress condition (fewer anchors), registered as such.
+
+# M4 sealed motif cycle: preregistered hypothesis and forecasts (2026-12-07)
+
+Before any world in band 1130-1159 was generated, inspected or summarized, PI decision 25 approved the sealed test.
+`M4_SEALED_MOTIF_CYCLE_PLAN.md` is frozen with this entry. The confirmand is the FULL repaired pipeline contrast:
+on worlds 1130-1139 x streams 0-2, `SEALED_REPAIRED_CYCLE_SOLVES` requires all 30 cells, at least 28 formed,
+at least 28 FCYC-solve and paired-gain streams, fewer than two harms and fewer than 28 incumbent-solve streams, with
+the exact M3 development anchor reproduced before sealed submission. The fork's rescue necessity is NOT a confirmand.
+
+Forecasts (subjective probabilities, not inputs to the rule): `SEALED_REPAIRED_CYCLE_SOLVES` 0.65, `PARTIAL` 0.18,
+`FORMATION_BROKEN` 0.10, `REPAIR_HARMS` 0.04, `NO_NECESSITY` 0.02, `UNINTERPRETABLE` 0.01. The main scientific risk
+is world-clustered formation failure making the independent-stream sizing optimistic; the incumbent suddenly solving
+deep motif tasks is considered less likely. M3's fresh 9/9 is expected to be optimistic relative to a larger sealed
+sample, as earlier development-to-sealed transitions were. Rescue may remain 0 and would not change the primary claim.
