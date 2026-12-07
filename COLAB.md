@@ -52,6 +52,10 @@ For the current code, choose:
 2. **Hardware accelerator: None** (CPU).
 3. A high-memory machine only if the run needs it and the account offers one.
 
+The new Colab UI used on 2026-12-07 showed **Runtime type: Python 3** and High-RAM, but no accelerator dropdown.
+In that UI, connect to the Python 3 backend and verify `torch.cuda.is_available()` is `False`; the observed CPU backend
+reported 12.67 GB RAM and 225.83 GB disk. Do not switch to a GPU merely to find the missing dropdown.
+
 This avoids spending accelerator CCUs on a device the code does not use. ROW’s small operators and large Python/search
 loops are often CPU- or interpreter-bound, so a GPU is not automatically the faster option even after a port.
 
@@ -130,10 +134,22 @@ instead of the generic install above:
 
 ```bash
 !python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.13.0
+!python -m pip install jedi
+!python -m pip install --index-url https://download.pytorch.org/whl/cpu torchvision==0.28.0
 !python -m pip install numpy==2.3.5 scipy==1.16.3 PyYAML==6.0.3 psutil==7.2.1 matplotlib==3.10.8
 !python -m pip install --no-deps -e .
 !python -m pip check
 ```
+
+On the first real Colab attempt (Python 3.13.18), `pip check` initially failed for two environment reasons:
+IPython needed `jedi`, and preinstalled `torchvision 0.29.1+cpu` required Torch >=2.14. The CPU index did not offer
+0.28.1; `torchvision 0.28.0+cpu` was the compatible available release and produced `No broken requirements found.`
+These are environment repairs, not changes to ROW's protocol.
+
+**Restart the session after installing or downgrading packages, then rerun validation.** Before restart, the notebook
+kernel reported cached NumPy 2.4.6 / psutil 5.9.5 / Matplotlib 3.10.0 while a fresh terminal interpreter correctly
+reported the pinned 2.3.5 / 7.2.1 / 3.10.8. A new subprocess uses the newly installed stack, but the already-running
+kernel can retain old imports.
 
 Colab’s Python version may differ from 3.14.0. Even with identical package versions, OS, BLAS, and floating-point
 implementation differences can change bits. **M4’s exact M3 anchor is the gate that decides whether the environment is
@@ -246,7 +262,7 @@ every non-timing field reproduces the committed M3 record.
 ## 6.1 Targeted checks
 
 ```bash
-!python -m unittest tests.test_m4_sealed_motif_cycle -v
+!python -m unittest discover -s tests -p 'test_m4_sealed_motif_cycle.py' -v
 !python tools/check_prereg.py
 !python tools/check_adequacy.py
 !python tools/check_invalid.py
@@ -402,6 +418,21 @@ remaining cells, archive overhead, and a margin for termination/restart. Do not 
 
 ## Common failures
 
+- **Colab asks for Terms of Service or warns that the notebook was not authored by Google:** these are expected
+  first-run dialogs. Review and decide on the terms yourself; do not automate acceptance. After that, the clone cell
+  should return `CompletedProcess(..., returncode=0)`.
+- **`pip check` says IPython requires `jedi`:** install `jedi`, then rerun `pip check`.
+- **`torchvision 0.29.1+cpu` requires Torch >=2.14:** with the M4 Torch 2.13 reference, install
+  `torchvision==0.28.0` from the CPU wheel index. The first attempt found that 0.28.1 was unavailable; do not keep
+  retrying that patch version.
+- **The notebook reports old package versions after installation:** restart the session and validate again. Fresh
+  terminal interpreters had the correct pinned packages while the pre-restart kernel still reported cached versions.
+- **`ModuleNotFoundError: No module named tests.test_m4_sealed_motif_cycle`:** use discovery,
+  `python -m unittest discover -s tests -p 'test_m4_sealed_motif_cycle.py' -v`. The direct package-style test name
+  worked in the main checkout but failed in the fresh Colab clone.
+- **Runtime restart or reconnect stalls:** wait for the connection indicator, then use Runtime > Manage sessions to
+  reconnect to the existing session or start a fresh one. Do not start a second writer for the same run; restore the
+  durable cells and verify the manifest before resume.
 - **The GPU is idle:** expected for current ROW code. Use CPU or implement the versioned CUDA path above.
 - **M4 anchor does not reproduce:** stop. No sealed cells should exist. Investigate package/platform differences; do
   not edit the expected M3 record or comparison function.
