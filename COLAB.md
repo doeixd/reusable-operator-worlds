@@ -6,7 +6,8 @@ This guide is for the Reusable Operator Worlds (ROW) repository. It covers Googl
 selection, clean-commit launches, durable checkpoints, resume after VM loss, result retrieval, and the current limits
 of GPU acceleration. The M4 commands apply only after M4 has been frozen, committed, protected in
 `tools/check_prereg.py`, and pushed. This is a runbook, not a claim that M4’s exact anchor has already passed on a
-Colab VM.
+Colab VM. The executable gate notebook is `notebooks/M4_Colab.ipynb`; open it from GitHub at
+https://colab.research.google.com/github/doeixd/reusable-operator-worlds/blob/master/notebooks/M4_Colab.ipynb.
 
 # 1. Google AI Ultra: CCUs are the Colab budget
 
