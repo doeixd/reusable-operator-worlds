@@ -1,5 +1,10 @@
 import copy
+import json
+import tempfile
 import unittest
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 
@@ -14,16 +19,21 @@ def synthetic_report(seed, scenario):
         for branch in rec['branches'].values():
             branch['deep'] = {f't{j}': v for j, v in branch['deep'].items()}
             branch['shallow'] = {f's{j}': branch['shallow'][0] for j in range(sc.N_SHALLOW)}
+            branch['deep_routes'] = dict.fromkeys(branch['deep'])
+        w, s = key[1:].split('_s')
+        rec.update(world=int(w), stream=int(s), scale=1, prequential=0., deep_ids=list(branch['deep']))
         cells[key] = rec
     anchor = {'record': {'x': 1}, 'seconds': 123.0}
     cells[m.key_of(*m.ANCHOR)] = anchor
-    protocol = {'worlds': list(m.WORLDS), 'streams': list(m.STREAMS), 'anchor': list(m.ANCHOR),
+    protocol = {'id': 'm4-sealed-motif-cycle-v2', 'plan': m.PLAN.name,
+                'worlds': list(m.WORLDS), 'streams': list(m.STREAMS), 'anchor': list(m.ANCHOR),
                 'solved': m.SOLVED, 'formed': m.FORMED,
                 'need_streams': [m.NEED_FORMED, m.NEED_INC, m.NEED_SOLVE, m.HARM_MAX],
                 'failures_to_stop': m.FAILURES_TO_STOP, 'scale': 1}
     summary = m.summarize(cells, anchor)
-    return ({'complete': True, 'early_stop': [], 'cells': cells, 'protocol': protocol,
-             'protocol_sha256': 'x', 'summary': summary},
+    stops = m.stop_reasons(summary['per_stream'].values())
+    return ({'complete': not stops, 'early_stop': stops, 'cells': cells, 'protocol': protocol,
+             'protocol_sha256': m.fingerprint(protocol), 'summary': summary},
             {'cells': {m.key_of(*m.ANCHOR): copy.deepcopy(anchor)}})
 
 
@@ -59,6 +69,61 @@ class SummaryTest(unittest.TestCase):
 
 
 class ScorerTest(unittest.TestCase):
+    def test_inclusive_gain_on_integer_boundary(self):
+        report, dev = synthetic_report(0, 'effect_sizing')
+        first = m.sealed_keys()[0]
+        branches = report['cells'][first]['branches']
+        for inc in (17, 18):
+            for b, n in [('FCYC', 41), ('INC', inc)]:
+                branches[b]['deep'] = {f't{j}': .05 if j < n else .20 for j in range(48)}
+            report['summary'] = m.summarize(report['cells'], dev['cells'][sc.ANCHOR_KEY])
+            result = sc.score(report, dev)
+            self.assertTrue(result['agrees_with_runner'])
+            self.assertEqual(result['per_stream'][first]['paired_gain'], inc == 17)
+            self.assertEqual(result['formed_solved_and_gained'], 30 if inc == 17 else 29)
+
+    def test_refuses_superseded_grid(self):
+        report, dev = synthetic_report(0, 'effect_sizing')
+        report['protocol'].update(worlds=list(range(1130, 1140)), streams=[0, 1, 2])
+        report['protocol_sha256'] = m.fingerprint(report['protocol'])
+        with self.assertRaisesRegex(ValueError, 'registered'):
+            sc.score(report, dev)
+
+    def test_refuses_mispaired_or_misidentified_cells_and_counts(self):
+        report, dev = synthetic_report(0, 'effect_sizing')
+        report['summary']['counts']['formed'] = 0
+        self.assertFalse(sc.score(report, dev)['agrees_with_runner'])
+        cell = report['cells'][m.sealed_keys()[0]]
+        cell['scale'] = 16
+        with self.assertRaisesRegex(ValueError, 'identity'):
+            sc.score(report, dev)
+        cell['scale'] = 1
+        deep = cell['branches']['INC']['deep']
+        deep['other'] = deep.pop('t0')
+        with self.assertRaisesRegex(ValueError, 'unpaired'):
+            sc.score(report, dev)
+
+    def test_refuses_omitted_stops_even_when_complete(self):
+        report, dev = synthetic_report(0, 'null_incumbent_also')
+        report.update(complete=True, early_stop=[])
+        with self.assertRaisesRegex(ValueError, 'early-stop'):
+            sc.score(report, dev)
+
+    def test_archive_binds_records(self):
+        report, dev = synthetic_report(0, 'effect_sizing')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            m.atomic_json(root / 'manifest.json', {k: report[k] for k in ('protocol', 'protocol_sha256')})
+            m.atomic_json(root / 'exit.json', {'exit_code': 0, 'complete': True, 'early_stop': []})
+            for k, rec in report['cells'].items():
+                m.atomic_json(root / 'cells' / f'{k}.json',
+                              {'complete': True, 'stamp': {'protocol_sha256': report['protocol_sha256']},
+                               'record': rec, 'record_sha256': m.fingerprint(rec)})
+            sc.check_archive(report, root)
+            report['cells'][sc.ANCHOR_KEY]['seconds'] += 1
+            with self.assertRaisesRegex(ValueError, 'durable cell'):
+                sc.check_archive(report, root)
+
     def test_agrees_with_runner_on_every_scenario(self):
         for seed, scenario in enumerate(m.DISCRIMINATION_SCENARIOS):
             report, dev = synthetic_report(seed, scenario)
@@ -109,6 +174,7 @@ class ScorerTest(unittest.TestCase):
     def test_refuses_wrong_constants_and_false_anchor_stop(self):
         report, dev = synthetic_report(0, 'effect_sizing')
         report['protocol']['need_streams'] = [27, 28, 28, 2]
+        report['protocol_sha256'] = m.fingerprint(report['protocol'])
         with self.assertRaises(ValueError):
             sc.score(report, dev)
         report, dev = synthetic_report(0, 'effect_sizing')
@@ -118,9 +184,67 @@ class ScorerTest(unittest.TestCase):
             sc.score(report, dev)
 
 
+class RestartTest(unittest.TestCase):
+    def setUp(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.out = self.root / 'report.json'
+        self.enterContext(patch.object(m, 'ProcessPoolExecutor', ThreadPoolExecutor))
+        self.enterContext(patch.object(m, 'MIN_FREE_GIB', 0))
+        self.worker = self.enterContext(patch.object(m.m3, 'run_cell'))
+        self.anchor = json.loads(m.DEV_REPORT.read_text())['cells'][sc.ANCHOR_KEY]
+
+    def test_anchor_only_fresh_cached_and_failed(self):
+        self.worker.return_value = self.anchor
+        for _ in range(2):
+            m.run([m.ANCHOR], self.root, self.out, anchor_record=self.anchor, anchor_only=True)
+        self.worker.assert_called_once_with(*m.ANCHOR, str(self.root), 1)
+        self.assertFalse(self.out.exists())
+        with self.assertRaisesRegex(ValueError, 'UNINTERPRETABLE'):
+            m.run([m.ANCHOR], self.root, self.out, anchor_record={}, anchor_only=True)
+        self.worker.assert_called_once()
+
+    def test_registered_dry_restart_with_saved_development_cells(self):
+        self.worker.side_effect = lambda w, s, root, scale: json.loads(m.DRY_REFERENCE_FILES[s].read_text())['record']
+        args = ([(99, 0), (99, 1)], self.root, self.out)
+        with self.assertRaises(SystemExit) as stop:
+            m.run(*args, jobs=1, scale=16, worlds=(99,), stop_after=1)
+        self.assertEqual(stop.exception.code, 3)
+        path = self.root / 'cells' / 'w99_s0.json'
+        first = path.read_bytes()
+        m.run(*args, scale=16, worlds=(99,))
+        self.assertEqual(first, path.read_bytes())
+        self.assertEqual(self.worker.call_count, 2)
+        m.require_dry_restart(self.root)
+        path.write_bytes(first + b' ')
+        with self.assertRaisesRegex(ValueError, 'restart evidence'):
+            m.require_dry_restart(self.root)
+
+    def test_simultaneous_stops_prevent_new_work_on_resume(self):
+        # Development identifiers only. Stub M3 construction validation for synthetic failures.
+        self.enterContext(patch.object(m.m3, 'validate'))
+
+        def fake(w, s, root, scale):
+            rec = copy.deepcopy(self.anchor)
+            if (w, s) != m.ANCHOR:
+                rec.update(world=w, stream=s)
+                for b in ('CYC', 'FCYC'):
+                    for group in ('shallow', 'deep'):
+                        rec['branches'][b][group] = dict.fromkeys(rec['branches'][b][group], 1.)
+            return rec
+
+        self.worker.side_effect = fake
+        worlds = (84, 85, 86, 88, 89)
+        for _ in range(2):
+            m.run(m.cells(worlds), self.root, self.out, jobs=1, worlds=worlds, anchor_record=self.anchor)
+            self.assertEqual(json.loads(self.out.read_text())['early_stop'], ['formation', 'primary'])
+            self.assertEqual(self.worker.call_count, 4)
+
+
 class ProtocolTest(unittest.TestCase):
     def test_sealed_band_and_m3_construction(self):
-        self.assertEqual(m.WORLDS, tuple(range(1130, 1140)))
+        self.assertEqual(m.cells(), [(87, 0)] + [(w, 0) for w in range(1130, 1160)])
+        self.assertEqual(m.protocol()['streams'], [0])
+        self.assertEqual(m.protocol(m.DRY_ROOT, 16, (99,))['streams'], [0, 1])
         self.assertFalse(set(m.WORLDS) & {87, 88, 89, 99})
         proto = m.protocol()
         self.assertEqual(proto['tier'], 2)

@@ -9816,3 +9816,36 @@ fresh Colab clone could not read. Verbatim tracked copies now live in `reports/m
 implementation, Google AI Ultra CCUs, clean-commit setup, one-way Drive checkpoint/resume, and M4's exact anchor gate.
 Next: protect the plan hash, dry-run both M3 dry cells at scale 16 with exact non-timing reproduction, interrupt and
 restart after one cell with orphan cleanup, then launch detached if all gates pass. No commits during the run.
+
+# M4 prelaunch audit and Amendment 1 (2026-12-18)
+
+Tier 0 design work only. No sealed data used. The original plan omitted
+within-world dependence from sizing. The three orders share all 364 tasks
+and evaluation examples. Under the .80 null, a latent work correlation of
+.05 moves false fire from 4.42% to 5.21%, and .25 gives 8.56%. At .25,
+detection at .95 falls from 81.22% to 78.10%. These are analytic sensitivity
+scenarios in `reports/m4_sealed_design/dependence.json`. The PI delegated
+the choice. Freeze `M4_INDEPENDENT_WORLDS_PLAN.md` on this commit. Use one
+stream per world for 30 worlds, spending the 20 previously reserved worlds
+instead of repeating orders. This preserves the budget and sacrifices an
+estimate of within-world order variation. The original plan stays intact.
+
+Write-time audit checked the generator, M3 branches and timing log, paired
+task IDs, thresholds, decision priority, stops, hashes, restart and independent
+scoring. Found that 41/48 minus 17/48 could miss the inclusive .5 gain bar.
+Use integer counts. The 20,000-draw rerun matched all ten stored scenarios
+exactly (`reports/m4_sealed_design/discrimination_v2.json`). Explicitly
+report overlap of formation, solve and gain alongside separate marginal bars.
+The inherited manifest also listed three streams for the two-cell dry run.
+Version 2 records the actual dry and sealed streams separately.
+
+A cached anchor could let the old Colab stop-after command reach sealed work.
+The new anchor-only mode never submits it. Require byte reuse and both dry
+comparisons before full-scale work. Recompute all futility reasons before
+resume and when multiple conditions fire together. Bound queued work, verify
+cell identity and task pairing, and compare every runner row and count,
+protocol fingerprint, exit and durable cell in independent scoring.
+22 lightweight tests passed, including simulated launcher failure and
+interruption with saved M3 records. Preregistration, adequacy and invalid
+checks passed. These checks do not replace the real restart and anchor.
+Next protect the amendment and run the gated batch after work hours.

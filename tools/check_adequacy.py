@@ -76,6 +76,7 @@ IN_SCOPE = (
     'M2_MOTIF_CYCLE_PLAN.md',
     'M3_FORK_CYCLE_PLAN.md',
     'M4_SEALED_MOTIF_CYCLE_PLAN.md',
+    'M4_INDEPENDENT_WORLDS_PLAN.md',
 )
 
 #: Explicit sentinel for a plan with no behaviour to elicit (an observational

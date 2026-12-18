@@ -1,0 +1,45 @@
+{
+  "model": "independent worlds, beta-binomial work indicators, 10 x 3 streams",
+  "within_world_work_correlation": [
+    {
+      "rho": 0,
+      "null_point_eight": 0.044177706308489564,
+      "effect_point_nine_five": 0.8121689854641528
+    },
+    {
+      "rho": 0.025,
+      "null_point_eight": 0.04808191038395953,
+      "effect_point_nine_five": 0.8086370661188058
+    },
+    {
+      "rho": 0.05,
+      "null_point_eight": 0.05206947343969249,
+      "effect_point_nine_five": 0.8052555780506097
+    },
+    {
+      "rho": 0.1,
+      "null_point_eight": 0.06025044685893352,
+      "effect_point_nine_five": 0.7988578481322965
+    },
+    {
+      "rho": 0.25,
+      "null_point_eight": 0.08564057821965596,
+      "effect_point_nine_five": 0.7810061932918416
+    },
+    {
+      "rho": 0.5,
+      "null_point_eight": 0.12465372674789675,
+      "effect_point_nine_five": 0.7459731820612553
+    },
+    {
+      "rho": 0.75,
+      "null_point_eight": 0.1431635800196026,
+      "effect_point_nine_five": 0.6897100159484775
+    },
+    {
+      "rho": 1,
+      "null_point_eight": 0.10737418235785268,
+      "effect_point_nine_five": 0.5987369390033574
+    }
+  ]
+}

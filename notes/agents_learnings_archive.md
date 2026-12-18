@@ -1899,3 +1899,17 @@ Append new full-length entries here and a condensed rule in `AGENTS.md`.
   (`requires_grad_(False)`; `o2c.consolidate` re-enables them later). The fork's slot fit then had no gradient. The dry
   run caught it before launch; the fix enables gradients on the forked slot (`3ba6f30`). A step sized on a reloaded
   substrate must still be dry-run on the in-process path: reconstruction state includes autograd flags.
+
+# M4 prelaunch review (2026-12-18)
+
+- B23. The M4 10 x 3 sample reused all teacher programs and evaluation examples
+  across orders. Even .05 correlation of latent work indicators breaks the
+  5% null target in the beta-binomial sensitivity analysis. Before allocating
+  sealed draws, choose the independent unit and size against its dependence
+  structure. See `reports/m4_sealed_design/dependence.json`.
+- B24. Python gives 0.49999999999999994 for 41/48 minus 17/48. Compare
+  integer task counts against inclusive rational thresholds. Test the exact
+  boundary and both neighbors independently in runner and scorer.
+- M4 restart. A stop after one new result can dispatch sealed work if the
+  development anchor is already cached. Constrain the submitted set itself,
+  exercise a second invocation and check all accumulated stops before refill.

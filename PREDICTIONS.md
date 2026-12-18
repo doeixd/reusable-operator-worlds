@@ -12230,3 +12230,14 @@ Forecasts (subjective probabilities, not inputs to the rule): `SEALED_REPAIRED_C
 is world-clustered formation failure making the independent-stream sizing optimistic; the incumbent suddenly solving
 deep motif tasks is considered less likely. M3's fresh 9/9 is expected to be optimistic relative to a larger sealed
 sample, as earlier development-to-sealed transitions were. Rescue may remain 0 and would not change the primary claim.
+
+# M4 sampling amendment before outcomes (2026-12-18)
+
+Supersede the unrun M4 grid from 2026-12-07 with `M4_INDEPENDENT_WORLDS_PLAN.md`.
+The full pipeline contrast, marginal thresholds, six labels and subjective
+forecasts stand. Each of 30 units is now stream 0 of an independent world
+(1130-1159). No repeat-order reliability claim. The original 4.51% simulation
+rate was conditional on independence. See the prelaunch sensitivity analysis
+in `reports/m4_sealed_design/dependence.json`. Count gains of exactly 24/48 as
+passes. Report how many worlds meet all three success criteria jointly, with
+no extra decision threshold. No sealed outcomes or revised forecasts.

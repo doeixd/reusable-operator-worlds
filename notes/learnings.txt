@@ -5338,3 +5338,5 @@ requirement: a quota of single-operation tasks, between 6 and ~16-18.
 - SY0 (2026-10-26): world-level geometric means can hide a bimodal per-task outcome; E5.1 parity hid ~40% hard tasks at depth 7-10 (reports/sy0_search_budget_census.json). Inspect per-unit distributions before arguing from aggregates.
 - SY1 (2026-10-26): a relaxed route descent's argmax is a starting point; 1-2-position discrete polish repaired every depth-7-10 failure (~6 s/task). Use descent+polish as the incumbent (reports/sy1_residual_sizing.json).
 - M3 (2026-10-29): wake terminal returned in-process has shared params frozen (novel-composition probe); reloaded model.pt does not. Dry-run any step sized on reloaded terminals through the in-process path (AGENTS E16).
+
+- M4 (2026-12-18): stress-test world dependence before counting streams as independent, use integer gains at inclusive cutoffs, and restrict anchor-only submission even on resume. See AGENTS B23-B24 and notes/agents_learnings_archive.md.

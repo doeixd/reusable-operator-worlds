@@ -308,7 +308,7 @@ unused before allocation.
 | 930-959 | O9 sealed (decision 15): O9 930-944; 945-959 used by O11 |
 | 960-989 | reserved for decision 18 (sealed depth test) |
 | 1100-1129 | C-seal sealed control flow (decision 19); 1100-1102 appear only as SeedSequence components in `audit_e7_census.py` |
-| 1130-1159 | M4 sealed motif cycle (decision 25): M4 1130-1139; 1140-1159 remain sealed |
+| 1130-1159 | M4 sealed motif cycle, Amendment 1 (2026-12-18), all 30 worlds at stream 0 only |
 
 # Implementation learnings
 
@@ -405,6 +405,10 @@ here. Tags in brackets name the episode to search for.
 22. **Look at the per-unit distribution before arguing from an aggregate**: a
     "parity" geometric mean hid ~40% hard tasks at depths 7-10 because other
     tasks beat the reference [SY0 correcting E5.1].
+23. **Size against independent units.** When streams reuse a world's tasks and examples,
+    stress-test within-world dependence before spending a sealed band [M4 Amendment 1].
+24. **Compare count differences as integers.** Floating subtraction can reject an exact
+    inclusive boundary, even with identical denominators [M4 paired gain].
 
 ## C. The three design gates (`DESIGN_ADEQUACY.md`)
 
