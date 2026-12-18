@@ -9849,3 +9849,14 @@ protocol fingerprint, exit and durable cell in independent scoring.
 interruption with saved M3 records. Preregistration, adequacy and invalid
 checks passed. These checks do not replace the real restart and anchor.
 Next protect the amendment and run the gated batch after work hours.
+
+M4 Amendment 1 frozen at `25a586a`, protected at `d8248bd`. The Colab
+notebook pins that protected revision for development gates only. Its code
+cells compile locally. No Colab runtime was used for this audit.
+Local launch planned for 18:00 Eastern on 2026-12-18 via `tools/launch_m4.py`
+at the final clean commit. The M3 dry log shows 00:27:35 to 01:11:36 UTC
+for the first completion and 01:12:03 to 02:04:22 for the restart. Allow
+roughly 1.6 hours for the two dry legs, then the anchor and sealed cells.
+The launcher uses three workers with at least 6 GiB available, otherwise two
+subject to the registered 2 GiB minimum. Check the actual stage and PID in
+`artifacts/m4_sealed_motif_cycle_v2/launch_status.json` before any action.

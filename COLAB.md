@@ -223,7 +223,7 @@ import os, subprocess, sys, time
 from pathlib import Path
 
 REPO = Path('/content/reusable-operator-worlds')
-run_name = 'm4_sealed_motif_cycle'
+run_name = 'm4_sealed_motif_cycle_v2'
 run_root = REPO / 'artifacts' / run_name
 old_exit = run_root / 'exit.json'
 if old_exit.exists():
@@ -243,9 +243,9 @@ Any stale `exit.json` from an earlier attempt is renamed, not deleted, so the mo
 run’s exit. Then monitor in a later cell:
 
 ```python
-monitor('m4_sealed_motif_cycle', (
-    'm4_sealed_motif_cycle.json',
-    'm4_sealed_motif_cycle_score.json',
+monitor('m4_sealed_motif_cycle_v2', (
+    'm4_sealed_motif_cycle_v2.json',
+    'm4_sealed_motif_cycle_v2_score.json',
 ))
 ```
 
@@ -255,7 +255,10 @@ fingerprints.
 
 # 6. M4 runbook (after the protected M4 commit is pushed)
 
-M4 uses development world 99 for its dry run and sealed worlds 1130-1139 for confirmation. The dry run does not open
+M4 Amendment 1 (`M4_INDEPENDENT_WORLDS_PLAN.md`) uses development world 99 for its dry run
+and stream 0 of worlds 1130-1159 for confirmation. Use the protected notebook commit
+`d8248bded94f004e2ad43fa941b7248879539f5d` for a fresh Colab gate attempt.
+Never run a second copy of a scheduled or active local experiment. The dry run does not open
 the sealed band. Its full-scale first step reruns M3 development cell w87_s0 and refuses to submit sealed cells unless
 every non-timing field reproduces the committed M3 record.
 
@@ -271,42 +274,27 @@ every non-timing field reproduces the committed M3 record.
 
 ## 6.2 Dry run and restart test
 
-The intentional `--stop-after 1` exit code is 3. Kill any workers left by the interrupted parent before relaunching:
+Run the following from the pinned checkout only after preflight. The first dry leg
+uses one worker and exits 3 after saving its cell hash. A repeat invocation skips
+that leg if its proof exists. The anchor invocation checks byte reuse and both
+dry references before it can submit development work.
 
 ```python
-import json, psutil, subprocess, sys
 from pathlib import Path
+import subprocess, sys
 
 REPO = Path('/content/reusable-operator-worlds')
-command = [sys.executable, '-m', 'row.experiments.m4_sealed_motif_cycle', '--dry-run', '--stop-after', '1']
-result = subprocess.run(command, cwd=REPO)
-assert result.returncode == 3, result.returncode
-run_pid = json.loads((REPO / 'artifacts/m4_sealed_motif_cycle_dry/run.pid').read_text())['pid']
-for child in psutil.process_iter(['pid', 'ppid', 'name']):
-    try:
-        if child.ppid() == run_pid:
-            print('killing orphan', child.pid, child.name())
-            child.kill()
-    except (psutil.NoSuchProcess, psutil.AccessDenied):
-        pass
+cmd = [sys.executable, '-m', 'row.experiments.m4_sealed_motif_cycle']
+if not (REPO / 'artifacts/m4_sealed_motif_cycle_v2_dry/interrupted_cell.json').exists():
+    assert subprocess.run(cmd + ['--dry-run', '--stop-after', '1'], cwd=REPO).returncode == 3
+subprocess.run(cmd + ['--dry-run'], cwd=REPO, check=True)
+subprocess.run(cmd + ['--anchor-only'], cwd=REPO, check=True)
+sync_run('m4_sealed_motif_cycle_v2_dry')
+sync_run('m4_sealed_motif_cycle_v2')
 ```
 
-Relaunch without the stop flag. The completed dry cell must be reused, the other cell must run, and both must reproduce
-M3’s dry records under the registered non-timing comparison:
-
-```python
-result = subprocess.run(
-    [sys.executable, '-m', 'row.experiments.m4_sealed_motif_cycle', '--dry-run'], cwd=REPO,
-)
-assert result.returncode == 0, result.returncode
-dry = json.loads((REPO / 'artifacts/m4_sealed_motif_cycle_dry/report.json').read_text())
-assert all(dry['dry_reproduces'].values()), dry['dry_reproduces']
-print(dry['dry_reproduces'])
-```
-
-Check `artifacts/m4_sealed_motif_cycle_dry/run.log` for `reused validated cell`; the assertion and printed
-`dry_reproduces` map are the equivalence evidence. A protocol mismatch must be resolved by investigating the mismatch
-or retiring the dry path, never by editing the frozen plan or deleting integrity checks.
+Use `--anchor-only` even when repeating a gate. An unqualified full command
+can start sealed work as soon as the development anchor passes.
 
 ## 6.3 Full sealed run
 
@@ -326,7 +314,7 @@ After exit, run the independent scorer and checks:
 !python tools/check_invalid.py
 ```
 
-Inspect `reports/m4_sealed_motif_cycle.json`, `reports/m4_sealed_motif_cycle_score.json`, the run’s `exit.json`, and
+Inspect `reports/m4_sealed_motif_cycle_v2.json`, `reports/m4_sealed_motif_cycle_v2_score.json`, the run’s `exit.json`, and
 `run.log`. Exit code 0 alone is not the scientific verdict. Run `sync_run(...)` once more after scoring so the
 independent score and final operational records reach Drive.
 
@@ -341,16 +329,16 @@ import shutil
 
 REPO = Path('/content/reusable-operator-worlds')
 DRIVE_ROOT = Path('/content/drive/MyDrive/ROW_runs')
-run_name = 'm4_sealed_motif_cycle'
-src = DRIVE_ROOT / run_name
-dst = REPO / 'artifacts' / run_name
-assert src.exists(), src
-for path in src.rglob('*'):
-    if path.is_file():
-        rel = path.relative_to(src)
-        target = dst / rel
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(path, target)
+for run_name in ('m4_sealed_motif_cycle_v2_dry', 'm4_sealed_motif_cycle_v2'):
+    src = DRIVE_ROOT / run_name
+    dst = REPO / 'artifacts' / run_name
+    assert src.exists(), src
+    for path in src.rglob('*'):
+        if path.is_file():
+            rel = path.relative_to(src)
+            target = dst / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, target)
 ```
 
 Relaunch the exact same command. The runner must validate completed-cell hashes and protocol identity, reuse those
@@ -361,13 +349,13 @@ request to force resume.
 
 After independent scoring and all checks pass, preserve at least:
 
-- `reports/m4_sealed_motif_cycle.json` and its independent score;
-- `artifacts/m4_sealed_motif_cycle/cells/`;
+- `reports/m4_sealed_motif_cycle_v2.json` and its independent score;
+- `artifacts/m4_sealed_motif_cycle_v2/cells/`;
 - `run.log`, `status.json`, `manifest.json`, `precondition.json`, `exit.json`, and any `error.json`;
 - the console log and dry-run reproduction records;
 - the exact commit and package-version printout.
 
-The runner also copies operational records into `reports/m4_sealed_motif_cycle_20261207/`. Archive that directory when
+The runner also copies operational records into `reports/m4_sealed_motif_cycle_v2_20261218/`. Archive that directory when
 present. Download the Drive archive to the main checkout, review it, and commit verified milestones from the main
 checkout. Do not put GitHub credentials or other secrets into the public notebook or repository.
 
