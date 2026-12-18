@@ -18,6 +18,7 @@ import time
 import traceback
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, as_completed
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -255,7 +256,7 @@ def require_dry_restart(root=DRY_ROOT):
 
 
 def run(todo_cells, root=ROOT, output=OUTPUT, jobs=JOBS, scale=1, stop_after=None,
-        worlds=WORLDS, anchor_record=None, reference=None, anchor_only=False):
+        worlds=WORLDS, anchor_record=None, reference=None, anchor_only=False, submit_until=None):
     if anchor_only and (todo_cells != [ANCHOR] or anchor_record is None):
         raise ValueError('anchor-only requires exactly the development anchor')
     if scale == 1 and (anchor_record is None or (not anchor_only and todo_cells != cells(worlds))):
@@ -309,11 +310,17 @@ def run(todo_cells, root=ROOT, output=OUTPUT, jobs=JOBS, scale=1, stop_after=Non
                 with ProcessPoolExecutor(max_workers=pool_jobs) as pool:
                     futures = {}
                     waiting = iter(batch)
+                    deferred = False
 
                     def fill():
-                        while len(futures) < pool_jobs and not stopped:
+                        nonlocal deferred
+                        while len(futures) < pool_jobs and not stopped and not deferred:
                             cell = next(waiting, None)
                             if cell is None:
+                                break
+                            if submit_until is not None and datetime.now() >= submit_until:
+                                deferred = True
+                                log_line(root / 'run.log', f'PAUSE: submission deadline {submit_until}, draining workers')
                                 break
                             futures[pool.submit(m3.run_cell, *cell, str(root), scale)] = cell
                             log_line(root / 'run.log', f'cell submitted {key_of(*cell)}')
@@ -357,6 +364,9 @@ def run(todo_cells, root=ROOT, output=OUTPUT, jobs=JOBS, scale=1, stop_after=Non
                             log_line(root / 'run.log', f'STOP after {finished} cells (restart test)')
                             raise SystemExit(3)
                         fill()
+                    if deferred and not stopped:
+                        # Operational interruption only. Do not create a scientific report or exit record.
+                        raise SystemExit(4)
 
             if anchor_record is not None:
                 anchor_key = key_of(*ANCHOR)
@@ -398,8 +408,12 @@ def run(todo_cells, root=ROOT, output=OUTPUT, jobs=JOBS, scale=1, stop_after=Non
                 REPORT_DIR.mkdir(parents=True, exist_ok=True)
                 for name in ('run.log', 'status.json', 'manifest.json', 'precondition.json', 'exit.json'):
                     shutil.copy2(root / name, REPORT_DIR / name)
-        except SystemExit:
-            _status(root, 'interrupted', len(records), total, [], started, note='restart test')
+        except SystemExit as exc:
+            if exc.code == 4:
+                log_line(root / 'run.log', 'PAUSED until next work window, all running cells saved')
+                _status(root, 'paused', len(records), total, [], started, note='submission deadline')
+            else:
+                _status(root, 'interrupted', len(records), total, [], started, note='restart test')
             raise
         except BaseException:
             _status(root, 'failed', len(records), total, [], started)
@@ -429,6 +443,8 @@ def main():
         print(f'M4 discrimination report: {DISCRIMINATION_REPORT}')
         return
     require_clean_code(OUTPUT)
+    deadline = os.environ.get('ROW_SUBMIT_UNTIL')
+    submit_until = datetime.fromisoformat(deadline) if deadline else None
     if args.dry_run:
         dry_cells = [(DRY_WORLD, 0), (DRY_WORLD, 1)]
         olds = {key_of(w, s): json.loads((DEV_DRY_CELLS / f'{key_of(w, s)}.json').read_text())['record']
@@ -439,17 +455,17 @@ def main():
                                        for key, old in olds.items()}}
 
         run(dry_cells, root=DRY_ROOT, output=DRY_ROOT / 'report.json', jobs=1 if args.stop_after else 2, scale=DRY_SCALE,
-            stop_after=args.stop_after, worlds=(DRY_WORLD,), reference=dry_reference)
+            stop_after=args.stop_after, worlds=(DRY_WORLD,), reference=dry_reference, submit_until=submit_until)
         checks = json.loads((DRY_ROOT / 'report.json').read_text())['dry_reproduces']
         print('M4 dry reproduction:', checks)
         return
     require_dry_restart()
     dev_anchor = json.loads(DEV_REPORT.read_text())['cells'][key_of(*ANCHOR)]
     if args.anchor_only:
-        run([ANCHOR], jobs=1, anchor_record=dev_anchor, anchor_only=True)
+        run([ANCHOR], jobs=1, anchor_record=dev_anchor, anchor_only=True, submit_until=submit_until)
         print('M4 development anchor reproduced')
         return
-    run(cells(), jobs=args.jobs, anchor_record=dev_anchor,
+    run(cells(), jobs=args.jobs, anchor_record=dev_anchor, submit_until=submit_until,
         reference=lambda records, stopped: {'summary': summarize(records, dev_anchor)})
     print(f'M4 sealed report: {OUTPUT}')
 

@@ -35,6 +35,9 @@ def verify_checkout(commit):
 def step(stage, args, expected=0):
     status(stage, command=args)
     code = subprocess.run([sys.executable, '-u', *args]).returncode
+    if code == 4 and args[:len(RUN)] == RUN:
+        status('paused', resume_stage=stage)
+        raise SystemExit(4)
     if code != expected:
         raise RuntimeError(f'{stage} exited {code}, expected {expected}')
 

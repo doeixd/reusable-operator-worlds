@@ -35,3 +35,13 @@ class LaunchTest(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, 'anchor'):
             launch.launch('test', datetime.now())
         self.assertEqual(self.run_cmd.call_args.args[0][-1], '--anchor-only')
+
+    def test_pause_never_scores(self):
+        def pause(cmd):
+            return launch.subprocess.CompletedProcess(cmd, 4) if '--jobs' in cmd else self.fake(cmd)
+        self.run_cmd.side_effect = pause
+        with self.assertRaises(SystemExit) as end:
+            launch.launch('test', datetime.now())
+        self.assertEqual(end.exception.code, 4)
+        launch.status.assert_called_with('paused', resume_stage='sealed')
+        self.assertIn('--jobs', self.run_cmd.call_args.args[0])

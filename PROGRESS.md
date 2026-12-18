@@ -9860,3 +9860,21 @@ roughly 1.6 hours for the two dry legs, then the anchor and sealed cells.
 The launcher uses three workers with at least 6 GiB available, otherwise two
 subject to the registered 2 GiB minimum. Check the actual stage and PID in
 `artifacts/m4_sealed_motif_cycle_v2/launch_status.json` before any action.
+
+# Overnight boundary for M4 (2026-12-18)
+
+The PI needs the computer free before 07:00. Replaced the waiting standalone
+launcher at c4cc4b2 before any dry or sealed gates ran. The local nightly
+task now starts Codex and the gated M4 launcher at 18:00 Eastern. M4 accepts
+no new cells from 04:45. Active workers can finish until the supervisor's
+06:45 cutoff. The next night reuses validated completed cells at the same
+launch commit. A worker interrupted at the hard cutoff must restart its
+unfinished cell from initialization. Check the scheduler's m4.json alongside
+launch_status.json before taking action. Preserve HEAD across pauses.
+
+Operational exit 4 writes a paused status without a verdict or score. A
+registered stop reached during drain still takes precedence. No change to
+the frozen plan, M3 worker, pairing, thresholds or scorer. The 23 targeted
+tests passed, including a simulated deadline with byte-identical reuse,
+late anchor refusal and no scoring on pause. A separate Windows scheduler
+probe verified cutoff of a detached test worker and a Codex read-only run.

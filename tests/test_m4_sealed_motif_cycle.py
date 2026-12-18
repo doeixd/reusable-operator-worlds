@@ -2,6 +2,7 @@ import copy
 import json
 import tempfile
 import unittest
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from unittest.mock import patch
@@ -218,6 +219,32 @@ class RestartTest(unittest.TestCase):
         path.write_bytes(first + b' ')
         with self.assertRaisesRegex(ValueError, 'restart evidence'):
             m.require_dry_restart(self.root)
+
+    def test_nightly_pause_drains_and_resumes_without_a_verdict(self):
+        self.worker.side_effect = lambda w, s, root, scale: json.loads(m.DRY_REFERENCE_FILES[s].read_text())['record']
+        args = ([(99, 0), (99, 1)], self.root, self.out)
+        with patch.object(m, 'datetime') as clock:
+            clock.now.side_effect = [datetime(2026, 12, 19, 4), datetime(2026, 12, 19, 5)]
+            with self.assertRaises(SystemExit) as stop:
+                m.run(*args, jobs=1, scale=16, worlds=(99,), submit_until=datetime(2026, 12, 19, 5))
+        self.assertEqual(stop.exception.code, 4)
+        self.assertEqual(self.worker.call_count, 1)
+        self.assertFalse(self.out.exists())
+        self.assertFalse((self.root / 'exit.json').exists())
+        self.assertEqual(json.loads((self.root / 'status.json').read_text())['state'], 'paused')
+        cell = self.root / 'cells' / 'w99_s0.json'
+        first = cell.read_bytes()
+        m.run(*args, scale=16, worlds=(99,))
+        self.assertEqual(self.worker.call_count, 2)
+        self.assertEqual(first, cell.read_bytes())
+        self.assertTrue(json.loads(self.out.read_text())['complete'])
+
+    def test_late_anchor_does_not_dispatch(self):
+        with self.assertRaises(SystemExit) as stop:
+            m.run([m.ANCHOR], self.root, self.out, anchor_record=self.anchor,
+                  anchor_only=True, submit_until=datetime.min)
+        self.assertEqual(stop.exception.code, 4)
+        self.worker.assert_not_called()
 
     def test_simultaneous_stops_prevent_new_work_on_resume(self):
         # Development identifiers only. Stub M3 construction validation for synthetic failures.

@@ -12,7 +12,10 @@ The PI delegated the sample decision. Use `M4_INDEPENDENT_WORLDS_PLAN.md`
 over the original M4 plan. One stream in each of 30 worlds replaces three
 in each of ten after a pre-data sensitivity check found excess false fire
 under modest world dependence. The entire 1130-1159 band is allocated.
-No sealed result yet. Launch after work hours on the reference host.
+No sealed result yet. The nightly scheduler handles launch and resume.
+M4 stops submitting cells at 04:45 local time and the nightly task stops
+its workers by 06:45. Preserve the launch commit across overnight pauses.
+Check `~/.codex/row-nightly/m4.json` for the queue and cutoff state.
 Check `artifacts/m4_sealed_motif_cycle_v2/launch_status.json` for the stage,
 then `status.json` and `run.log` there for sealed progress. Do not launch
 a second copy or change HEAD during the run. Decision 18 remains deferred.
