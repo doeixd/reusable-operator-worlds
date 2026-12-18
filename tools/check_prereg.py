@@ -120,6 +120,7 @@ FROZEN = {
     "M2_MOTIF_CYCLE_PLAN.md": "3c093fe",
     "M3_FORK_CYCLE_PLAN.md": "665a7bf",
     "M4_SEALED_MOTIF_CYCLE_PLAN.md": "52cbefe",
+    "M4_INDEPENDENT_WORLDS_PLAN.md": "25a586a",
 }
 
 #: STATUS-cited paths acknowledged ABSENT from this disk, each with its reason. The module
