@@ -1,0 +1,215 @@
+{
+  "tasks": 316,
+  "final_nmse": {
+    "mean": 1.3836489590623335,
+    "median": 0.84304458626142,
+    "minimum": 0.007691510785377531,
+    "maximum": 7.510768784781638,
+    "forward_order": {
+      "slope_per_task": -0.008672125839796083,
+      "task_index_correlation": -0.5038537398638827
+    },
+    "reverse_order": {
+      "slope_per_task": 0.008672125839796076,
+      "task_index_correlation": 0.5038537398638829
+    }
+  },
+  "criteria": {
+    "0.02": {
+      "median": 129.0,
+      "censored_fraction": 0.9462025316455697,
+      "forward_order": {
+        "slope_per_task": -0.02371977341829196,
+        "task_index_correlation": -0.18969066490314943
+      },
+      "reverse_order": {
+        "slope_per_task": 0.023719773418291682,
+        "task_index_correlation": 0.1896906649031497
+      },
+      "early_quarter_mean": 129.0,
+      "late_quarter_mean": 124.79746835443038
+    },
+    "0.05": {
+      "median": 129.0,
+      "censored_fraction": 0.8354430379746836,
+      "forward_order": {
+        "slope_per_task": -0.14401362988992303,
+        "task_index_correlation": -0.39335273017336625
+      },
+      "reverse_order": {
+        "slope_per_task": 0.1440136298899225,
+        "task_index_correlation": 0.39335273017336614
+      },
+      "early_quarter_mean": 129.0,
+      "late_quarter_mean": 96.67088607594937
+    },
+    "0.1": {
+      "median": 129.0,
+      "censored_fraction": 0.7563291139240507,
+      "forward_order": {
+        "slope_per_task": -0.23305191261506417,
+        "task_index_correlation": -0.4850792787432291
+      },
+      "reverse_order": {
+        "slope_per_task": 0.23305191261506403,
+        "task_index_correlation": 0.4850792787432292
+      },
+      "early_quarter_mean": 129.0,
+      "late_quarter_mean": 75.43037974683544
+    }
+  },
+  "zero_shot_nmse": {
+    "early_quarter_mean": 3.5361268072553598,
+    "late_quarter_mean": 1.9317352211296532,
+    "slope_per_task": -0.006114228680877357,
+    "task_index_correlation": -0.5451835907502545
+  },
+  "model": "rotated_discrete_fast",
+  "order": "forward",
+  "cumulative_prequential_nll": 55738818.76570068,
+  "cumulative_prequential_gaussian_log_loss": 55738818.76570068,
+  "cumulative_prequential_quantized_target_log_loss": 59327480.16208901,
+  "target_precision": 0.00390625,
+  "prequential_gaussian_log_loss_per_online_example": 1378.0364607817614,
+  "prequential_gaussian_log_loss_per_target_scalar": 86.12727879886009,
+  "prequential_quantized_target_bits_per_online_example": 2116.0863681340034,
+  "compute_accounting": {
+    "training_forward_multiply_adds_per_sample": 16320,
+    "inference_multiply_adds_per_sample": 1280,
+    "note": "training evaluates all relaxed slots; backward and optimizer operations excluded"
+  },
+  "shared_parameter_count": 6156,
+  "task_state_scalar_count": 18960,
+  "world_functional_reuse": {
+    "configured_rho": 1.0,
+    "probe_examples": 512,
+    "tasks_compared": 16,
+    "mean_pairwise_residual_correlation": 1.0,
+    "mean_pairwise_residual_normalized_distance": 0.0
+  },
+  "routing": {
+    "mean_entropy_nats": 1.1220269203186035,
+    "mean_max_coefficient": 0.5797496438026428,
+    "active_operators": 12,
+    "usage_counts": [
+      711,
+      32,
+      105,
+      81,
+      90,
+      71,
+      58,
+      57,
+      110,
+      110,
+      60,
+      95
+    ],
+    "tasks_per_operator": [
+      267,
+      30,
+      78,
+      77,
+      72,
+      64,
+      51,
+      54,
+      98,
+      94,
+      52,
+      78
+    ],
+    "position_usage": [
+      [
+        34,
+        6,
+        42,
+        36,
+        9,
+        32,
+        9,
+        14,
+        56,
+        24,
+        21,
+        33
+      ],
+      [
+        78,
+        12,
+        26,
+        20,
+        19,
+        11,
+        22,
+        15,
+        17,
+        54,
+        18,
+        24
+      ],
+      [
+        144,
+        6,
+        15,
+        14,
+        42,
+        15,
+        10,
+        18,
+        17,
+        19,
+        2,
+        14
+      ],
+      [
+        199,
+        7,
+        17,
+        2,
+        8,
+        9,
+        13,
+        7,
+        14,
+        11,
+        12,
+        17
+      ],
+      [
+        256,
+        1,
+        5,
+        9,
+        12,
+        4,
+        4,
+        3,
+        6,
+        2,
+        7,
+        7
+      ]
+    ],
+    "final_temperature": 0.1
+  },
+  "novel_composition": {
+    "teacher_route": [
+      4,
+      2,
+      5,
+      2,
+      0
+    ],
+    "nmse_by_support": {
+      "0": 1.7565371404261365,
+      "1": 1.7849902504434947,
+      "2": 2.1342195356859124,
+      "4": 2.06549151798358,
+      "8": 1.9757024572972626,
+      "16": 1.922563480571194,
+      "32": 1.9771656324481275
+    }
+  },
+  "novel_composition_checkpoints": []
+}

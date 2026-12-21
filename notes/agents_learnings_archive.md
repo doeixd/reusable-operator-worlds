@@ -1913,3 +1913,20 @@ Append new full-length entries here and a condensed rule in `AGENTS.md`.
 - M4 restart. A stop after one new result can dispatch sealed work if the
   development anchor is already cached. Constrain the submitted set itself,
   exercise a second invocation and check all accumulated stops before refill.
+
+# C13. Challenge the executor and the search separately, 2026-12-20
+
+An optimization failure can reflect the choice of search procedure.
+On M1 world 83, fitting affine functions from examples of single-step
+tasks allowed a forward and inverse search to solve the held-out tasks
+without motif boundaries. Fitting whole three-step tasks also supplied a
+working dictionary. Both use researcher-designed search. A claim that
+mining is necessary must address both alternatives. Account for map
+fitting, caching and search as well as route length.
+
+Before investing in a new generator, measure the component of query
+outputs orthogonal to augmented query inputs. It lower-bounds every
+fixed affine program on those examples. It licenses no generalization
+estimate and does not constrain state-dependent routing. Check that the
+nonlinear reference succeeds where this bound binds. See
+`reports/m1_affine_20261220/README.md` for evidence and scope.

@@ -1,0 +1,7 @@
+# Preserve the source bytes used by the M1 and M3 development audits.
+m1_sizing/w83_s0.json text eol=crlf
+m1_sizing/w83_s1.json text eol=crlf
+m1_sizing/logs/w83_s*.out.txt text eol=crlf
+/m2_motif_cycle.json text eol=lf
+/m3_fork_cycle.json text eol=lf
+/g1v_tanh_probe.json text eol=lf

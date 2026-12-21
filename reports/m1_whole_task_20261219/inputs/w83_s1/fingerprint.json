@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "resolved_config_sha256": "de79ecb9bdbef0c17d90a54dc165919dff73bf950d34a26ef46b0552b7f49584",
+  "git_commit": "470a8e89936ea3c83931e4ec47930a9ee31cba30",
+  "model_family": "rotated_discrete_fast",
+  "world_seed": 83,
+  "model_seed": 5000,
+  "configured_rho": 1.0,
+  "program_length": 5,
+  "hidden_width": null,
+  "task_embedding_dim": null,
+  "operator_rank": 8,
+  "operator_slots": 12,
+  "step_code_dim": null,
+  "hypernetwork_hidden_dim": null,
+  "global_learning_rate": 0.001,
+  "task_learning_rate": 0.05,
+  "replay_ratio": 1.0,
+  "learnable_alpha": true,
+  "operator_activation": "tanh",
+  "backfilled_from_resolved_config": false
+}

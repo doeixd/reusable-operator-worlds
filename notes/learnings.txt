@@ -5340,3 +5340,5 @@ requirement: a quota of single-operation tasks, between 6 and ~16-18.
 - M3 (2026-10-29): wake terminal returned in-process has shared params frozen (novel-composition probe); reloaded model.pt does not. Dry-run any step sized on reloaded terminals through the in-process path (AGENTS E16).
 
 - M4 (2026-12-18): stress-test world dependence before counting streams as independent, use integer gains at inclusive cutoffs, and restrict anchor-only submission even on resume. See AGENTS B23-B24 and notes/agents_learnings_archive.md.
+
+- 2026-12-20 M1/G1V (C13): challenge mining with whole-task fits and flat forward/inverse affine search. Use the query input span to bound fixed affine programs separately from search. See reports/m1_affine_20261220/README.md.

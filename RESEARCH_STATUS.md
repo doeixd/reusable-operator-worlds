@@ -6,6 +6,23 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Fresh-task synthesis after M4, 2026-12-20
+
+**Exploratory.** On M1 world 83 a library of affine maps fitted to single-step
+tasks solved 24/24 held-out depth-nine tasks from one pair each, searching
+lengths 1–9 without motifs. Whole-task fits also sufficed with boundaries.
+M1 correction and the M3 route and exposure audits are in the latest ledger
+entries. See `reports/m1_affine_20261220/README.md` for methods and costs.
+
+The next decision is whether nonlinear operators support **fresh** programs
+where the affine alternative cannot execute. On G1V's trained tasks a fixed
+affine program cannot reach .20, while the archived neural terminal cleared
+that descriptive bar on 319/320. G1V remains closed at its failed .05 rule.
+For a separate exploratory design, first verify a development terminal
+reconstruction and exclude trained and probed programs. Compare execution,
+ordinary search and simpler estimators before investing in a learned writer.
+No successor is registered or running. Keep the V1 lifetime ledger separate.
+
 # M4 closed, 2026-12-20 Eastern
 
 **SEALED_REPAIRED_CYCLE_SOLVES** at 343a0f2. Amendment 1, stream 0 only,

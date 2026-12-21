@@ -2281,3 +2281,20 @@ block structure, anchors and search. It leaves open the cost of inferring
 a program on a new task and the utility of mined blocks beyond a simpler
 library of solved tasks. See M4_INDEPENDENT_WORLDS_PLAN.md and
 `reports/m4_sealed_motif_cycle_v2_score.json`.
+
+# Addendum, 2026-12-20. Limits of the synthesis claim
+
+The M1 development result on new tasks has a simple alternative. In one
+world, affine maps fitted to single-step tasks and a supplied search
+over lengths one through nine solved all 24 held-out deep tasks from one
+example each. The original M1 neural method also solved all 24 in each
+of two orders. Its query error matched or improved on the mapped reference
+in 46 of 48 evaluations, correcting the earlier pointwise claim.
+
+A separate check on G1V's trained nonlinear tasks found that the part of
+each target outside the affine span already exceeded .354 normalized
+error. Its neural endpoint cleared .20 in 319 of 320 tasks, although it
+failed the registered .05 formation criterion. That contrast motivates
+a fresh nonlinear task test. Neither study shows that learned program
+writing or mining lowers total lifetime cost. See the exploratory audits
+in `reports/m1_affine_20261220/` and `reports/m1_whole_task_20261219/`.

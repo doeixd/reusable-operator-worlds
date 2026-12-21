@@ -12273,3 +12273,33 @@ identities were diagnostic only. This is evidence for end-of-stream
 repair and executable routing. It leaves fresh-task program inference,
 learned writing, other search methods and transfer open. The sealed
 band is spent.
+
+# M1 correction and development controls, 2026-12-20
+
+Withdraw the strict 48/48 at-or-better-than-MAPPED reading in the October
+27 M1 sizing record. It is 46/48. In order 1, rows 13 and 21 (one-based),
+MINED versus MAPPED query NMSE was .035223 versus .033601 and .037485
+versus .037105. The .20 descriptive count remains 48/48. No registered
+decision changes. See `reports/m1_whole_task_20261219/README.md`.
+
+**Exploratory.** The fresh M1 panel does not require mining. A different
+learner fitted affine maps on standalone tasks and searched triples.
+An even broader challenge to specificity came from fitting just length-one
+anchors. Searching lengths 1–9 from a single support pair without supplied
+cuts also solved all 24 deep tasks on world 83, order 0. The search rule,
+radius, allowed lengths, affine form and availability of single-step
+examples were supplied. The radius was chosen after the earlier analysis.
+There is no matched-cost comparison, learned writer or independent-world
+replication. See `reports/m1_affine_20261220/README.md`.
+
+The two forked M3 development streams support lower terminal error but
+cannot identify whether the changed assignments caused it. The M3
+exposure screen also leaves little evidence for unseen joins. See
+`reports/m3_route_audit_20261218/` and `reports/m3_transfer_gate_20261218/`.
+None of these post-hoc findings alters M4's specified pipeline contrast.
+
+**Hypothesis only.** A fresh nonlinear composition test could separate
+operator reuse from the affine alternative. The G1V query-space bound rules
+out fixed affine programs on those trained tasks. Transfer to unseen
+programs, the cost of constructing a nonlinear library and the advantage
+over cheaper nonlinear alternatives remain open. G1V stays FAILS.

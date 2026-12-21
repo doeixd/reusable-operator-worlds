@@ -448,6 +448,10 @@ here. Tags in brackets name the episode to search for.
     impostor** (Q^L ~ P roots); make the plain form the start [B2-hard].
 12. **A gate reading a shared state sends gradient into its producer**; decide
     explicitly and test detached vs attached [B2-online].
+13. **Test a simpler executable library.** On rotated tasks compare affine
+    maps fitted to whole short tasks and to anchors, including forward and
+    inverse search. Check affine execution limits before attributing a win
+    to neural operators or mining [M1 affine control, G1V projection].
 
 ## D. Substantive findings that shape design
 

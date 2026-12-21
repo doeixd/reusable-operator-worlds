@@ -1,0 +1,122 @@
+[
+  {
+    "world": 83,
+    "all_repeated": 72,
+    "optimistic_ties": 12,
+    "certain_18": 12,
+    "optimistic_18": 39,
+    "edges": {
+      "all": 78,
+      "required": 18,
+      "cut": 2,
+      "min": 11,
+      "max": 14,
+      "bags": 8
+    },
+    "distinct_contexts": 57,
+    "edges_only": 0,
+    "s0_actual": 10
+  },
+  {
+    "world": 84,
+    "all_repeated": 98,
+    "optimistic_ties": 13,
+    "certain_18": 13,
+    "optimistic_18": 72,
+    "edges": {
+      "all": 79,
+      "required": 25,
+      "cut": 2,
+      "min": 13,
+      "max": 24,
+      "bags": 17
+    },
+    "distinct_contexts": 82,
+    "edges_only": 62
+  },
+  {
+    "world": 85,
+    "all_repeated": 86,
+    "optimistic_ties": 20,
+    "certain_18": 31,
+    "optimistic_18": 65,
+    "edges": {
+      "all": 79,
+      "required": 21,
+      "cut": 2,
+      "min": 13,
+      "max": 16,
+      "bags": 10
+    },
+    "distinct_contexts": 72,
+    "edges_only": 24
+  },
+  {
+    "world": 86,
+    "all_repeated": 97,
+    "optimistic_ties": 12,
+    "certain_18": 12,
+    "optimistic_18": 76,
+    "edges": {
+      "all": 77,
+      "required": 25,
+      "cut": 2,
+      "min": 17,
+      "max": 24,
+      "bags": 14
+    },
+    "distinct_contexts": 96,
+    "edges_only": 0
+  },
+  {
+    "world": 87,
+    "all_repeated": 87,
+    "optimistic_ties": 4,
+    "certain_18": 4,
+    "optimistic_18": 46,
+    "edges": {
+      "all": 80,
+      "required": 17,
+      "cut": 2,
+      "min": 4,
+      "max": 12,
+      "bags": 16
+    },
+    "distinct_contexts": 78,
+    "edges_only": 0
+  },
+  {
+    "world": 88,
+    "all_repeated": 97,
+    "optimistic_ties": 14,
+    "certain_18": 51,
+    "optimistic_18": 51,
+    "edges": {
+      "all": 74,
+      "required": 21,
+      "cut": 2,
+      "min": 14,
+      "max": 17,
+      "bags": 13
+    },
+    "distinct_contexts": 61,
+    "edges_only": 38
+  },
+  {
+    "world": 89,
+    "all_repeated": 93,
+    "optimistic_ties": 5,
+    "certain_18": 5,
+    "optimistic_18": 38,
+    "edges": {
+      "all": 68,
+      "required": 22,
+      "cut": 2,
+      "min": 14,
+      "max": 21,
+      "bags": 12
+    },
+    "distinct_contexts": 85,
+    "edges_only": 14
+  }
+]

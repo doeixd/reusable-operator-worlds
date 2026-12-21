@@ -9911,3 +9911,54 @@ branch search times summed over worlds were 36,472 s INC, 7,766 s CYC,
 any repeated short search. Timers exclude shared wake, common re-routing,
 subsequent sleep and terminal evaluation. These are descriptive worker
 times, with no matched lifetime cost or fresh-task rate claim.
+
+# Development audits and M1 correction, 2026-12-20
+
+Tier 0, exploratory. The October 27 M1 sizing entry overstated the
+pointwise comparison. Of 48 paired query scores, MINED was lower than
+MAPPED six times, equal 40 and higher twice. All 48 remained below .20.
+The two orders share 24 tasks (23 distinct programs). Recount and
+snapshot in `reports/m1_whole_task_20261219/`. All 48 enumeration
+winners are expressible with the six most frequent post-sleep standalone
+three-step routes under the documented bounds. Ties could change choices.
+The panel check found 57–96 matched pairs per development world 83–89
+if a new shallow-only lifetime were used. Every eligible embedded block
+also occurred at a short program's edge. Both PowerShell audits, the
+60-allocation verification and the independent Node recount reproduced.
+
+M3 development only. `reports/m3_route_audit_20261218/` reproduced byte
+for byte and both tests passed. On the two forked streams, terminal query
+NMSE decreased on all 96 deep tasks, including 13 with unchanged recorded
+pre-sleep routes. Conflicting slot assignments to repeated teacher operations
+within a route fell from 78 to zero. These are diagnostic labels. Sleep
+also changes weights and task codes. In `reports/m3_transfer_gate_20261218/`
+only 11 of 518 unused M3 triples had two previously unseen joins after
+screening all offsets. Of 432 FCYC routes, 430 were certified as enumeration
+winners before sleep, including every eventual solve. Recount matched the
+archived JSON. The proposed wake replay was never run.
+
+# Simple executable alternatives, 2026-12-20
+
+Tier 0 retrospective development work during M4, kept in ignored paths
+until M4 review. `reports/m1_affine_20261220/` contains methods, per-task
+scores, costs and independent checks. Rebuilt M1 example arrays matched
+the original stream builder. One support pair sufficed for diverse whole
+three-step affine fits on 24/24 held-out tasks in each order. First-six
+controls passed 8 and 11. Direct least squares passed 0 at one, 24 at
+64. The whole-task programs remained unchanged through 128 examples.
+Conditional new-task quantized costs over 24 x 128 examples were 230,505
+and 230,770 nats against direct 482,949. Excludes lifetime acquisition.
+
+Order 0 only, flat forward and inverse search using just single-step
+training pairs found a working program from one pair on all 216 test tasks
+(lengths 3, 4, 5, 9). Only the 24 deep tasks were also held out in M1.
+Worst deep query NMSE .004083, conditional cost 230,870 nats. A second
+search reproduced all selections and a cyclic shift of the deep support
+outputs gave 0/24. Search times exclude fitting and scoring in the flat
+case. See the archive for the separate cost and storage ledger.
+
+A separate diagnostic on G1V's 320 trained depth-three tasks found a
+fixed affine lower bound above .354 on each query set. QR and centered
+SVD agreed within 1e-11. The stored RR_SLEEP terminal beat each bound
+and passed .20 on 319 tasks. The original .05 formation rule still fails
+in all five worlds. No fresh nonlinear solver was tested here.

@@ -1,0 +1,4320 @@
+{
+  "M2": {
+    "worlds": {
+      "84": {
+        "unseen_permutations": {
+          "253": [
+            "235",
+            "352",
+            "523"
+          ],
+          "050": [],
+          "044": [],
+          "215": [
+            "251",
+            "512"
+          ],
+          "102": [
+            "012",
+            "120",
+            "201"
+          ],
+          "254": [
+            "245",
+            "452",
+            "524"
+          ]
+        },
+        "new_by_unseen_joins": [
+          147,
+          24,
+          0
+        ],
+        "exposed3": 92,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "044",
+            "050",
+            "102",
+            "215",
+            "253",
+            "254"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "522401453",
+        "matched": [
+          {
+            "zero": "044102050",
+            "one": "044050102"
+          },
+          {
+            "zero": "050044215",
+            "one": "044050215"
+          },
+          {
+            "zero": "044253050",
+            "one": "044050253"
+          },
+          {
+            "zero": "044254050",
+            "one": "044050254"
+          },
+          {
+            "zero": "050102215",
+            "one": "102215050"
+          },
+          {
+            "zero": "050215253",
+            "one": "215050253"
+          },
+          {
+            "zero": "050215254",
+            "one": "215050254"
+          }
+        ],
+        "both_new": [],
+        "distinct9": 45,
+        "standalone": {
+          "253": 9,
+          "050": 5,
+          "044": 7,
+          "215": 9,
+          "102": 16,
+          "254": 7
+        }
+      },
+      "86": {
+        "unseen_permutations": {
+          "152": [],
+          "125": [],
+          "134": [
+            "143",
+            "314",
+            "431"
+          ],
+          "322": [],
+          "233": [],
+          "102": [
+            "120"
+          ]
+        },
+        "new_by_unseen_joins": [
+          136,
+          34,
+          1
+        ],
+        "exposed3": 96,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "102",
+            "125",
+            "134",
+            "152",
+            "233",
+            "322"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "534435403",
+        "matched": [
+          {
+            "zero": "102125233",
+            "one": "125102233"
+          },
+          {
+            "zero": "125322102",
+            "one": "102322125"
+          },
+          {
+            "zero": "102134233",
+            "one": "102233134"
+          },
+          {
+            "zero": "102134322",
+            "one": "102322134"
+          },
+          {
+            "zero": "102152233",
+            "one": "102233152"
+          },
+          {
+            "zero": "102152322",
+            "one": "102322152"
+          },
+          {
+            "zero": "233322102",
+            "one": "102233322"
+          },
+          {
+            "zero": "125134233",
+            "one": "134233125"
+          },
+          {
+            "zero": "125152233",
+            "one": "152233125"
+          },
+          {
+            "zero": "125233322",
+            "one": "233125322"
+          }
+        ],
+        "both_new": [
+          "102233125"
+        ],
+        "distinct9": 45,
+        "standalone": {
+          "152": 11,
+          "125": 9,
+          "134": 8,
+          "322": 16,
+          "233": 12,
+          "102": 15
+        }
+      },
+      "85": {
+        "unseen_permutations": {
+          "544": [],
+          "353": [],
+          "512": [
+            "152",
+            "215"
+          ],
+          "053": [
+            "503"
+          ],
+          "452": [],
+          "254": []
+        },
+        "new_by_unseen_joins": [
+          149,
+          20,
+          2
+        ],
+        "exposed3": 91,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "053",
+            "254",
+            "353",
+            "452",
+            "512",
+            "544"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "451330524",
+        "matched": [],
+        "both_new": [
+          "353353353",
+          "512512512"
+        ],
+        "distinct9": 45,
+        "standalone": {
+          "544": 8,
+          "353": 12,
+          "512": 9,
+          "053": 15,
+          "452": 8,
+          "254": 8
+        }
+      }
+    },
+    "branches": [
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              10,
+              3,
+              10,
+              3,
+              10,
+              0,
+              3,
+              10,
+              0
+            ],
+            "improved": false,
+            "index": 36,
+            "solved": false,
+            "id": "task_2f13cc6b6c760035"
+          }
+        ],
+        "max_rank": 11,
+        "counts": [
+          43,
+          30,
+          29,
+          29,
+          28,
+          28,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          47,
+          48
+        ],
+        "polish": 251856,
+        "solved": 47,
+        "key": "w84_s0",
+        "certified_solved": [
+          29,
+          47,
+          47
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          46,
+          31,
+          30,
+          29,
+          29,
+          28,
+          8,
+          7,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          30,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w84_s1",
+        "certified_solved": [
+          30,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          46,
+          31,
+          30,
+          29,
+          29,
+          28,
+          8,
+          7,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          30,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w84_s2",
+        "certified_solved": [
+          30,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              9,
+              3,
+              1,
+              9,
+              1,
+              2,
+              9
+            ],
+            "improved": true,
+            "index": 0,
+            "solved": true,
+            "id": "task_02dee758988cb7c9"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              2,
+              9,
+              8,
+              1,
+              4,
+              3,
+              1,
+              9
+            ],
+            "improved": true,
+            "index": 1,
+            "solved": true,
+            "id": "task_958e77d21a01efff"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              4,
+              1,
+              4,
+              1,
+              3,
+              3
+            ],
+            "improved": false,
+            "index": 4,
+            "solved": true,
+            "id": "task_3c74737b9db12427"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              1,
+              3,
+              5,
+              1,
+              3,
+              10,
+              7,
+              7
+            ],
+            "improved": true,
+            "index": 9,
+            "solved": true,
+            "id": "task_0a792b607b085141"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              3,
+              1,
+              5,
+              9,
+              1,
+              3
+            ],
+            "improved": false,
+            "index": 18,
+            "solved": true,
+            "id": "task_6a5b534587d968a1"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              1,
+              3,
+              3,
+              10,
+              7,
+              7
+            ],
+            "improved": false,
+            "index": 20,
+            "solved": true,
+            "id": "task_f1db6974050346cd"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              9,
+              3,
+              1,
+              5,
+              1,
+              3,
+              3
+            ],
+            "improved": false,
+            "index": 22,
+            "solved": true,
+            "id": "task_41f7be4bd056b444"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              1,
+              4,
+              3,
+              1,
+              5,
+              1,
+              2,
+              5
+            ],
+            "improved": false,
+            "index": 25,
+            "solved": true,
+            "id": "task_c4d2dcada3b08ac3"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              8,
+              1,
+              4,
+              8,
+              1,
+              4
+            ],
+            "improved": false,
+            "index": 27,
+            "solved": true,
+            "id": "task_e4b4bbd98ed899f8"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              1,
+              3,
+              3,
+              3,
+              1,
+              9
+            ],
+            "improved": false,
+            "index": 30,
+            "solved": true,
+            "id": "task_a4d66765c89be474"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              9,
+              3,
+              1,
+              5,
+              4,
+              1,
+              4
+            ],
+            "improved": false,
+            "index": 32,
+            "solved": true,
+            "id": "task_2af83368a635bf57"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              3,
+              1,
+              5,
+              1,
+              2,
+              5
+            ],
+            "improved": false,
+            "index": 34,
+            "solved": true,
+            "id": "task_08e44b101a358d03"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              2,
+              5,
+              8,
+              1,
+              4,
+              3,
+              1,
+              5
+            ],
+            "improved": false,
+            "index": 35,
+            "solved": true,
+            "id": "task_5b5708ddadbc671d"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              1,
+              3,
+              8,
+              1,
+              4,
+              10,
+              7,
+              7
+            ],
+            "improved": false,
+            "index": 36,
+            "solved": true,
+            "id": "task_d92d9ef19ba65c8d"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              5,
+              8,
+              1,
+              4,
+              3,
+              1,
+              5
+            ],
+            "improved": false,
+            "index": 37,
+            "solved": true,
+            "id": "task_5248f731950bc56d"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              9,
+              3,
+              1,
+              9,
+              3,
+              1,
+              5
+            ],
+            "improved": false,
+            "index": 39,
+            "solved": true,
+            "id": "task_0319e8b22e67f0ed"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              7,
+              4,
+              1,
+              4,
+              1,
+              3,
+              3
+            ],
+            "improved": false,
+            "index": 41,
+            "solved": true,
+            "id": "task_a017a70d8d5cf7bc"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              1,
+              4,
+              9,
+              1,
+              3,
+              1,
+              2,
+              9
+            ],
+            "improved": true,
+            "index": 43,
+            "solved": true,
+            "id": "task_2ce2ddfdad03d625"
+          }
+        ],
+        "max_rank": 9,
+        "counts": [
+          34,
+          33,
+          33,
+          27,
+          21,
+          19,
+          16,
+          14,
+          9,
+          7,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          25,
+          30,
+          44
+        ],
+        "polish": 252154,
+        "solved": 48,
+        "key": "w85_s0",
+        "certified_solved": [
+          25,
+          30,
+          44
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          32,
+          32,
+          32,
+          28,
+          26,
+          25,
+          11,
+          6,
+          6,
+          5,
+          5,
+          4
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          31,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w85_s1",
+        "certified_solved": [
+          31,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              8,
+              4,
+              8,
+              9,
+              0,
+              10,
+              3,
+              6,
+              1
+            ],
+            "improved": true,
+            "index": 0,
+            "solved": false,
+            "id": "task_02dee758988cb7c9"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              11,
+              2,
+              9,
+              5,
+              2,
+              9,
+              1,
+              5
+            ],
+            "improved": true,
+            "index": 1,
+            "solved": false,
+            "id": "task_958e77d21a01efff"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              0,
+              0,
+              8,
+              0,
+              2,
+              9,
+              5,
+              2
+            ],
+            "improved": true,
+            "index": 6,
+            "solved": false,
+            "id": "task_f0b32d99f78d710c"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              1,
+              0,
+              9,
+              1,
+              4,
+              8,
+              3,
+              10
+            ],
+            "improved": true,
+            "index": 9,
+            "solved": false,
+            "id": "task_0a792b607b085141"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              7,
+              7,
+              9,
+              11,
+              2,
+              1,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 14,
+            "solved": false,
+            "id": "task_6bd8608708e460be"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              11,
+              2,
+              0,
+              1,
+              6,
+              6,
+              9,
+              7
+            ],
+            "improved": true,
+            "index": 18,
+            "solved": false,
+            "id": "task_6a5b534587d968a1"
+          },
+          {
+            "kept": true,
+            "route": [
+              7,
+              4,
+              7,
+              1,
+              3,
+              4,
+              8,
+              11,
+              6
+            ],
+            "improved": true,
+            "index": 20,
+            "solved": false,
+            "id": "task_f1db6974050346cd"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              11,
+              2,
+              0,
+              1,
+              6,
+              8,
+              3,
+              11
+            ],
+            "improved": true,
+            "index": 27,
+            "solved": false,
+            "id": "task_e4b4bbd98ed899f8"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              11,
+              2,
+              0,
+              5,
+              11,
+              11,
+              1,
+              6
+            ],
+            "improved": true,
+            "index": 30,
+            "solved": false,
+            "id": "task_a4d66765c89be474"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              1,
+              7,
+              1,
+              7,
+              9,
+              5,
+              2
+            ],
+            "improved": false,
+            "index": 34,
+            "solved": false,
+            "id": "task_08e44b101a358d03"
+          },
+          {
+            "kept": true,
+            "route": [
+              1,
+              8,
+              2,
+              5,
+              9,
+              1,
+              1,
+              9,
+              1
+            ],
+            "improved": true,
+            "index": 36,
+            "solved": false,
+            "id": "task_d92d9ef19ba65c8d"
+          }
+        ],
+        "max_rank": 7,
+        "counts": [
+          36,
+          33,
+          32,
+          32,
+          27,
+          19,
+          11,
+          7,
+          6,
+          5,
+          5,
+          4
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          37,
+          38
+        ],
+        "polish": 251961,
+        "solved": 37,
+        "key": "w85_s2",
+        "certified_solved": [
+          29,
+          37,
+          37
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              2,
+              5,
+              8,
+              2,
+              5,
+              8,
+              1,
+              1,
+              7
+            ],
+            "improved": false,
+            "index": 5,
+            "solved": false,
+            "id": "task_be062f0ffa344248"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              1,
+              2,
+              8,
+              1,
+              2,
+              1,
+              1,
+              3
+            ],
+            "improved": false,
+            "index": 10,
+            "solved": false,
+            "id": "task_53b0bfd4fe46c69b"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              11,
+              9,
+              1,
+              2,
+              5,
+              6,
+              0,
+              1
+            ],
+            "improved": false,
+            "index": 12,
+            "solved": false,
+            "id": "task_46326bac28113069"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              1,
+              8,
+              8,
+              1,
+              2,
+              1,
+              1,
+              3
+            ],
+            "improved": true,
+            "index": 14,
+            "solved": false,
+            "id": "task_54850102aa634509"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              0,
+              11,
+              1,
+              1,
+              7,
+              1,
+              2,
+              5
+            ],
+            "improved": true,
+            "index": 16,
+            "solved": false,
+            "id": "task_6d85f7424092f0f8"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              6,
+              1,
+              2,
+              5,
+              8,
+              6,
+              0,
+              1
+            ],
+            "improved": true,
+            "index": 18,
+            "solved": false,
+            "id": "task_cff90faeb60795df"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              0,
+              1,
+              1,
+              1,
+              7,
+              0,
+              11,
+              3
+            ],
+            "improved": false,
+            "index": 19,
+            "solved": false,
+            "id": "task_1554f96b55000899"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              11,
+              1,
+              4,
+              0,
+              1,
+              6,
+              0,
+              1
+            ],
+            "improved": true,
+            "index": 20,
+            "solved": false,
+            "id": "task_81eefe81b29d1f8e"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              10,
+              3,
+              5,
+              11,
+              7,
+              8,
+              1,
+              2
+            ],
+            "improved": true,
+            "index": 21,
+            "solved": false,
+            "id": "task_1cb69e0680c10cee"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              1,
+              1,
+              1,
+              0,
+              11,
+              3,
+              1,
+              8
+            ],
+            "improved": true,
+            "index": 22,
+            "solved": false,
+            "id": "task_c8936f7bc2ff4a3e"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              0,
+              1,
+              1,
+              2,
+              7,
+              3,
+              4,
+              1
+            ],
+            "improved": true,
+            "index": 25,
+            "solved": false,
+            "id": "task_17fabd7605eaa2ec"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              11,
+              3,
+              1,
+              1,
+              7,
+              2,
+              5,
+              8
+            ],
+            "improved": false,
+            "index": 30,
+            "solved": false,
+            "id": "task_b0987044740a61e0"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              0,
+              3,
+              7,
+              1,
+              11,
+              3,
+              1,
+              1
+            ],
+            "improved": true,
+            "index": 33,
+            "solved": false,
+            "id": "task_96d7e26ac9357d85"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              1,
+              11,
+              2,
+              1,
+              11,
+              8,
+              5,
+              2
+            ],
+            "improved": true,
+            "index": 34,
+            "solved": false,
+            "id": "task_517a1779d4e9784b"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              1,
+              5,
+              2,
+              11,
+              5,
+              3,
+              8,
+              11
+            ],
+            "improved": true,
+            "index": 37,
+            "solved": false,
+            "id": "task_57aff162d9bc12d9"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              3,
+              2,
+              8,
+              1,
+              11,
+              3,
+              1,
+              2
+            ],
+            "improved": true,
+            "index": 40,
+            "solved": false,
+            "id": "task_e369a97c63ecbb06"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              1,
+              8,
+              3,
+              2,
+              1,
+              11,
+              11
+            ],
+            "improved": true,
+            "index": 42,
+            "solved": false,
+            "id": "task_77c3f04f801fdcf1"
+          },
+          {
+            "kept": false,
+            "route": [
+              11,
+              1,
+              1,
+              6,
+              0,
+              1,
+              7,
+              8,
+              11
+            ],
+            "improved": true,
+            "index": 46,
+            "solved": false,
+            "id": "task_274b3a751b669609"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              1,
+              8,
+              6,
+              2,
+              5,
+              8,
+              1,
+              5
+            ],
+            "improved": true,
+            "index": 47,
+            "solved": false,
+            "id": "task_ee070ef8f79d8bf1"
+          }
+        ],
+        "max_rank": 12,
+        "counts": [
+          35,
+          35,
+          32,
+          25,
+          22,
+          7,
+          6,
+          5,
+          4,
+          null,
+          3,
+          null
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          28,
+          29,
+          34
+        ],
+        "polish": 252361,
+        "solved": 25,
+        "key": "w86_s0",
+        "certified_solved": [
+          25,
+          25,
+          25
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              0,
+              6,
+              7,
+              3,
+              1,
+              3,
+              0,
+              5,
+              11
+            ],
+            "improved": false,
+            "index": 5,
+            "solved": true,
+            "id": "task_be062f0ffa344248"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              8,
+              6,
+              0,
+              5,
+              11
+            ],
+            "improved": false,
+            "index": 7,
+            "solved": true,
+            "id": "task_19d69e8ae6b1cc0e"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              5,
+              5,
+              0,
+              8,
+              6,
+              3,
+              1,
+              3
+            ],
+            "improved": false,
+            "index": 9,
+            "solved": true,
+            "id": "task_3d03246c79221941"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              6,
+              7,
+              3,
+              1,
+              3,
+              0,
+              7,
+              6
+            ],
+            "improved": false,
+            "index": 10,
+            "solved": true,
+            "id": "task_53b0bfd4fe46c69b"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              6,
+              6,
+              3,
+              1,
+              3,
+              0,
+              5,
+              11
+            ],
+            "improved": false,
+            "index": 15,
+            "solved": true,
+            "id": "task_cac725b83d83979e"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              7,
+              6,
+              0,
+              6,
+              7
+            ],
+            "improved": false,
+            "index": 16,
+            "solved": true,
+            "id": "task_6d85f7424092f0f8"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              8,
+              6,
+              3,
+              1,
+              3
+            ],
+            "improved": false,
+            "index": 24,
+            "solved": true,
+            "id": "task_22480b5c84bedb79"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              6,
+              7,
+              0,
+              8,
+              6
+            ],
+            "improved": false,
+            "index": 25,
+            "solved": true,
+            "id": "task_17fabd7605eaa2ec"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              6,
+              6,
+              3,
+              1,
+              3,
+              5,
+              6,
+              6
+            ],
+            "improved": false,
+            "index": 26,
+            "solved": true,
+            "id": "task_8f118e12a4d25ac8"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              6,
+              7,
+              0,
+              5,
+              11
+            ],
+            "improved": false,
+            "index": 30,
+            "solved": true,
+            "id": "task_b0987044740a61e0"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              7,
+              6,
+              0,
+              8,
+              6
+            ],
+            "improved": false,
+            "index": 32,
+            "solved": true,
+            "id": "task_d053415213e71549"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              6,
+              7,
+              3,
+              1,
+              3,
+              5,
+              6,
+              6
+            ],
+            "improved": false,
+            "index": 34,
+            "solved": true,
+            "id": "task_517a1779d4e9784b"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              6,
+              6,
+              0,
+              8,
+              6,
+              3,
+              1,
+              3
+            ],
+            "improved": false,
+            "index": 36,
+            "solved": true,
+            "id": "task_de780ae772b6921f"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              1,
+              3,
+              0,
+              5,
+              11,
+              0,
+              6,
+              7
+            ],
+            "improved": false,
+            "index": 42,
+            "solved": true,
+            "id": "task_77c3f04f801fdcf1"
+          }
+        ],
+        "max_rank": 7,
+        "counts": [
+          40,
+          37,
+          31,
+          24,
+          23,
+          19,
+          19,
+          8,
+          6,
+          6,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          23,
+          34,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w86_s1",
+        "certified_solved": [
+          23,
+          34,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              0,
+              4,
+              2,
+              1,
+              7,
+              7,
+              10
+            ],
+            "improved": true,
+            "index": 0,
+            "solved": false,
+            "id": "task_755f31b887ceeac8"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              11,
+              3,
+              0,
+              7,
+              7,
+              0,
+              0
+            ],
+            "improved": false,
+            "index": 1,
+            "solved": false,
+            "id": "task_69e1c5366c7f7352"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              7,
+              8,
+              0,
+              0,
+              11,
+              7,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 2,
+            "solved": false,
+            "id": "task_ab1b4ec8f550dd4c"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              7,
+              5,
+              7,
+              2,
+              10,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 3,
+            "solved": false,
+            "id": "task_c47dda49628d9098"
+          },
+          {
+            "kept": false,
+            "route": [
+              8,
+              7,
+              0,
+              3,
+              7,
+              1,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 5,
+            "solved": false,
+            "id": "task_be062f0ffa344248"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              8,
+              7,
+              0,
+              3,
+              2,
+              3,
+              0,
+              7
+            ],
+            "improved": false,
+            "index": 6,
+            "solved": false,
+            "id": "task_76a43a360d5f8eae"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              7,
+              8,
+              11,
+              2,
+              3,
+              10,
+              11
+            ],
+            "improved": true,
+            "index": 7,
+            "solved": false,
+            "id": "task_19d69e8ae6b1cc0e"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              3,
+              10,
+              3,
+              0,
+              7,
+              10,
+              2,
+              1
+            ],
+            "improved": true,
+            "index": 8,
+            "solved": false,
+            "id": "task_13904f27962181f1"
+          },
+          {
+            "kept": false,
+            "route": [
+              11,
+              2,
+              2,
+              8,
+              3,
+              3,
+              0,
+              3,
+              0
+            ],
+            "improved": true,
+            "index": 9,
+            "solved": false,
+            "id": "task_3d03246c79221941"
+          },
+          {
+            "kept": false,
+            "route": [
+              11,
+              10,
+              0,
+              3,
+              0,
+              11,
+              8,
+              4,
+              2
+            ],
+            "improved": true,
+            "index": 10,
+            "solved": false,
+            "id": "task_53b0bfd4fe46c69b"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              8,
+              7,
+              4,
+              2,
+              1,
+              7,
+              8,
+              7
+            ],
+            "improved": false,
+            "index": 11,
+            "solved": false,
+            "id": "task_a44ace3bc8a288d3"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              0,
+              7,
+              0,
+              0,
+              6,
+              5,
+              7
+            ],
+            "improved": false,
+            "index": 12,
+            "solved": false,
+            "id": "task_46326bac28113069"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              0,
+              7,
+              0,
+              0,
+              9,
+              7,
+              9
+            ],
+            "improved": true,
+            "index": 13,
+            "solved": false,
+            "id": "task_159598d7035930c5"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              3,
+              2,
+              3,
+              0,
+              11,
+              0,
+              3,
+              2
+            ],
+            "improved": false,
+            "index": 14,
+            "solved": false,
+            "id": "task_54850102aa634509"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              2,
+              8,
+              3,
+              0,
+              7,
+              7,
+              8,
+              7
+            ],
+            "improved": true,
+            "index": 15,
+            "solved": false,
+            "id": "task_cac725b83d83979e"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              3,
+              11,
+              6,
+              9,
+              7,
+              3,
+              0,
+              11
+            ],
+            "improved": true,
+            "index": 16,
+            "solved": false,
+            "id": "task_6d85f7424092f0f8"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              8,
+              7,
+              3,
+              7,
+              11,
+              3,
+              7
+            ],
+            "improved": true,
+            "index": 17,
+            "solved": false,
+            "id": "task_112cec1e1994743c"
+          },
+          {
+            "kept": true,
+            "route": [
+              4,
+              7,
+              8,
+              1,
+              8,
+              8,
+              5,
+              4,
+              11
+            ],
+            "improved": true,
+            "index": 18,
+            "solved": false,
+            "id": "task_cff90faeb60795df"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              8,
+              7,
+              3,
+              7,
+              7,
+              5,
+              7,
+              10
+            ],
+            "improved": true,
+            "index": 19,
+            "solved": false,
+            "id": "task_1554f96b55000899"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              0,
+              6,
+              7,
+              3,
+              4,
+              3,
+              2
+            ],
+            "improved": true,
+            "index": 20,
+            "solved": false,
+            "id": "task_81eefe81b29d1f8e"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              2,
+              8,
+              3,
+              8,
+              11,
+              3,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 21,
+            "solved": false,
+            "id": "task_1cb69e0680c10cee"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              2,
+              3,
+              10,
+              0,
+              7,
+              0,
+              7,
+              9
+            ],
+            "improved": true,
+            "index": 22,
+            "solved": false,
+            "id": "task_c8936f7bc2ff4a3e"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              0,
+              10,
+              5,
+              0,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 23,
+            "solved": false,
+            "id": "task_ad798ac7c72344b7"
+          },
+          {
+            "kept": false,
+            "route": [
+              0,
+              7,
+              9,
+              4,
+              2,
+              1,
+              0,
+              3,
+              2
+            ],
+            "improved": false,
+            "index": 24,
+            "solved": false,
+            "id": "task_22480b5c84bedb79"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              0,
+              6,
+              0,
+              3,
+              7,
+              11,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 25,
+            "solved": false,
+            "id": "task_17fabd7605eaa2ec"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              0,
+              7,
+              7,
+              9,
+              3,
+              6,
+              8,
+              7
+            ],
+            "improved": true,
+            "index": 26,
+            "solved": false,
+            "id": "task_8f118e12a4d25ac8"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              1,
+              11,
+              3,
+              0,
+              7,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 27,
+            "solved": false,
+            "id": "task_d3ab4b2842b0310e"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              0,
+              0,
+              3,
+              0,
+              7,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 28,
+            "solved": false,
+            "id": "task_7efe0d8eaa02f8a7"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              0,
+              0,
+              3,
+              2,
+              3,
+              0,
+              11
+            ],
+            "improved": false,
+            "index": 30,
+            "solved": false,
+            "id": "task_b0987044740a61e0"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              9,
+              3,
+              3,
+              0,
+              11,
+              5,
+              11,
+              10
+            ],
+            "improved": true,
+            "index": 31,
+            "solved": false,
+            "id": "task_a629a7af5c46dc43"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              7,
+              5,
+              3,
+              2,
+              7,
+              10,
+              3,
+              4
+            ],
+            "improved": true,
+            "index": 32,
+            "solved": false,
+            "id": "task_d053415213e71549"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              0,
+              7,
+              8,
+              7,
+              7,
+              8,
+              7
+            ],
+            "improved": false,
+            "index": 33,
+            "solved": false,
+            "id": "task_96d7e26ac9357d85"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              8,
+              2,
+              1,
+              5,
+              0,
+              0,
+              7,
+              9
+            ],
+            "improved": true,
+            "index": 34,
+            "solved": false,
+            "id": "task_517a1779d4e9784b"
+          },
+          {
+            "kept": false,
+            "route": [
+              6,
+              2,
+              2,
+              3,
+              0,
+              7,
+              2,
+              8,
+              7
+            ],
+            "improved": true,
+            "index": 35,
+            "solved": false,
+            "id": "task_91d1c7e5734528f3"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              7,
+              2,
+              7,
+              8,
+              7,
+              5,
+              7,
+              2
+            ],
+            "improved": false,
+            "index": 36,
+            "solved": false,
+            "id": "task_de780ae772b6921f"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              0,
+              7,
+              11,
+              10,
+              1,
+              3,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 37,
+            "solved": false,
+            "id": "task_57aff162d9bc12d9"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              7,
+              5,
+              7,
+              2,
+              4,
+              7,
+              9
+            ],
+            "improved": true,
+            "index": 38,
+            "solved": false,
+            "id": "task_66edc29847e76904"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              3,
+              2,
+              11,
+              11,
+              3,
+              7,
+              0,
+              0
+            ],
+            "improved": true,
+            "index": 39,
+            "solved": false,
+            "id": "task_a10ae4426c3f27fa"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              2,
+              11,
+              4,
+              7,
+              0,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 40,
+            "solved": false,
+            "id": "task_e369a97c63ecbb06"
+          },
+          {
+            "kept": false,
+            "route": [
+              7,
+              3,
+              7,
+              3,
+              0,
+              11,
+              2,
+              7,
+              0
+            ],
+            "improved": true,
+            "index": 42,
+            "solved": false,
+            "id": "task_77c3f04f801fdcf1"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              2,
+              1,
+              0,
+              3,
+              2,
+              8,
+              4,
+              2
+            ],
+            "improved": false,
+            "index": 43,
+            "solved": false,
+            "id": "task_46029966bc66e4e4"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              0,
+              2,
+              0,
+              7,
+              8,
+              5,
+              7,
+              2
+            ],
+            "improved": true,
+            "index": 44,
+            "solved": false,
+            "id": "task_b3517c89b2bc4ea3"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              3,
+              3,
+              3,
+              0,
+              11,
+              3,
+              0,
+              7
+            ],
+            "improved": true,
+            "index": 45,
+            "solved": false,
+            "id": "task_2cfead3334b4e45a"
+          },
+          {
+            "kept": false,
+            "route": [
+              11,
+              0,
+              7,
+              3,
+              0,
+              11,
+              4,
+              11,
+              0
+            ],
+            "improved": true,
+            "index": 46,
+            "solved": false,
+            "id": "task_274b3a751b669609"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              0,
+              2,
+              3,
+              2,
+              7,
+              9,
+              4,
+              7
+            ],
+            "improved": true,
+            "index": 47,
+            "solved": false,
+            "id": "task_ee070ef8f79d8bf1"
+          }
+        ],
+        "max_rank": 12,
+        "counts": [
+          31,
+          24,
+          20,
+          17,
+          16,
+          10,
+          5,
+          5,
+          4,
+          4,
+          4,
+          3
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          3,
+          3,
+          13
+        ],
+        "polish": 252976,
+        "solved": 1,
+        "key": "w86_s2",
+        "certified_solved": [
+          1,
+          1,
+          1
+        ],
+        "branch": "CYC"
+      }
+    ],
+    "status": "exploratory development records only",
+    "source_sha256": "c8e88aba3b1dc9d2c0f91e01c00b45f3273e4e745e849bdc2105f4cc1b7b32b0",
+    "hashes": {
+      "w84_s1": [
+        "27FCF9DA05388562D66608A9BDB60C7CC3F1B5B269F5870BD12EEF1594A7C2EC",
+        "D9BE38B23C61E76C352A8F8D52D00E5A06D8222EB4649D9C0301D038476378F5"
+      ],
+      "w85_s2": [
+        "CA6889D9E8E3D34CBE095BCD8A87463E2142E23E6979F4435E298227D869E235",
+        "B56962D630872855A01422610A87D30D693702032BF1CBA967C1F42F8AC98E51"
+      ],
+      "w84_s2": [
+        "DA5912C2566D8058E123166BDA77508F6AEC6F9DBA04D7C1B644530C365DC397",
+        "96A1852908378E6DF7D0E88A3EBBD2499FA4A4ECD6032460475DCAB9D34CD9AE"
+      ],
+      "w86_s2": [
+        "C55F10A4C6A3D287F1EC5A6D4D7A2BCFA75866616BCA96C6BB43F675C521BB4B",
+        "A02E258FE78C44822F3BFB5A81B01224DCAB0F2F1900A083D33B31E2442CCEEF"
+      ],
+      "w85_s1": [
+        "F77F8E6B7847AECA522F5ECF51F6921EF3EB20721C1F124E955BAF33CBBBE4AA",
+        "6F3CFA159AC37597BD56E2058EC613B37762709CBCB72E7EC027E2177870F8C3"
+      ],
+      "w84_s0": [
+        "D2E6B6E55515F863B15FBEE243A5377DBDD908AAD4DA6D471BA75031D9501DF6",
+        "CFDCDE08484FFB4BF01A1CB5E869D4E346BA34CD5E699E0FEE47AE7976D8C28F"
+      ],
+      "w85_s0": [
+        "27D3008DABFDD3D771F6AC358CE356323570861A1BA5121424B94CAB7261D9B1",
+        "ABC9A1B90725BFD935E8ACAFD6022FC1098CB0001062E7D20FC8F277E3AB17DB"
+      ],
+      "w86_s0": [
+        "82ED94514E654A22BDC93C81F822E2E522EE62A58643309304AC89E24ABF122D",
+        "2F2ADD179AB7A8C854C83CCD50D6D7993AFF10210F73F65A9DB8FCA69316547A"
+      ],
+      "w86_s1": [
+        "9E16983E9966948F1E631961D16D41B0807C63A1ED73B067DA730C2CD1E99E6D",
+        "105F6B3A9228A4B0E6E5E83C15479C4F95012D805F654ED2FAA2F89A98DFBDFF"
+      ]
+    }
+  },
+  "M3": {
+    "worlds": {
+      "89": {
+        "unseen_permutations": {
+          "334": [],
+          "034": [
+            "043",
+            "304"
+          ],
+          "305": [
+            "035",
+            "350"
+          ],
+          "053": [
+            "035",
+            "350"
+          ],
+          "533": [],
+          "351": []
+        },
+        "new_by_unseen_joins": [
+          150,
+          20,
+          2
+        ],
+        "exposed3": 83,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "034",
+            "053",
+            "305",
+            "334",
+            "351",
+            "533"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "223000041",
+        "matched": [],
+        "both_new": [
+          "053053053",
+          "533533533"
+        ],
+        "distinct9": 44,
+        "standalone": {
+          "334": 15,
+          "034": 13,
+          "305": 9,
+          "053": 11,
+          "533": 14,
+          "351": 11
+        }
+      },
+      "87": {
+        "unseen_permutations": {
+          "543": [
+            "453"
+          ],
+          "034": [
+            "304"
+          ],
+          "050": [],
+          "052": [
+            "250"
+          ],
+          "422": [],
+          "431": [
+            "134"
+          ]
+        },
+        "new_by_unseen_joins": [
+          108,
+          58,
+          7
+        ],
+        "exposed3": 97,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "034",
+            "050",
+            "052",
+            "422",
+            "431",
+            "543"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "003450404",
+        "matched": [
+          {
+            "zero": "034050422",
+            "one": "034422050"
+          },
+          {
+            "zero": "543034050",
+            "one": "034050543"
+          },
+          {
+            "zero": "034052422",
+            "one": "034422052"
+          },
+          {
+            "zero": "422034431",
+            "one": "034422431"
+          },
+          {
+            "zero": "034431543",
+            "one": "034543431"
+          },
+          {
+            "zero": "050052543",
+            "one": "052050543"
+          },
+          {
+            "zero": "050422543",
+            "one": "422050543"
+          },
+          {
+            "zero": "050431543",
+            "one": "050543431"
+          },
+          {
+            "zero": "052422543",
+            "one": "052543422"
+          },
+          {
+            "zero": "052431543",
+            "one": "431543052"
+          },
+          {
+            "zero": "543431422",
+            "one": "431543422"
+          }
+        ],
+        "both_new": [
+          "034543052",
+          "034543050",
+          "034543422",
+          "050543052",
+          "050543050",
+          "050543422",
+          "543050543"
+        ],
+        "distinct9": 43,
+        "standalone": {
+          "543": 9,
+          "034": 10,
+          "050": 13,
+          "052": 13,
+          "422": 9,
+          "431": 14
+        }
+      },
+      "88": {
+        "unseen_permutations": {
+          "120": [
+            "021",
+            "102",
+            "210"
+          ],
+          "241": [
+            "142",
+            "214",
+            "421"
+          ],
+          "341": [
+            "143",
+            "314",
+            "431"
+          ],
+          "200": [],
+          "440": [],
+          "534": [
+            "354",
+            "435",
+            "543"
+          ]
+        },
+        "new_by_unseen_joins": [
+          139,
+          32,
+          2
+        ],
+        "exposed3": 93,
+        "proposed_split": {
+          "novel_window_hits": 0,
+          "reference_extra_hits": 0,
+          "ring": [
+            "120",
+            "200",
+            "241",
+            "341",
+            "440",
+            "534"
+          ],
+          "distinct_complete": 96
+        },
+        "probe": "414000334",
+        "matched": [
+          {
+            "zero": "120200534",
+            "one": "120534200"
+          },
+          {
+            "zero": "120241341",
+            "one": "120341241"
+          },
+          {
+            "zero": "120534241",
+            "one": "120241534"
+          },
+          {
+            "zero": "200241341",
+            "one": "200341241"
+          },
+          {
+            "zero": "200534241",
+            "one": "200241534"
+          },
+          {
+            "zero": "200341534",
+            "one": "341534200"
+          },
+          {
+            "zero": "200440534",
+            "one": "440534200"
+          },
+          {
+            "zero": "241341440",
+            "one": "341241440"
+          },
+          {
+            "zero": "241341534",
+            "one": "241534341"
+          },
+          {
+            "zero": "534241440",
+            "one": "241534440"
+          }
+        ],
+        "both_new": [
+          "241534200",
+          "341241534"
+        ],
+        "distinct9": 43,
+        "standalone": {
+          "120": 10,
+          "241": 13,
+          "341": 4,
+          "200": 11,
+          "440": 9,
+          "534": 12
+        }
+      }
+    },
+    "branches": [
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          35,
+          31,
+          30,
+          29,
+          24,
+          21,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s0",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          34,
+          32,
+          32,
+          32,
+          24,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s0",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          41,
+          33,
+          32,
+          32,
+          32,
+          24,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s1",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          41,
+          33,
+          32,
+          32,
+          32,
+          24,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s1",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          41,
+          34,
+          32,
+          32,
+          32,
+          24,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s2",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          41,
+          34,
+          32,
+          32,
+          32,
+          24,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          29,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w87_s2",
+        "certified_solved": [
+          29,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": true,
+            "route": [
+              0,
+              3,
+              1,
+              1,
+              11,
+              11,
+              2,
+              6,
+              9
+            ],
+            "improved": true,
+            "index": 22,
+            "solved": false,
+            "id": "task_a7a590bcbcf3e3cc"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              3,
+              3,
+              2,
+              4,
+              8,
+              4,
+              10,
+              0
+            ],
+            "improved": true,
+            "index": 28,
+            "solved": false,
+            "id": "task_7fe82f0a780537f8"
+          }
+        ],
+        "max_rank": 6,
+        "counts": [
+          38,
+          37,
+          32,
+          31,
+          31,
+          29,
+          9,
+          8,
+          7,
+          7,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          27,
+          46,
+          46
+        ],
+        "polish": 251856,
+        "solved": 46,
+        "key": "w88_s0",
+        "certified_solved": [
+          27,
+          46,
+          46
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": true,
+            "route": [
+              0,
+              3,
+              1,
+              1,
+              11,
+              11,
+              2,
+              6,
+              9
+            ],
+            "improved": true,
+            "index": 22,
+            "solved": false,
+            "id": "task_a7a590bcbcf3e3cc"
+          },
+          {
+            "kept": false,
+            "route": [
+              4,
+              3,
+              3,
+              2,
+              4,
+              8,
+              4,
+              10,
+              0
+            ],
+            "improved": true,
+            "index": 28,
+            "solved": false,
+            "id": "task_7fe82f0a780537f8"
+          }
+        ],
+        "max_rank": 6,
+        "counts": [
+          38,
+          37,
+          32,
+          31,
+          31,
+          29,
+          9,
+          8,
+          7,
+          7,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          27,
+          46,
+          46
+        ],
+        "polish": 251856,
+        "solved": 46,
+        "key": "w88_s0",
+        "certified_solved": [
+          27,
+          46,
+          46
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              9,
+              8,
+              1,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 7,
+            "solved": true,
+            "id": "task_f9319c736a6abece"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              7,
+              11,
+              11,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 8,
+            "solved": true,
+            "id": "task_8a7f44225d8f9a84"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 11,
+            "solved": true,
+            "id": "task_03d9d3beb3e46651"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              9,
+              8,
+              1,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 12,
+            "solved": true,
+            "id": "task_637dba47e971c92d"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              9,
+              8,
+              1,
+              8,
+              8,
+              11
+            ],
+            "improved": false,
+            "index": 16,
+            "solved": true,
+            "id": "task_2fb717fbf8d67b99"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              1,
+              7,
+              11,
+              10,
+              10,
+              1
+            ],
+            "improved": false,
+            "index": 25,
+            "solved": true,
+            "id": "task_ba0fdc610d45862f"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              2,
+              10,
+              10
+            ],
+            "improved": false,
+            "index": 26,
+            "solved": true,
+            "id": "task_0c4e65bf46cd8fcf"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              8,
+              8,
+              11,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 32,
+            "solved": true,
+            "id": "task_055dd7b79c06e4e8"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              9,
+              8,
+              1,
+              7,
+              11,
+              11
+            ],
+            "improved": false,
+            "index": 35,
+            "solved": true,
+            "id": "task_35c7f6bdbcad7eba"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              7,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 39,
+            "solved": true,
+            "id": "task_fe58dbeced949e36"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              10,
+              10,
+              1,
+              7,
+              11,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 42,
+            "solved": true,
+            "id": "task_17ec371128146c22"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              8,
+              8,
+              11
+            ],
+            "improved": false,
+            "index": 45,
+            "solved": true,
+            "id": "task_ac43b5a3eba28eea"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              1,
+              7,
+              11,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 47,
+            "solved": true,
+            "id": "task_4dd92108eaa174fb"
+          }
+        ],
+        "max_rank": 7,
+        "counts": [
+          39,
+          32,
+          31,
+          30,
+          29,
+          23,
+          14,
+          8,
+          6,
+          6,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          27,
+          35,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w88_s1",
+        "certified_solved": [
+          27,
+          35,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              9,
+              8,
+              1,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 7,
+            "solved": true,
+            "id": "task_f9319c736a6abece"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              7,
+              11,
+              11,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 8,
+            "solved": true,
+            "id": "task_8a7f44225d8f9a84"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 11,
+            "solved": true,
+            "id": "task_03d9d3beb3e46651"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              9,
+              8,
+              1,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 12,
+            "solved": true,
+            "id": "task_637dba47e971c92d"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              9,
+              8,
+              1,
+              8,
+              8,
+              11
+            ],
+            "improved": false,
+            "index": 16,
+            "solved": true,
+            "id": "task_2fb717fbf8d67b99"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              1,
+              7,
+              11,
+              10,
+              10,
+              1
+            ],
+            "improved": false,
+            "index": 25,
+            "solved": true,
+            "id": "task_ba0fdc610d45862f"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              2,
+              10,
+              10
+            ],
+            "improved": false,
+            "index": 26,
+            "solved": true,
+            "id": "task_0c4e65bf46cd8fcf"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              7,
+              11,
+              8,
+              8,
+              11,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 32,
+            "solved": true,
+            "id": "task_055dd7b79c06e4e8"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              9,
+              8,
+              1,
+              7,
+              11,
+              11
+            ],
+            "improved": false,
+            "index": 35,
+            "solved": true,
+            "id": "task_35c7f6bdbcad7eba"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              7,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 39,
+            "solved": true,
+            "id": "task_fe58dbeced949e36"
+          },
+          {
+            "kept": false,
+            "route": [
+              2,
+              10,
+              10,
+              1,
+              7,
+              11,
+              9,
+              8,
+              1
+            ],
+            "improved": false,
+            "index": 42,
+            "solved": true,
+            "id": "task_17ec371128146c22"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              2,
+              10,
+              10,
+              8,
+              8,
+              11
+            ],
+            "improved": false,
+            "index": 45,
+            "solved": true,
+            "id": "task_ac43b5a3eba28eea"
+          },
+          {
+            "kept": false,
+            "route": [
+              9,
+              8,
+              1,
+              1,
+              7,
+              11,
+              1,
+              7,
+              11
+            ],
+            "improved": false,
+            "index": 47,
+            "solved": true,
+            "id": "task_4dd92108eaa174fb"
+          }
+        ],
+        "max_rank": 7,
+        "counts": [
+          39,
+          32,
+          31,
+          30,
+          29,
+          23,
+          14,
+          8,
+          6,
+          6,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          27,
+          35,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w88_s1",
+        "certified_solved": [
+          27,
+          35,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          39,
+          37,
+          32,
+          31,
+          31,
+          29,
+          9,
+          8,
+          7,
+          7,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          28,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w88_s2",
+        "certified_solved": [
+          28,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          39,
+          37,
+          32,
+          31,
+          31,
+          29,
+          9,
+          8,
+          7,
+          7,
+          6,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          28,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w88_s2",
+        "certified_solved": [
+          28,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          37,
+          35,
+          33,
+          30,
+          30,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w89_s0",
+        "certified_solved": [
+          22,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          37,
+          35,
+          33,
+          30,
+          30,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w89_s0",
+        "certified_solved": [
+          22,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          37,
+          35,
+          33,
+          30,
+          30,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w89_s1",
+        "certified_solved": [
+          22,
+          48,
+          48
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          37,
+          35,
+          33,
+          30,
+          30,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w89_s1",
+        "certified_solved": [
+          22,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      },
+      {
+        "exceptions6": [
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              10,
+              2,
+              7,
+              1,
+              0,
+              0
+            ],
+            "improved": false,
+            "index": 4,
+            "solved": true,
+            "id": "task_5aa4f02eb8c5ee9e"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              0,
+              0,
+              10,
+              2,
+              7,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 6,
+            "solved": true,
+            "id": "task_ef24145f0e2dd008"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              2,
+              7,
+              3,
+              8,
+              4,
+              10,
+              2,
+              7
+            ],
+            "improved": false,
+            "index": 7,
+            "solved": true,
+            "id": "task_56f0c95cdeb762d7"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              5,
+              9,
+              10,
+              1,
+              0,
+              0
+            ],
+            "improved": false,
+            "index": 9,
+            "solved": true,
+            "id": "task_eae45850da9563c3"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              0,
+              0,
+              3,
+              8,
+              4,
+              10,
+              2,
+              7
+            ],
+            "improved": false,
+            "index": 11,
+            "solved": true,
+            "id": "task_06b8c28c2a7ed6d5"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              9,
+              10,
+              3,
+              8,
+              4,
+              10,
+              7,
+              3
+            ],
+            "improved": false,
+            "index": 12,
+            "solved": true,
+            "id": "task_fb6299874c9717cd"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              9,
+              10,
+              10,
+              2,
+              7,
+              10,
+              7,
+              11
+            ],
+            "improved": true,
+            "index": 16,
+            "solved": true,
+            "id": "task_0f9b085b8f3e9cbc"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              10,
+              7,
+              3,
+              10,
+              2,
+              7
+            ],
+            "improved": false,
+            "index": 17,
+            "solved": true,
+            "id": "task_b6a2947c189a4a0a"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              2,
+              7,
+              3,
+              8,
+              4,
+              1,
+              0,
+              0
+            ],
+            "improved": false,
+            "index": 19,
+            "solved": true,
+            "id": "task_dd09c0df0b342cae"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              0,
+              0,
+              10,
+              2,
+              7,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 20,
+            "solved": true,
+            "id": "task_1861691f6a138233"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              9,
+              10,
+              3,
+              8,
+              4,
+              10,
+              2,
+              7
+            ],
+            "improved": false,
+            "index": 21,
+            "solved": true,
+            "id": "task_307644dc4132e820"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              0,
+              0,
+              5,
+              9,
+              10,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 22,
+            "solved": true,
+            "id": "task_b3e267c5b043a659"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              3,
+              10,
+              2,
+              7,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 23,
+            "solved": true,
+            "id": "task_3bf1dae485912598"
+          },
+          {
+            "kept": false,
+            "route": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 25,
+            "solved": true,
+            "id": "task_5eb992717f34584c"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              10,
+              7,
+              3,
+              10,
+              2,
+              7
+            ],
+            "improved": false,
+            "index": 26,
+            "solved": true,
+            "id": "task_e98856c90e9c9b90"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              5,
+              9,
+              10,
+              2,
+              7,
+              10
+            ],
+            "improved": false,
+            "index": 35,
+            "solved": true,
+            "id": "task_819e946e841fa175"
+          },
+          {
+            "kept": false,
+            "route": [
+              3,
+              8,
+              4,
+              5,
+              9,
+              10,
+              7,
+              10,
+              10
+            ],
+            "improved": false,
+            "index": 38,
+            "solved": true,
+            "id": "task_a8d82fe919dd538b"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              7,
+              3,
+              10,
+              2,
+              7,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 39,
+            "solved": true,
+            "id": "task_8145b8e0d4011351"
+          },
+          {
+            "kept": false,
+            "route": [
+              5,
+              9,
+              10,
+              5,
+              9,
+              10,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 42,
+            "solved": true,
+            "id": "task_08ff49b2d2ef52d6"
+          },
+          {
+            "kept": false,
+            "route": [
+              10,
+              2,
+              7,
+              10,
+              2,
+              7,
+              3,
+              8,
+              4
+            ],
+            "improved": false,
+            "index": 44,
+            "solved": true,
+            "id": "task_ece6473af32b579e"
+          }
+        ],
+        "max_rank": 7,
+        "counts": [
+          35,
+          33,
+          33,
+          30,
+          29,
+          25,
+          11,
+          7,
+          7,
+          6,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          28,
+          47
+        ],
+        "polish": 251955,
+        "solved": 48,
+        "key": "w89_s2",
+        "certified_solved": [
+          22,
+          28,
+          47
+        ],
+        "branch": "CYC"
+      },
+      {
+        "exceptions6": [],
+        "max_rank": 6,
+        "counts": [
+          40,
+          37,
+          32,
+          32,
+          30,
+          30,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "enumPerTask": 1728.0,
+        "certified_5_6_12": [
+          22,
+          48,
+          48
+        ],
+        "polish": 251856,
+        "solved": 48,
+        "key": "w89_s2",
+        "certified_solved": [
+          22,
+          48,
+          48
+        ],
+        "branch": "FCYC"
+      }
+    ],
+    "status": "exploratory development records only",
+    "source_sha256": "263789907558199d2b734003ee1321d63896e7eff0993ec45799a42c2d6a0c4e",
+    "hashes": {
+      "w87_s0": [
+        "4B3261FDCEA363D80DBF4CF23D35E784873656AD84072A80473670FEC9CE2981",
+        "C8A49F2BC1888409FE2A07944878050BFC31743FB8A0BE6B1D60F7D6E7D92D12"
+      ],
+      "w88_s0": [
+        "8BCA0D0CE6C2E514679F6D9743D9133A9FE13265694828CB93F412704BB24AA5",
+        "FF37EB6955A8A46EAEABAA8D83B0534751CC089132258A951A7979C8915D28C6"
+      ],
+      "w89_s1": [
+        "C7A6C7FF417E2AB82669FF8AB04C24F0EFBF2DADD33E15192F84790EDF3BB45C",
+        "A6970F0AD6BCBC887A79D6E2132B09041048ABBA7097F1316338FF8E1231E006"
+      ],
+      "w89_s0": [
+        "D2691BE96464F663E518DA7D901662C95B4E76B186D9BD8FCD749FB99703EB53",
+        "F17D125E5CDF18E43A15401BC920C44ED221EE19EDC744C76311FCA1321CE49E"
+      ],
+      "w87_s1": [
+        "3F9698C6269417254F0F27E23D163AD8BB4E2657DF9E53AE69CA239310E8F1FF",
+        "A1DDA6D82588A8FC7469C12F52E65081E9DB1A694CF1A1E9A69D9470120D115C"
+      ],
+      "w88_s2": [
+        "49297B55E84C6DDFEF6B559BF2D2D061CF56D9624C661E0BF214AA5CAC2E79D5",
+        "73D6F89D78B1A9A310F45B1D35F73AD4000043B89A5D7904D99F8BBDF76537B9"
+      ],
+      "w87_s2": [
+        "6FCDB452EC961735230D1C8F2AF6C8AEBF50E34ED3E89F5358853D8466F3E263",
+        "3139239052FE8FB1315D427E68203FD5FC37CFCA32F12A333E6D3E1AA0D5F28E"
+      ],
+      "w89_s2": [
+        "66A70E822022B64AA98C8A8EE67AC60AC361688B44C654E26A0EF0DC68251D48",
+        "CE3DB2F7F0196A240938C69A577B3CEA4726128D9C88A81ADAB6F93415537FD9"
+      ],
+      "w88_s1": [
+        "B308FC5A5E3443CF140CC1F80EA0222F3B2C00343499BA1CABDE02D7EA0055E8",
+        "6F8368BC0537AD710228D2EAF3412CF31658BB04DB41B4E51A5058D051CFE5D5"
+      ]
+    }
+  }
+}
