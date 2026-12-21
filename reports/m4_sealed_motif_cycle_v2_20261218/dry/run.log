@@ -1,0 +1,14 @@
+2026-12-18T23:00:47.161140+00:00 LAUNCH 629c7a61566a12dc02b55d9d68cd0a47bd9130fb50e7ad9bc65efc0dceb63daf todo=2 reused=0 scale=16 jobs=1 free=5.2GiB
+2026-12-18T23:00:47.236241+00:00 cell submitted w99_s0
+2026-12-19T00:16:49.220954+00:00 cell finished w99_s0 4559s WAKE: deep 0.00 shallow 2.1673 INC: deep 0.00 shallow 1.4560 CYC: deep 0.00 shallow 1.4802 FCYC: deep 0.00 shallow 1.5016 forks [8, 10, 6]
+2026-12-19T00:16:49.243386+00:00 STOP after 1 cells (restart test)
+2026-12-19T00:17:01.936474+00:00 reused validated cell w99_s0
+2026-12-19T00:17:01.946374+00:00 LAUNCH 629c7a61566a12dc02b55d9d68cd0a47bd9130fb50e7ad9bc65efc0dceb63daf todo=1 reused=1 scale=16 jobs=2 free=5.2GiB
+2026-12-19T00:17:01.984262+00:00 cell submitted w99_s1
+2026-12-19T01:29:44.720527+00:00 cell finished w99_s1 4360s WAKE: deep 0.00 shallow 2.1408 INC: deep 0.00 shallow 1.4284 CYC: deep 0.00 shallow 1.4259 FCYC: deep 0.00 shallow 1.4613 forks [5, 9, 7]
+2026-12-19T23:00:51.014910+00:00 reused validated cell w99_s0
+2026-12-19T23:00:51.029769+00:00 reused validated cell w99_s1
+2026-12-19T23:00:51.034757+00:00 LAUNCH 629c7a61566a12dc02b55d9d68cd0a47bd9130fb50e7ad9bc65efc0dceb63daf todo=0 reused=2 scale=16 jobs=2 free=5.6GiB
+2026-12-20T23:00:52.388058+00:00 reused validated cell w99_s0
+2026-12-20T23:00:52.413440+00:00 reused validated cell w99_s1
+2026-12-20T23:00:52.428029+00:00 LAUNCH 629c7a61566a12dc02b55d9d68cd0a47bd9130fb50e7ad9bc65efc0dceb63daf todo=0 reused=2 scale=16 jobs=2 free=6.4GiB

@@ -1,0 +1,115 @@
+2026-12-19T01:29:52.073212+00:00 LAUNCH 5f01ac46a0b611324c26b41767dc0cf8896bfbdcc2afddb024daefc3b6b91fec todo=1 reused=0 scale=1 jobs=1 free=5.2GiB
+2026-12-19T01:29:52.102353+00:00 cell submitted w87_s0
+2026-12-19T03:07:42.141471+00:00 cell finished w87_s0 5866s WAKE: deep 0.00 shallow 1.4723 INC: deep 0.00 shallow 0.0449 CYC: deep 1.00 shallow 0.0275 FCYC: deep 1.00 shallow 0.0111 forks [0]
+2026-12-19T03:07:45.060602+00:00 ANCHOR REPRODUCES
+2026-12-19T03:07:58.457002+00:00 reused validated cell w87_s0
+2026-12-19T03:07:58.468927+00:00 LAUNCH 5f01ac46a0b611324c26b41767dc0cf8896bfbdcc2afddb024daefc3b6b91fec todo=30 reused=1 scale=1 jobs=3 free=7.0GiB
+2026-12-19T03:07:58.494896+00:00 ANCHOR REPRODUCES
+2026-12-19T03:07:58.523067+00:00 cell submitted w1130_s0
+2026-12-19T03:07:58.534569+00:00 cell submitted w1131_s0
+2026-12-19T03:07:58.546977+00:00 cell submitted w1132_s0
+2026-12-19T04:55:56.025700+00:00 cell finished w1131_s0 6468s WAKE: deep 0.00 shallow 1.4821 INC: deep 0.00 shallow 0.0264 CYC: deep 1.00 shallow 0.0177 FCYC: deep 1.00 shallow 0.0177 forks []
+2026-12-19T04:55:56.118513+00:00 cell submitted w1133_s0
+2026-12-19T04:57:10.852515+00:00 cell finished w1132_s0 6547s WAKE: deep 0.00 shallow 1.5746 INC: deep 0.00 shallow 0.0201 CYC: deep 1.00 shallow 0.0119 FCYC: deep 1.00 shallow 0.0119 forks []
+2026-12-19T04:57:10.860193+00:00 cell submitted w1134_s0
+2026-12-19T05:10:19.917059+00:00 cell finished w1130_s0 7336s WAKE: deep 0.00 shallow 1.4896 INC: deep 0.00 shallow 0.1005 CYC: deep 0.98 shallow 0.0519 FCYC: deep 0.88 shallow 0.0290 forks [8]
+2026-12-19T05:10:19.923731+00:00 cell submitted w1135_s0
+2026-12-19T06:32:39.756471+00:00 cell finished w1134_s0 5729s WAKE: deep 0.00 shallow 1.5093 INC: deep 0.00 shallow 0.0321 CYC: deep 1.00 shallow 0.0228 FCYC: deep 1.00 shallow 0.0228 forks []
+2026-12-19T06:32:39.772012+00:00 cell submitted w1136_s0
+2026-12-19T06:41:33.319008+00:00 cell finished w1133_s0 6337s WAKE: deep 0.00 shallow 1.5205 INC: deep 0.00 shallow 0.0468 CYC: deep 0.60 shallow 0.0336 FCYC: deep 1.00 shallow 0.0151 forks [6]
+2026-12-19T06:41:33.336646+00:00 cell submitted w1137_s0
+2026-12-19T06:58:28.848054+00:00 cell finished w1135_s0 6489s WAKE: deep 0.00 shallow 1.5264 INC: deep 0.00 shallow 0.0771 CYC: deep 0.60 shallow 0.0709 FCYC: deep 1.00 shallow 0.0052 forks [4, 9]
+2026-12-19T06:58:28.868396+00:00 cell submitted w1138_s0
+2026-12-19T08:08:52.633647+00:00 cell finished w1136_s0 5773s WAKE: deep 0.00 shallow 1.4651 INC: deep 0.00 shallow 0.0232 CYC: deep 1.00 shallow 0.0171 FCYC: deep 1.00 shallow 0.0171 forks []
+2026-12-19T08:08:52.644235+00:00 cell submitted w1139_s0
+2026-12-19T08:29:43.998985+00:00 cell finished w1137_s0 6490s WAKE: deep 0.00 shallow 1.4436 INC: deep 0.00 shallow 0.2800 CYC: deep 0.00 shallow 0.2024 FCYC: deep 1.00 shallow 0.0141 forks [7, 11, 1]
+2026-12-19T08:29:44.015522+00:00 cell submitted w1140_s0
+2026-12-19T08:40:51.269155+00:00 cell finished w1138_s0 6142s WAKE: deep 0.00 shallow 1.4828 INC: deep 0.00 shallow 0.0270 CYC: deep 1.00 shallow 0.0159 FCYC: deep 1.00 shallow 0.0091 forks [9]
+2026-12-19T08:40:51.281268+00:00 cell submitted w1141_s0
+2026-12-19T09:45:09.997594+00:00 cell finished w1139_s0 5777s WAKE: deep 0.00 shallow 1.4975 INC: deep 0.00 shallow 0.0293 CYC: deep 1.00 shallow 0.0236 FCYC: deep 1.00 shallow 0.0236 forks []
+2026-12-19T09:45:10.021424+00:00 PAUSE: submission deadline 2026-12-19 04:45:00, draining workers
+2026-12-19T10:05:28.413450+00:00 cell finished w1140_s0 5744s WAKE: deep 0.00 shallow 1.4922 INC: deep 0.00 shallow 0.0353 CYC: deep 0.90 shallow 0.0347 FCYC: deep 0.90 shallow 0.0347 forks []
+2026-12-19T10:14:10.793950+00:00 cell finished w1141_s0 5599s WAKE: deep 0.00 shallow 1.5242 INC: deep 0.00 shallow 0.0264 CYC: deep 1.00 shallow 0.0186 FCYC: deep 1.00 shallow 0.0186 forks []
+2026-12-19T10:14:15.235304+00:00 PAUSED until next work window, all running cells saved
+2026-12-19T23:00:56.616446+00:00 reused validated cell w87_s0
+2026-12-19T23:00:56.631898+00:00 reused validated cell w1130_s0
+2026-12-19T23:00:56.647918+00:00 reused validated cell w1131_s0
+2026-12-19T23:00:56.664110+00:00 reused validated cell w1132_s0
+2026-12-19T23:00:56.679014+00:00 reused validated cell w1133_s0
+2026-12-19T23:00:56.693763+00:00 reused validated cell w1134_s0
+2026-12-19T23:00:56.708792+00:00 reused validated cell w1135_s0
+2026-12-19T23:00:56.724073+00:00 reused validated cell w1136_s0
+2026-12-19T23:00:56.739697+00:00 reused validated cell w1137_s0
+2026-12-19T23:00:56.756798+00:00 reused validated cell w1138_s0
+2026-12-19T23:00:56.773767+00:00 reused validated cell w1139_s0
+2026-12-19T23:00:56.787767+00:00 reused validated cell w1140_s0
+2026-12-19T23:00:56.802790+00:00 reused validated cell w1141_s0
+2026-12-19T23:00:56.808373+00:00 LAUNCH 5f01ac46a0b611324c26b41767dc0cf8896bfbdcc2afddb024daefc3b6b91fec todo=18 reused=13 scale=1 jobs=2 free=5.7GiB
+2026-12-19T23:00:56.825223+00:00 ANCHOR REPRODUCES
+2026-12-19T23:00:56.851802+00:00 cell submitted w1142_s0
+2026-12-19T23:00:56.861415+00:00 cell submitted w1143_s0
+2026-12-20T00:36:09.040792+00:00 cell finished w1143_s0 5707s WAKE: deep 0.00 shallow 1.4567 INC: deep 0.00 shallow 0.0216 CYC: deep 1.00 shallow 0.0125 FCYC: deep 1.00 shallow 0.0125 forks []
+2026-12-20T00:36:09.070244+00:00 cell submitted w1144_s0
+2026-12-20T00:36:53.688533+00:00 cell finished w1142_s0 5752s WAKE: deep 0.00 shallow 1.4636 INC: deep 0.00 shallow 0.0171 CYC: deep 1.00 shallow 0.0116 FCYC: deep 1.00 shallow 0.0116 forks []
+2026-12-20T00:36:53.697218+00:00 cell submitted w1145_s0
+2026-12-20T02:11:13.067912+00:00 cell finished w1144_s0 5704s WAKE: deep 0.00 shallow 1.4125 INC: deep 0.00 shallow 0.0311 CYC: deep 1.00 shallow 0.0200 FCYC: deep 1.00 shallow 0.0200 forks []
+2026-12-20T02:11:13.090336+00:00 cell submitted w1146_s0
+2026-12-20T02:21:41.703455+00:00 cell finished w1145_s0 6288s WAKE: deep 0.00 shallow 1.5118 INC: deep 0.00 shallow 0.0350 CYC: deep 0.98 shallow 0.0241 FCYC: deep 1.00 shallow 0.0182 forks [2]
+2026-12-20T02:21:41.714622+00:00 cell submitted w1147_s0
+2026-12-20T03:46:55.268998+00:00 cell finished w1146_s0 5742s WAKE: deep 0.00 shallow 1.1648 INC: deep 0.00 shallow 0.0256 CYC: deep 1.00 shallow 0.0138 FCYC: deep 1.00 shallow 0.0138 forks []
+2026-12-20T03:46:55.281514+00:00 cell submitted w1148_s0
+2026-12-20T03:57:24.663867+00:00 cell finished w1147_s0 5743s WAKE: deep 0.00 shallow 1.5130 INC: deep 0.00 shallow 0.0371 CYC: deep 1.00 shallow 0.0307 FCYC: deep 1.00 shallow 0.0307 forks []
+2026-12-20T03:57:24.677577+00:00 cell submitted w1149_s0
+2026-12-20T05:22:45.224965+00:00 cell finished w1148_s0 5750s WAKE: deep 0.00 shallow 1.4891 INC: deep 0.00 shallow 0.0320 CYC: deep 1.00 shallow 0.0233 FCYC: deep 1.00 shallow 0.0233 forks []
+2026-12-20T05:22:45.243543+00:00 cell submitted w1150_s0
+2026-12-20T05:34:59.443857+00:00 cell finished w1149_s0 5855s WAKE: deep 0.00 shallow 1.5720 INC: deep 0.00 shallow 0.0279 CYC: deep 1.00 shallow 0.0192 FCYC: deep 1.00 shallow 0.0192 forks []
+2026-12-20T05:34:59.469296+00:00 cell submitted w1151_s0
+2026-12-20T07:06:30.854496+00:00 cell finished w1150_s0 6225s WAKE: deep 0.00 shallow 1.4754 INC: deep 0.00 shallow 0.2297 CYC: deep 0.04 shallow 0.2570 FCYC: deep 1.00 shallow 0.0105 forks [5]
+2026-12-20T07:06:30.865626+00:00 cell submitted w1152_s0
+2026-12-20T07:19:37.477505+00:00 cell finished w1151_s0 6278s WAKE: deep 0.00 shallow 1.5790 INC: deep 0.00 shallow 0.0695 CYC: deep 0.38 shallow 0.0575 FCYC: deep 1.00 shallow 0.0188 forks [11]
+2026-12-20T07:19:37.494756+00:00 cell submitted w1153_s0
+2026-12-20T08:44:27.277250+00:00 cell finished w1152_s0 5876s WAKE: deep 0.00 shallow 1.4950 INC: deep 0.00 shallow 0.0323 CYC: deep 1.00 shallow 0.0188 FCYC: deep 1.00 shallow 0.0188 forks []
+2026-12-20T08:44:27.299783+00:00 cell submitted w1154_s0
+2026-12-20T09:09:22.589155+00:00 cell finished w1153_s0 6585s WAKE: deep 0.00 shallow 1.4534 INC: deep 0.00 shallow 0.1047 CYC: deep 0.12 shallow 0.0991 FCYC: deep 0.92 shallow 0.0191 forks [7, 8]
+2026-12-20T09:09:22.611195+00:00 cell submitted w1155_s0
+2026-12-20T10:20:48.803528+00:00 cell finished w1154_s0 5781s WAKE: deep 0.00 shallow 1.4914 INC: deep 0.00 shallow 0.0301 CYC: deep 1.00 shallow 0.0184 FCYC: deep 1.00 shallow 0.0184 forks []
+2026-12-20T10:20:48.822776+00:00 PAUSE: submission deadline 2026-12-20 04:45:00, draining workers
+2026-12-20T10:39:37.347188+00:00 cell finished w1155_s0 5415s WAKE: deep 0.00 shallow 1.5075 INC: deep 0.00 shallow 0.0267 CYC: deep 1.00 shallow 0.0186 FCYC: deep 1.00 shallow 0.0186 forks []
+2026-12-20T10:39:39.850779+00:00 PAUSED until next work window, all running cells saved
+2026-12-20T23:00:57.492675+00:00 reused validated cell w87_s0
+2026-12-20T23:00:57.508493+00:00 reused validated cell w1130_s0
+2026-12-20T23:00:57.530120+00:00 reused validated cell w1131_s0
+2026-12-20T23:00:57.552696+00:00 reused validated cell w1132_s0
+2026-12-20T23:00:57.574136+00:00 reused validated cell w1133_s0
+2026-12-20T23:00:57.596444+00:00 reused validated cell w1134_s0
+2026-12-20T23:00:57.615784+00:00 reused validated cell w1135_s0
+2026-12-20T23:00:57.633538+00:00 reused validated cell w1136_s0
+2026-12-20T23:00:57.651319+00:00 reused validated cell w1137_s0
+2026-12-20T23:00:57.668304+00:00 reused validated cell w1138_s0
+2026-12-20T23:00:57.687366+00:00 reused validated cell w1139_s0
+2026-12-20T23:00:57.707510+00:00 reused validated cell w1140_s0
+2026-12-20T23:00:57.724336+00:00 reused validated cell w1141_s0
+2026-12-20T23:00:57.747584+00:00 reused validated cell w1142_s0
+2026-12-20T23:00:57.770193+00:00 reused validated cell w1143_s0
+2026-12-20T23:00:57.787846+00:00 reused validated cell w1144_s0
+2026-12-20T23:00:57.809105+00:00 reused validated cell w1145_s0
+2026-12-20T23:00:57.831907+00:00 reused validated cell w1146_s0
+2026-12-20T23:00:57.849248+00:00 reused validated cell w1147_s0
+2026-12-20T23:00:57.870264+00:00 reused validated cell w1148_s0
+2026-12-20T23:00:57.892842+00:00 reused validated cell w1149_s0
+2026-12-20T23:00:57.914192+00:00 reused validated cell w1150_s0
+2026-12-20T23:00:57.937040+00:00 reused validated cell w1151_s0
+2026-12-20T23:00:57.958580+00:00 reused validated cell w1152_s0
+2026-12-20T23:00:57.976176+00:00 reused validated cell w1153_s0
+2026-12-20T23:00:57.996793+00:00 reused validated cell w1154_s0
+2026-12-20T23:00:58.018876+00:00 reused validated cell w1155_s0
+2026-12-20T23:00:58.025661+00:00 LAUNCH 5f01ac46a0b611324c26b41767dc0cf8896bfbdcc2afddb024daefc3b6b91fec todo=4 reused=27 scale=1 jobs=3 free=6.3GiB
+2026-12-20T23:00:58.047364+00:00 ANCHOR REPRODUCES
+2026-12-20T23:00:58.079095+00:00 cell submitted w1156_s0
+2026-12-20T23:00:58.089004+00:00 cell submitted w1157_s0
+2026-12-20T23:00:58.099356+00:00 cell submitted w1158_s0
+2026-12-21T00:36:00.919345+00:00 cell finished w1157_s0 5699s WAKE: deep 0.00 shallow 1.4170 INC: deep 0.00 shallow 0.0183 CYC: deep 1.00 shallow 0.0155 FCYC: deep 1.00 shallow 0.0155 forks []
+2026-12-21T00:36:00.972091+00:00 cell submitted w1159_s0
+2026-12-21T00:36:15.549908+00:00 cell finished w1158_s0 5714s WAKE: deep 0.00 shallow 1.3720 INC: deep 0.00 shallow 0.0238 CYC: deep 1.00 shallow 0.0171 FCYC: deep 1.00 shallow 0.0171 forks []
+2026-12-21T00:51:29.225162+00:00 cell finished w1156_s0 6627s WAKE: deep 0.00 shallow 1.5575 INC: deep 0.00 shallow 0.0788 CYC: deep 0.19 shallow 0.0631 FCYC: deep 1.00 shallow 0.0127 forks [8, 2]
+2026-12-21T02:03:45.943826+00:00 cell finished w1159_s0 5265s WAKE: deep 0.00 shallow 1.5473 INC: deep 0.00 shallow 0.0499 CYC: deep 0.79 shallow 0.0361 FCYC: deep 1.00 shallow 0.0196 forks [11, 5]

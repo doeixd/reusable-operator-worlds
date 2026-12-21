@@ -12241,3 +12241,35 @@ rate was conditional on independence. See the prelaunch sensitivity analysis
 in `reports/m4_sealed_design/dependence.json`. Count gains of exactly 24/48 as
 passes. Report how many worlds meet all three success criteria jointly, with
 no extra decision threshold. No sealed outcomes or revised forecasts.
+
+# M4 sealed verdict, 2026-12-20 Eastern — SEALED_REPAIRED_CYCLE_SOLVES
+
+Under `M4_INDEPENDENT_WORLDS_PLAN.md`, stream 0 of worlds 1130–1159,
+all 30 sealed cells completed and the separate w87_s0 anchor reproduced.
+The runner, independent scorer and paired recount agree. See
+`reports/m4_sealed_motif_cycle_v2_score.json` and
+`reports/m4_sealed_motif_cycle_v2_20261218/review.json`.
+
+| Registered measure | Worlds out of 30 | Rule |
+|---|---:|---:|
+| FCYC shallow median below .05 | 30 | ≥28 |
+| FCYC solves at least 39/48 below .20 | 30 | ≥28 |
+| FCYC gains at least 24/48 over INC | 30 | ≥28 |
+| INC solves | 0 | <28 |
+| CYC passes and FCYC fails | 0 | <2 |
+
+The first three also intersect in 30 worlds, descriptively. Plain CYC
+passed 22. Forking fired in 11 worlds. Eight crossed from CYC failure
+to FCYC success. Rescue was a diagnostic. No independent confirmation
+of the necessity of the fork follows. Zero world-level harm coexists
+with six lost task solves and 251 gained (post-hoc paired recount).
+The independent unit is a world, with no order replication.
+
+The full repaired cycle reliably solved **already trained** depth-nine
+motif tasks on separate query examples against the specified descent and
+polish pipeline. We supplied single-step anchors, task lengths, three
+aligned blocks, frequency mining, search, fork and consolidation. Hidden
+identities were diagnostic only. This is evidence for end-of-stream
+repair and executable routing. It leaves fresh-task program inference,
+learned writing, other search methods and transfer open. The sealed
+band is spent.

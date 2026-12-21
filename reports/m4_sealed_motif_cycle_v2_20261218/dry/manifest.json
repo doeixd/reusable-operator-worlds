@@ -1,0 +1,78 @@
+{
+ "protocol": {
+  "id": "m4-sealed-motif-cycle-v2",
+  "git_commit": "343a0f2",
+  "plan": "M4_INDEPENDENT_WORLDS_PLAN.md",
+  "tier": 2,
+  "root": "artifacts/m4_sealed_motif_cycle_v2_dry",
+  "worlds": [
+   99
+  ],
+  "streams": [
+   0,
+   1
+  ],
+  "n_deep": 48,
+  "branches": [
+   "WAKE",
+   "INC",
+   "CYC",
+   "FCYC"
+  ],
+  "min_count": 3,
+  "max_alphabet": 12,
+  "opt_steps": 2000,
+  "polish_cap": 30000,
+  "tau": 0.5,
+  "max_forks": 3,
+  "fit_steps": 600,
+  "fit_lr": 0.01,
+  "solved": 0.2,
+  "formed": 0.05,
+  "need_streams": [
+   28,
+   28,
+   28,
+   2
+  ],
+  "memory": 64,
+  "extra_updates": 8192,
+  "scale": 16,
+  "input_sha256": {
+   "M4_INDEPENDENT_WORLDS_PLAN.md": "5f760a57be493211b7d97ae17380c1b81705353e4458e046046d6f338005f587",
+   "M4_SEALED_MOTIF_CYCLE_PLAN.md": "39000acf810eceb7da71a48c7e2eaf928f9af630cbe12470bf87eb49b7a3b0c9",
+   "M3_FORK_CYCLE_PLAN.md": "918899a8816f0b67f4ae1d1a58f4fcc60dd5a0465f238b93cf48fd8068ea2231",
+   "configs/v1.yaml": "5b0a84180c632c190c961505ef562ac9a32576b1e57eab3fee206761139de659",
+   "reports/m3_fork_cycle.json": "263789907558199d2b734003ee1321d63896e7eff0993ec45799a42c2d6a0c4e",
+   "reports/m3_fork_cycle_20261029/dry_cells/w99_s0.json": "23f8c1330c72ba4999aa93e19552935d07a255c7634e881311209ec7c56b236d",
+   "reports/m3_fork_cycle_20261029/dry_cells/w99_s1.json": "14c1e3037ba55a2944be75cc7d424e665de4b839cb987adb38d32826f072e8e5"
+  },
+  "implementation_sha256": {
+   "row.experiments.motif_stream": "9b4036f267b95399bee7de65ce920430266e298e7dcb0cb1af2e370d442d018f",
+   "row.experiments.dn_stream": "75a0c7fe3045f2113b0bcaed29aa3037e332ea95db44dbb68210a2c0d1c286ef",
+   "row.experiments.deep_reroute": "6528c8683cb33a5b90d51d6f8e42c6234142a206a4f567c7d307e487e5eea3e6",
+   "row.experiments.o2_online_reliability": "ac2395163a06c8bdf5e5968972748d81a2f38e4471d61fc79945b0aa60f3ae78",
+   "row.experiments.o2c_consolidation": "7445a7221513f7e45fffe41e99d8a45281b72036488c7f8ae7f532e11279ab34",
+   "row.experiments.o2d_sleep_memory": "0cbc5e46bb0e15f970b4f07efda91ac5279e940ff37138ce5f7abd63f06c8ddc",
+   "row.experiments.o3_online_sleep": "6afabe76ab6df01fb88740ab9370e22de68fc56423738ea7c07d17380ab66f9f",
+   "row.experiments.learned_lifetime": "9b499dcf4bf2fcef7205e1fc92051c8273117cdbd2a7ea6a8c6056d8ff90226c",
+   "row.experiments.m2_motif_cycle": "3eb437ead8527ce2962c5a3a654ca1b653bd9e41182b01af5ecc29db4dc68640",
+   "m3": "c8213e91803afe968893fcd02bb6a873d600eb05a668c234763c7fdd088812b7",
+   "m4": "f329242acdd2f55c72c182f6e25ec2079a1cf85983b602ea1cb427f82b2c904d",
+   "scorer": "809167de8bc3abfdc629e9c31b1eae5bb8ce29b558023a692b646278094e5cb5"
+  },
+  "exploratory": false,
+  "anchor": [
+   87,
+   0
+  ],
+  "timing_fields_excluded_from_anchor": [
+   "search_seconds",
+   "seconds",
+   "wake_seconds"
+  ],
+  "failures_to_stop": 3,
+  "construction_plan": "M3_FORK_CYCLE_PLAN.md"
+ },
+ "protocol_sha256": "629c7a61566a12dc02b55d9d68cd0a47bd9130fb50e7ad9bc65efc0dceb63daf"
+}

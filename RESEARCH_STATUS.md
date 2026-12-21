@@ -6,19 +6,18 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
-# M4 Amendment 1 frozen, 2026-12-18
+# M4 closed, 2026-12-20 Eastern
 
-The PI delegated the sample decision. Use `M4_INDEPENDENT_WORLDS_PLAN.md`
-over the original M4 plan. One stream in each of 30 worlds replaces three
-in each of ten after a pre-data sensitivity check found excess false fire
-under modest world dependence. The entire 1130-1159 band is allocated.
-No sealed result yet. The nightly scheduler handles launch and resume.
-M4 stops submitting cells at 04:45 local time and the nightly task stops
-its workers by 06:45. Preserve the launch commit across overnight pauses.
-Check `~/.codex/row-nightly/m4.json` for the queue and cutoff state.
-Check `artifacts/m4_sealed_motif_cycle_v2/launch_status.json` for the stage,
-then `status.json` and `run.log` there for sealed progress. Do not launch
-a second copy or change HEAD during the run. Decision 18 remains deferred.
+**SEALED_REPAIRED_CYCLE_SOLVES** at 343a0f2. Amendment 1, stream 0 only,
+1130–1159 spent. All 30 worlds formed, solved and gained. INC passed 0,
+plain CYC 22. Eight rescues and zero harms at world level are diagnostics.
+The supervisor finished scoring, independent review passed and no resume
+is pending. Do not rerun the sealed band. See PREDICTIONS.md and
+`reports/m4_sealed_motif_cycle_v2_20261218/README.md`.
+
+M4 tested repair on tasks already in the stream. The next question is
+which executable programs the learner can infer for fresh tasks under
+matched budgets. Decision 18 remains deferred.
 
 # Earlier work through 2026-12-07
 

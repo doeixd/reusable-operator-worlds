@@ -9878,3 +9878,36 @@ the frozen plan, M3 worker, pairing, thresholds or scorer. The 23 targeted
 tests passed, including a simulated deadline with byte-identical reuse,
 late anchor refusal and no scoring on pause. A separate Windows scheduler
 probe verified cutoff of a detached test worker and a Codex read-only run.
+
+# M4 sealed run verified, 2026-12-20 Eastern
+
+**SEALED_REPAIRED_CYCLE_SOLVES.** Amendment 1 at 25a586a, protected at
+d8248bd, run at 343a0f2. Full report `reports/m4_sealed_motif_cycle_v2.json`,
+independent score `reports/m4_sealed_motif_cycle_v2_score.json`, operational
+archive, cells, dry proof and recount `reports/m4_sealed_motif_cycle_v2_20261218/`.
+The two scale-16 development cells reproduced M3, with byte reuse of w99_s0
+after interruption. Serial w87_s0 matched M3 on every non-timing field.
+Three nights, 3/2/3 workers for the sealed legs, two drained pauses at 13
+and 27 of 31 including the anchor. All submissions preceded the local
+04:45 deadline. Operational exit 4 on pause carries no scientific label.
+Runner and supervisor exited 0, no early stop, final score at 21:03 Eastern.
+The resumed ETA understated remaining time by counting prior cells.
+
+Both manifests' 19 file digests matched. The archived scorer reproduced
+the score byte for byte. Post-run review checked all 31 durable records,
+resolved wake configs and commits, finite tensor state, wake library hashes,
+task/program pairing and every running Gaussian sum (364 x 128 per cell).
+No post-sleep checkpoint replay. The 20 sealed-run tests, preregistration
+(98 frozen files, five acknowledged historical absences), adequacy and
+invalid-artifact checks passed. The original full-suite exceptions reported
+on December 7 remain separate.
+
+Each of 30 worlds formed, passed the deep bar and gained at least 24 tasks.
+FCYC solved 1,425/1,440, CYC 1,180, INC and WAKE zero. FCYC ranged from 42
+to 48 per world. The world-level result and limits are in PREDICTIONS.md.
+Median wake Gaussian cost across worlds was 89,638,927 nats. Recorded
+branch search times summed over worlds were 36,472 s INC, 7,766 s CYC,
+14,566 s FCYC (medians 1,213, 263, 265 s). FCYC includes fork work and
+any repeated short search. Timers exclude shared wake, common re-routing,
+subsequent sleep and terminal evaluation. These are descriptive worker
+times, with no matched lifetime cost or fresh-task rate claim.

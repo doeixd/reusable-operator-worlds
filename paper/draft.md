@@ -2263,3 +2263,21 @@ per task are retained, and programs are short enough (depth 3) for exhaustive
 route search. The online learner's residual failure was never its library; it
 was the bookkeeping of which route each task uses. Making that step scale to
 long programs is the open problem this result exposes.
+
+# Addendum, 2026-12-20. End-of-stream repair at depth nine
+
+On a rotated teacher with recurring three-step motifs, the repaired
+cycle passed in all 30 sealed worlds. It mined blocks from short learner
+routes, searched triples of those blocks, then consolidated the resulting
+assignments. Primitive descent with local refinement passed in none.
+A pass required at least 39 of 48 trained deep tasks below .20 normalized
+mean squared error on fresh examples. All worlds also met the shallow
+formation and paired gain criteria. The plain cycle passed in 22 worlds.
+Eight rescues and zero harms at the world threshold are descriptive.
+Individual task performance sometimes worsened.
+
+This confirms the full pipeline contrast under the supplied task lengths,
+block structure, anchors and search. It leaves open the cost of inferring
+a program on a new task and the utility of mined blocks beyond a simpler
+library of solved tasks. See M4_INDEPENDENT_WORLDS_PLAN.md and
+`reports/m4_sealed_motif_cycle_v2_score.json`.
