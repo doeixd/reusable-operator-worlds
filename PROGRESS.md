@@ -9962,3 +9962,22 @@ fixed affine lower bound above .354 on each query set. QR and centered
 SVD agreed within 1e-11. The stored RR_SLEEP terminal beat each bound
 and passed .20 on 319 tasks. The original .05 formation rule still fails
 in all five worlds. No fresh nonlinear solver was tested here.
+
+# M1 distribution shift, exploratory Tier 0, 2026-12-20 Eastern
+
+Method and scorer 60ad8f0, `reports/m1_transfer_20261220/`. Three tests,
+including reproduction of all 48 old choices, passed before evaluation.
+Using the two archived order-0 affine libraries on world 83, 24 fresh
+nine-step motif triples were paired with shuffles preserving primitive
+counts and excluding all six motifs at all offsets. Both methods solved
+24/24 reference programs given one pair. On reordered programs, flat
+search solved 24/24 (median query NMSE .00328) and whole triples 0/24
+(1.92725). Independent scorer checked the new program executions and
+prequential costs. In a subsequent finite-set check, no whole-task triple
+passed on any shifted task. See score.json and coverage.json.
+
+Launch through exit 6.42 s, local 21:28:44–21:28:51 including gates.
+The methods differ in search budget, numeric storage and training exposure.
+The flat method took 1.74 s of search on the shifted set versus .0033 s
+for whole triples. Cost comparisons are descriptive. No additional worlds,
+neural training, repair, population inference or learned writer.

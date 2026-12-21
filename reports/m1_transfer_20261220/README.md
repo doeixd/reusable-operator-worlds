@@ -56,3 +56,46 @@ implementation commit, before transfer.json existed. The independent
 re-executes programs on every input, checks the whole support minimum and
 the selected flat state match. It does not prove completeness of the range
 search. The earlier M1 audit compared two implementations of that search.
+
+## Outcome, December 20, 2026 Eastern
+
+The one-world exploratory run at 60ad8f0 took 6.42 seconds including
+gates, from 21:28:44.745 to 21:28:51.164 local. Independent scoring
+completed at 21:28:52.090. Each of 24 pairs shared inputs and primitive
+counts. Each method used its first pair of input and output vectors to
+choose an executable program and made no further changes.
+
+| Library and distribution | Solved | Median query NMSE | Conditional nats | Search seconds |
+|---|---:|---:|---:|---:|
+| Whole tasks, motif triples | 24/24 | .00315 | 230,162 | .00306 |
+| Whole tasks, reordered | 0/24 | 1.92725 | 4,771,787 | .00331 |
+| Single steps, motif triples | 24/24 | .00333 | 230,413 | 1.770 |
+| Single steps, reordered | 24/24 | .00328 | 230,371 | 1.739 |
+
+The single-step search found one radius hit on each task. Whole-task
+predictions were cheap where the required blocks recurred. The search
+costs above omit the original map fits (see ../m1_affine_20261220),
+compilation, verification and scoring. The whole cache and maps used
+483,072 numeric bytes, the single-step bank and inverses 26,112.
+The difference in search time precludes an equal-cost claim. Even the
+two banks came from different anchor lengths. The paired shift tells
+us about coverage of two fixed solvers, without isolating the causal
+value of block size.
+
+A post-hoc check in coverage.py evaluated all 216 fixed whole-task
+triples on each query set. Across the 24 reordered cases none of 5,184
+candidates cleared .20, and even the smallest error was 1.560 rounded.
+The positive side had 24 passing candidates across 24 tasks. This is a
+finite-set execution bound, never an additional inference method. The
+solver never sees these scores. A different search over exactly those
+same triples cannot repair these misses. Other program forms remain open.
+
+The write-time review checked task exclusions, seeds, fresh state, 48
+original choices, negative controls and denominators. It found that
+rechecking the selected flat hit does not establish uniqueness. Reported
+hit counts come from transfer.py. The independent score verifies the
+chosen trajectory, radius and metrics. The original archive's separate
+range-search comparison covered the earlier panel only. The input digests
+were added to the scorer during review. Run test_transfer.py, score.py and
+coverage.py with Python from this folder's paths at the repository root.
+The output files are transfer.json, score.json and coverage.json.

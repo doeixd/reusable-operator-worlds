@@ -2298,3 +2298,14 @@ failed the registered .05 formation criterion. That contrast motivates
 a fresh nonlinear task test. Neither study shows that learned program
 writing or mining lowers total lifetime cost. See the exploratory audits
 in `reports/m1_affine_20261220/` and `reports/m1_whole_task_20261219/`.
+
+# Addendum, 2026-12-20. A paired change of task distribution
+
+In a follow-up on the same development world, both the single-step affine
+library and a library of complete three-step fits solved 24 fresh motif
+programs. Reordering the same operations to exclude every motif left the
+single-step solver at 24 of 24 and whole-task triples at zero. No available
+triple met the query target on the shifted cases. Whole-task search was
+considerably faster. This descriptive contrast under supplied search
+rules calls for measuring the range of new tasks served as well as cost
+on the familiar distribution. See `reports/m1_transfer_20261220/`.

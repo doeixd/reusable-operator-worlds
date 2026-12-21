@@ -12303,3 +12303,17 @@ operator reuse from the affine alternative. The G1V query-space bound rules
 out fixed affine programs on those trained tasks. Transfer to unseen
 programs, the cost of constructing a nonlinear library and the advantage
 over cheaper nonlinear alternatives remain open. G1V stays FAILS.
+
+# M1 exploratory shift, 2026-12-20
+
+The within-world hypothesis written in 60ad8f0 held on the 24 pairs.
+Removing every standalone motif while preserving primitive counts left
+the frozen affine single-step solver at 24/24, while the whole-task
+solver went from 24/24 to 0/24. The post-hoc execution check found zero
+passing whole triples among 5,184 shifted task and candidate pairs.
+Selection alone cannot fix that dictionary under this grammar. The fast
+whole-task route remains useful on its own distribution. This does not
+attribute an effect to neural mining, demonstrate a cheaper lifetime or
+estimate generalization across worlds. See `reports/m1_transfer_20261220/`.
+Prioritize fresh nonlinear composition over additional tuning on rotated
+motif triples.

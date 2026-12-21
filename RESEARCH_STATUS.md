@@ -11,8 +11,13 @@ this file disagrees with those, they win and this file is stale.
 **Exploratory.** On M1 world 83 a library of affine maps fitted to single-step
 tasks solved 24/24 held-out depth-nine tasks from one pair each, searching
 lengths 1–9 without motifs. Whole-task fits also sufficed with boundaries.
-M1 correction and the M3 route and exposure audits are in the latest ledger
-entries. See `reports/m1_affine_20261220/README.md` for methods and costs.
+On 24 more pairs, both solved the fresh motif triples. With the same
+primitive counts but all motifs excluded, single steps still solved 24/24
+and whole triples 0/24. None of the available 216 whole triples passed on
+any shifted task. Search and setup costs differ. See
+`reports/m1_affine_20261220/README.md` and
+`reports/m1_transfer_20261220/README.md`, and the latest ledger entries
+for the M1 correction and M3 route and exposure audits.
 
 The next decision is whether nonlinear operators support **fresh** programs
 where the affine alternative cannot execute. On G1V's trained tasks a fixed

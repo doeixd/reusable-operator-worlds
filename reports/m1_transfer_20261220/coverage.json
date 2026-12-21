@@ -1,0 +1,290 @@
+[
+ {
+  "pair": 0,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.002738308322311903
+ },
+ {
+  "pair": 0,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6279462120915213
+ },
+ {
+  "pair": 1,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0029609002296314794
+ },
+ {
+  "pair": 1,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.5850121647639768
+ },
+ {
+  "pair": 2,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0036019702945205533
+ },
+ {
+  "pair": 2,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6422504256416701
+ },
+ {
+  "pair": 3,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003076180433044304
+ },
+ {
+  "pair": 3,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.611623434754495
+ },
+ {
+  "pair": 4,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003666160124647756
+ },
+ {
+  "pair": 4,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6603199882695658
+ },
+ {
+  "pair": 5,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0033146074457937533
+ },
+ {
+  "pair": 5,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6008082245824373
+ },
+ {
+  "pair": 6,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003606413827078274
+ },
+ {
+  "pair": 6,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.5820844567265058
+ },
+ {
+  "pair": 7,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0031176877977260905
+ },
+ {
+  "pair": 7,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.669851006484802
+ },
+ {
+  "pair": 8,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0030026793752010728
+ },
+ {
+  "pair": 8,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.724579084104213
+ },
+ {
+  "pair": 9,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003012428234740975
+ },
+ {
+  "pair": 9,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6304310192683158
+ },
+ {
+  "pair": 10,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0036082324433478648
+ },
+ {
+  "pair": 10,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6324991980079588
+ },
+ {
+  "pair": 11,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003166801397962439
+ },
+ {
+  "pair": 11,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.7148164670764934
+ },
+ {
+  "pair": 12,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0031422329796251987
+ },
+ {
+  "pair": 12,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.7216381969826615
+ },
+ {
+  "pair": 13,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0027090559661463232
+ },
+ {
+  "pair": 13,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6493036549148328
+ },
+ {
+  "pair": 14,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0033548178585201625
+ },
+ {
+  "pair": 14,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6422313333211214
+ },
+ {
+  "pair": 15,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0028818188981298044
+ },
+ {
+  "pair": 15,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6541275028581275
+ },
+ {
+  "pair": 16,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0027542065405327435
+ },
+ {
+  "pair": 16,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.68144091962412
+ },
+ {
+  "pair": 17,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0030685957626677435
+ },
+ {
+  "pair": 17,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6171251287358073
+ },
+ {
+  "pair": 18,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0037192166835152874
+ },
+ {
+  "pair": 18,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6086905845870234
+ },
+ {
+  "pair": 19,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0032279932395233462
+ },
+ {
+  "pair": 19,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6297782826872895
+ },
+ {
+  "pair": 20,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.003577652384860674
+ },
+ {
+  "pair": 20,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6556103353993492
+ },
+ {
+  "pair": 21,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0030652835623562694
+ },
+ {
+  "pair": 21,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.6812748026121507
+ },
+ {
+  "pair": 22,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0035540135662192754
+ },
+ {
+  "pair": 22,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.5599825472072422
+ },
+ {
+  "pair": 23,
+  "side": "motif",
+  "passing": 1,
+  "minimum": 0.0034773753304160456
+ },
+ {
+  "pair": 23,
+  "side": "shift",
+  "passing": 0,
+  "minimum": 1.687760083121221
+ }
+]
