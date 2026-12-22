@@ -1,0 +1,9 @@
+{
+ "protocol": {
+  "commit": "db65d8abd6be6ffea45e76a2051e39d61d6bae87",
+  "wake": "8b1a5818a84ad3e40ede7fb51783629005b6a472f865d3198c18e1dd9d00770a",
+  "reference": "9a2b2e4229a6e10c35cc424b72a3f5ae3e98db6b07fed6e95ba7f9d4bc569210",
+  "torch": "2.13.0+cpu"
+ },
+ "model": "3452679b3ec25aded9b85bf616e4abeb1da34d0076a66c4316a515a4108ed52e"
+}
