@@ -12317,3 +12317,15 @@ attribute an effect to neural mining, demonstrate a cheaper lifetime or
 estimate generalization across worlds. See `reports/m1_transfer_20261220/`.
 Prioritize fresh nonlinear composition over additional tuning on rotated
 motif triples.
+
+# Nonlinear transfer screen, exploratory, 2026-12-21
+
+On G1V development world 71, a frozen repaired library supported all
+24 new four-step programs below .20 from two examples using exhaustive
+search. The best fixed affine query fit was at least .43856 on every
+task. Post-hoc enumeration ruled out selection alone for wake under the
+tested grammar. Neither arm reached .05 on any selected program. No
+change to the G1V verdict. All targets used the supplied upper length.
+No learned writer, new abstraction or lifetime savings established.
+Next test whether nonlinear maps fitted to single-step tasks suffice
+under matched search on mixed lengths. See reports/g1v71_transfer_20261221/.

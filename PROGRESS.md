@@ -9981,3 +9981,16 @@ The methods differ in search budget, numeric storage and training exposure.
 The flat method took 1.74 s of search on the shifted set versus .0033 s
 for whole triples. Cost comparisons are descriptive. No additional worlds,
 neural training, repair, population inference or learned writer.
+
+# Fresh nonlinear program execution, exploratory, 2026-12-21 Eastern
+
+World 71 only. Replay db65d8a matched all six G1V points including
+library hashes and 64 per-task scores. Python 3.13 failed import before
+any work. Python 3.14 completed in 57m40s at 19:04 ET. Paired search
+542a66c and its independent scorer agreed on every prefix. On 24 fresh
+depth-four tasks, wake solved none, reroute plus sleep solved 21 from
+one example and 24 from two (median query NMSE .108, worst .198).
+Threshold .20, 256 fresh queries each. Zero below .05. Post-hoc census
+71788e9 checked all 22,620 routes per arm per task. No passing wake
+route, no passing shorter route. See reports/g1v71_transfer_20261221/
+for costs, controls, commands and limitations. G1V remains FAILS.

@@ -6,6 +6,16 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Fresh nonlinear composition, 2026-12-21
+
+Exploratory world 71, reports/g1v71_transfer_20261221/. After exact G1V
+reconstruction, exhaustive search from two examples solved 24/24 unseen
+four-step programs at query NMSE below .20. Wake had zero passing routes
+even with perfect selection. No selected program cleared .05. G1V stays
+FAILS. No running batch. Next test a simpler nonlinear library fitted to
+single-step examples on fresh mixed lengths with matched search. This
+remains investigator-designed search with a supplied cap and grammar.
+
 # Fresh-task synthesis after M4, 2026-12-20
 
 **Exploratory.** On M1 world 83 a library of affine maps fitted to single-step
