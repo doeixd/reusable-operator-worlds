@@ -1930,3 +1930,13 @@ fixed affine program on those examples. It licenses no generalization
 estimate and does not constrain state-dependent routing. Check that the
 nonlinear reference succeeds where this bound binds. See
 `reports/m1_affine_20261220/README.md` for evidence and scope.
+
+# Anchor-only control on tanh worlds, 2026-12-23 (C14)
+
+A fixed affine execution bound does not rule out affine statistics as
+an effective task selector. In reports/anchor71_20261223 the largest
+gap in linear residual NMSE isolated single-step tasks exactly on five
+development streams. Group linear fits, then fit nonlinear maps directly
+to those examples before attributing execution quality to joint repair.
+Charge offline access and the supplied family. Test task selection,
+operator fitting and program search separately.

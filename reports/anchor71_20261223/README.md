@@ -46,3 +46,40 @@ longer training tasks. No matched lifetime or total compute comparison.
 This supplies a strong simpler baseline for functional composition in
 one world. It does not establish a learned writer, library growth, or
 transfer to different operators. G1V stays closed as FAILS.
+
+# Post-hoc removal of length labels
+
+At 772abe9 run python -m row.experiments.anchor71_screen. Both passes
+matched except timing. Given 188 groups of 128 training pairs per world,
+fit each task by linear least squares without an intercept. Sort residual
+NMSE and take everything below the largest adjacent gap. No supplied quota
+or length labels. Independent QR projection checked scores. This selected
+exactly the original 60 single-step groups in stream order on worlds
+71–75, including the identical fitting input for the paired comparison.
+Using nearest-neighbor distance between linear maps instead selected
+114, 109, 112, 108 and 112 groups respectively, retaining all anchors
+but also many longer tasks. See screen.json.
+
+At 0ce13f5 run python -m row.experiments.anchor71_extra. Exit 0,
+18:10:44–18:11:29 ET. Each extra file records times, fits, choices,
+per-prefix query errors and costs. The learner receives grouped pairs
+only. Same fit and search after the linear screen. Same 12+12 design
+per world, excluding training and four probe routes. No repaired arm
+on these four worlds. Every one of 96 choices after one pair passed
+.05 and matched length. All 768 prefixes passed the separate selection
+and execution check before writing. The scorer shares fits and data
+generation. Largest NMSE after one pair 1.832e-11 or less.
+
+| World | Selection and fit s | Search s | Online nats |
+|---|---|---|---|
+| 72 | 6.716 | 1.974 | 15766 |
+| 73 | 2.276 | 1.923 | 15208 |
+| 74 | 2.038 | 1.855 | 15569 |
+| 75 | 2.350 | 2.215 | 15013 |
+
+First fit includes optimizer startup. Selection includes computing both
+diagnostics. The offline method has access to 24,064 training pairs
+per world, including repeated isolated functions. Tasks share teachers,
+and these are previously studied development worlds. The tiny errors
+are numerical diagnostics, not a precision guarantee. No claim that
+the method can decompose composite-only experience.

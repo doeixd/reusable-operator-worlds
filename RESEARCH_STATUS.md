@@ -6,6 +6,21 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Nonlinear anchor baseline, 2026-12-23
+
+Exploratory, reports/anchor71_20261223/. Offline single-step fits
+solved 24/24 fresh mixed-length tasks below .05 from one example on
+world 71. Repaired slots solved none at .05 under identical search.
+A post-hoc screen based on linear fit recovered all single-step groups
+without length labels in five worlds. Using it directly solved 96/96
+additional tasks on worlds 72–75. Task boundaries, six groups, tanh
+family, grammar, cap and exhaustive search are supplied. No active run.
+
+Next test composition without isolated examples. First count targets
+that cannot be tiled by observed complete shorter programs, and check
+whether the available composite examples constrain a usable basis.
+Keep a matched whole-task search control. G1V and M4 remain closed.
+
 # Fresh nonlinear composition, 2026-12-21
 
 Exploratory world 71, reports/g1v71_transfer_20261221/. After exact G1V

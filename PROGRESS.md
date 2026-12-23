@@ -9994,3 +9994,27 @@ Threshold .20, 256 fresh queries each. Zero below .05. Post-hoc census
 71788e9 checked all 22,620 routes per arm per task. No passing wake
 route, no passing shorter route. See reports/g1v71_transfer_20261221/
 for costs, controls, commands and limitations. G1V remains FAILS.
+
+# Single-step nonlinear control, exploratory, 2026-12-23 Eastern
+
+See reports/anchor71_20261223/README.md and rows.json. At ae33135,
+paired exhaustive search on development world 71, 12 fresh triples
+and 12 quadruples. Anchor fits solved 24/24 below .05 from one pair,
+repaired G1V 0/24 below .05 but 24/24 below .20 after two. Both chose
+the right lengths. Eight predict-before-update examples per task cost
+14,945 versus 27,947 Gaussian nats before precision and acquisition
+charges. Equal route counts and search storage, unequal training.
+Independent scorer passed. Timing pass caught noncontiguous gradients
+before evaluation. Contiguous parameters fixed it, 6.44 s for 12 fits,
+.069 s synthetic search. Batched prefixes, one Torch thread, no replay
+or extra checkpoints. Three tests covered grouping, exclusion, prefix
+isolation, synthetic recovery and corrupted choice rejection.
+
+At 772abe9 a post-hoc linear residual screen recovered the identical
+anchor set on five development worlds without length labels. Nearest
+neighbor overselected in all five. At 0ce13f5 worlds 72–75 then solved
+96/96 fresh tasks below .05 from one pair using that screen. Exit 0,
+all prefixes rescored. No paired G1V reconstruction on those worlds.
+See screen.json and extra72.json through extra75.json. Next remove
+isolated operators and test whether observed shorter tasks alone could
+already tile proposed targets before attempting factorization.

@@ -12329,3 +12329,15 @@ change to the G1V verdict. All targets used the supplied upper length.
 No learned writer, new abstraction or lifetime savings established.
 Next test whether nonlinear maps fitted to single-step tasks suffice
 under matched search on mixed lengths. See reports/g1v71_transfer_20261221/.
+
+# Single-step alternative, exploratory, 2026-12-23
+
+The December 21 question has a positive answer on these development
+tasks. In reports/anchor71_20261223 the matched nonlinear family fitted
+offline to isolated tasks reached .05 on 24/24 unseen mixed lengths
+from one pair on world 71. Repaired G1V reached .05 on none. A post-hoc
+screen using training pairs alone recovered all isolated tasks without
+extras on worlds 71–75. With that screen, 96/96 additional programs
+passed on worlds 72–75. Repeated isolated tasks suffice here. No evidence
+of a learned writer, factorization without anchors, useful library growth
+or lower lifetime cost. G1V FAILS and M4's sealed reading stand.

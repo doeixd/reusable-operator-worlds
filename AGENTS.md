@@ -452,6 +452,9 @@ here. Tags in brackets name the episode to search for.
     maps fitted to whole short tasks and to anchors, including forward and
     inverse search. Check affine execution limits before attributing a win
     to neural operators or mining [M1 affine control, G1V projection].
+14. **Separate task selection from execution.** Test nonlinear fits to
+    isolated tasks selected by linear residuals before crediting joint
+    repair. Charge offline access and supplied family [G1V anchor control].
 
 ## D. Substantive findings that shape design
 
