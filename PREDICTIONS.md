@@ -12341,3 +12341,13 @@ extras on worlds 71–75. With that screen, 96/96 additional programs
 passed on worlds 72–75. Repeated isolated tasks suffice here. No evidence
 of a learned writer, factorization without anchors, useful library growth
 or lower lifetime cost. G1V FAILS and M4's sealed reading stand.
+
+# Composite-only opportunity, exploratory, 2026-12-25
+
+World 71 exposes 16/24 December 23 tasks on which no exact one- or
+two-word forward program from observed composites reached .20. A
+nonlinear prefix predictor using only grouped examples picked 23/64
+correctly, including 23/53 where the prefix existed. The lowest 24
+residuals yielded only eight correct. Oracle noise tolerance overstated
+what this simple fitted control achieved. No validated factorization,
+writer or cheaper learning. See reports/composite71_20261225/.

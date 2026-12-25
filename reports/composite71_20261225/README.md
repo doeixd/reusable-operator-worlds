@@ -35,3 +35,14 @@ The post-hoc features.py control uses a shared frozen random tanh bank
 and ridge regression on each pair separately. A shifted-label control
 rolls the triple outputs by one example. Pair identities are for later
 evaluation only. This diagnostic measures prefix selection, not execution.
+At a7c0098 run python reports/composite71_20261225/features.py and save
+stdout as features.json. Recount with the final recount.py. The predictor
+reads 64 groups of 128 examples per length. It stores 512 shared random
+features (8,192 weights) and 64 maps (524,288 coefficients), float64.
+For each triple it ranks all 64 predictions by a linear readout fitted
+and evaluated on the same training rows. Only the hidden prefix match
+is scored externally. Correct picks covered all terminal operators
+(4, 5, 3, 4, 3, 4). Post-hoc sorting all 64 triples by winning residual
+gave 5/12 and 8/24 correct, versus 23/64 overall and 3/64 shifted.
+No rejection rule was tested. This is a signal for investigating
+cross-task agreement, not a reliable source of isolated examples.

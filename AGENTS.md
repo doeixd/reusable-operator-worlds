@@ -410,6 +410,10 @@ here. Tags in brackets name the episode to search for.
 24. **Compare count differences as integers.** Floating subtraction can reject an exact
     inclusive boundary, even with identical denominators [M4 paired gain].
 
+25. **Check the column space before ranking regressions.** Invertible
+    linear prefix predictions give identical unconstrained least-squares
+    residuals. Test against the original inputs [composite71].
+
 ## C. The three design gates (`DESIGN_ADEQUACY.md`)
 
 1. **NECESSITY** (fix the TASK): does the task require the behaviour, i.e. is it

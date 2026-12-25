@@ -23,3 +23,10 @@ for name in rows[0]["choices"]:
           statistics.median(c["state_error"] for c in cs),
           max((c["score"] for c in cs if c["correct"]), default=None),
           min((c["score"] for c in cs if not c["correct"]), default=None))
+
+features = json.loads(Path(__file__).with_name("features.json").read_text())
+for field in ("index", "shifted"):
+    ranked = sorted(zip(features, rows, strict=True), key=lambda a: a[0]["score" if field == "index" else "null"])
+    for k in (12, 24, 64):
+        suffixes = [r["key"][-1] for a, r in ranked[:k] if pairs[a[field]] == tuple(r["key"][:2])]
+        print(field, k, len(suffixes), [suffixes.count(i) for i in range(6)])

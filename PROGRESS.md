@@ -10018,3 +10018,22 @@ all prefixes rescored. No paired G1V reconstruction on those worlds.
 See screen.json and extra72.json through extra75.json. Next remove
 isolated operators and test whether observed shorter tasks alone could
 already tile proposed targets before attempting factorization.
+
+# Composite-only opportunity, exploratory, 2026-12-25 Eastern
+
+World 71 stream 0, reports/composite71_20261225/. Tier 0 at 0829174
+exited 0. Exact execution and perfect selection over one or two whole
+composites passed .20 on 8/24 December 23 tasks, all tiled. The partial
+SSE bound left 15 full checks from 191,712 candidates across tasks.
+Prefix availability 53/64. Oracle and perturbed states recovered 53/53.
+Double-check found linear selection degenerate (see AGENTS B25).
+
+At a7c0098 features.py > features.json exited 0, 18:20:07–18:22:20 ET.
+Random features picked 23/53 available prefixes, shifted outputs 3/53.
+All six final operators represented but only 8/24 correct in the lowest
+residual subset. QR checks and two recounts agree. Two tests and three
+guards passed. One Torch thread, batched least squares for feature fits,
+no updates to existing models. Initial audit took 55 s including imports,
+40 s after prefix checks. Profile NumPy matrix batches before scaling.
+No lifetime or cost advantage tested. Both diagnostics used supplied
+length groups and boundaries. No sealed work or running batch.

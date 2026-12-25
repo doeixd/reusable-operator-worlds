@@ -1940,3 +1940,13 @@ development streams. Group linear fits, then fit nonlinear maps directly
 to those examples before attributing execution quality to joint repair.
 Charge offline access and the supplied family. Test task selection,
 operator fitting and program search separately.
+
+# Composite71, 2026-12-25, invariant prefix ranking
+
+For full-rank square M and unrestricted least squares, fitting Y from X M
+minimizes over the same predictions as fitting from X. Numerical argmins
+cannot identify a prefix. On 64 G1V triples all 64 pair matrices were full
+rank and the largest QR residual spread including X was 1.11e-16. Check
+column spaces and tie behavior before interpreting ranks. See
+reports/composite71_20261225/invariance.py. Nonlinear features break
+this invariant but residual alone was a poor confidence score.

@@ -6,6 +6,18 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Composite-only prefix screen, 2026-12-25
+
+Exploratory world 71, reports/composite71_20261225/. Exact whole
+composites covered only 8/24 prior targets. Random features identified
+23/53 available prefixes but low residual did not reliably flag correct
+matches. No running experiment. Next test whether candidate suffix maps
+agree across independent triples on common inputs, against shifted
+outputs and simple residual ranking. Select with training pairs alone.
+Only then test a frozen inferred library on new untileable programs
+and matched tileable controls under equal search budgets. M4 and G1V
+remain closed.
+
 # Nonlinear anchor baseline, 2026-12-23
 
 Exploratory, reports/anchor71_20261223/. Offline single-step fits

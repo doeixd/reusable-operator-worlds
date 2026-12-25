@@ -5344,3 +5344,5 @@ requirement: a quota of single-operation tasks, between 6 and ~16-18.
 - 2026-12-20 M1/G1V (C13): challenge mining with whole-task fits and flat forward/inverse affine search. Use the query input span to bound fixed affine programs separately from search. See reports/m1_affine_20261220/README.md.
 
 - 2026-12-23 G1V (C14): test isolated nonlinear fits after screening by linear residuals. Poor affine execution need not imply poor task selection. See reports/anchor71_20261223/.
+
+- 2026-12-25 composite71 (B25). Invertible linear prefixes tie under unrestricted regression. See reports/composite71_20261225/invariance.py.
