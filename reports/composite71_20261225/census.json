@@ -1,0 +1,2765 @@
+{
+ "start": "2026-12-25T23:14:21.855024+00:00",
+ "finish": "2026-12-25T23:15:10.105168+00:00",
+ "data": {
+  "commit": "0829174394d8a91edb68c02da355282f6415829a",
+  "pairs": [
+   [
+    0,
+    2
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    0,
+    5
+   ]
+  ],
+  "prefixes": [
+   {
+    "key": [
+     4,
+     4,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 2,
+      "correct": false,
+      "score": 0.37162113580766964,
+      "state_error": 0.36671707756232313
+     },
+     "exact": {
+      "index": 1,
+      "correct": true,
+      "score": 0.1455634504058929,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 6,
+      "correct": true,
+      "score": 0.18008664907017602,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 6,
+      "correct": true,
+      "score": 0.26955370445586435,
+      "state_error": 0.20000000000000007
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     2,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 13,
+      "correct": false,
+      "score": 0.3585410851333439,
+      "state_error": 0.342847400161816
+     },
+     "exact": {
+      "index": 31,
+      "correct": true,
+      "score": 0.13882999512513075,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 31,
+      "correct": true,
+      "score": 0.17558273697786367,
+      "state_error": 0.050000000000000024
+     },
+     "noise20": {
+      "index": 31,
+      "correct": true,
+      "score": 0.2620492729371099,
+      "state_error": 0.2000000000000001
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     5,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 4,
+      "correct": false,
+      "score": 0.4011767247083049,
+      "state_error": 0.37984335184828505
+     },
+     "exact": {
+      "index": 37,
+      "correct": true,
+      "score": 0.14322028412002827,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 37,
+      "correct": true,
+      "score": 0.18136022449555322,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 37,
+      "correct": true,
+      "score": 0.2751023361162995,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     4,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36772647289388877,
+      "state_error": 0.3499689574507201
+     },
+     "exact": {
+      "index": 24,
+      "correct": true,
+      "score": 0.14104719601707985,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 29,
+      "correct": true,
+      "score": 0.17373969523325172,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 29,
+      "correct": true,
+      "score": 0.26090639475131017,
+      "state_error": 0.19999999999999993
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     4,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 2,
+      "correct": false,
+      "score": 0.36467293891465563,
+      "state_error": 0.34164936611620333
+     },
+     "exact": {
+      "index": 14,
+      "correct": true,
+      "score": 0.13788388987469358,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 14,
+      "correct": true,
+      "score": 0.17058898784283652,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 14,
+      "correct": true,
+      "score": 0.2587872123074199,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     4,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.35679534453138667,
+      "state_error": 0.3771438210670576
+     },
+     "exact": {
+      "index": 1,
+      "correct": true,
+      "score": 0.13955149574621104,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 43,
+      "correct": true,
+      "score": 0.17199036119538244,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 22,
+      "correct": true,
+      "score": 0.25944681973393685,
+      "state_error": 0.20000000000000007
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     3,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.37024198140095843,
+      "state_error": 0.3665821719447701
+     },
+     "exact": {
+      "index": 45,
+      "correct": true,
+      "score": 0.14213783355809792,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 45,
+      "correct": true,
+      "score": 0.1759507093233194,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 45,
+      "correct": true,
+      "score": 0.2647368503705826,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     1,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 13,
+      "correct": false,
+      "score": 0.35717564192093354,
+      "state_error": 0.354967649711903
+     },
+     "exact": {
+      "index": 25,
+      "correct": true,
+      "score": 0.13748652130121383,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 61,
+      "correct": true,
+      "score": 0.17081831000864764,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 61,
+      "correct": true,
+      "score": 0.2563244523452535,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     3,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3352031939941114,
+      "state_error": 0.3462451480072571
+     },
+     "exact": {
+      "index": 45,
+      "correct": true,
+      "score": 0.14143855437236028,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 45,
+      "correct": true,
+      "score": 0.17902299340862168,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 45,
+      "correct": true,
+      "score": 0.2720860360302351,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     3,
+     2
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36876716737240056,
+      "state_error": 0.3623070587481317
+     },
+     "exact": {
+      "index": 2,
+      "correct": false,
+      "score": 0.33965755268562825,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 11,
+      "correct": false,
+      "score": 0.3642010132646151,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 11,
+      "correct": false,
+      "score": 0.42487996984365,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     2,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 27,
+      "correct": false,
+      "score": 0.3755239799359406,
+      "state_error": 0.3420323473671576
+     },
+     "exact": {
+      "index": 0,
+      "correct": true,
+      "score": 0.1366618933951157,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 52,
+      "correct": true,
+      "score": 0.1713486744147479,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 52,
+      "correct": true,
+      "score": 0.25791395799564926,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     0,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3465522326817559,
+      "state_error": 0.3433003338446574
+     },
+     "exact": {
+      "index": 47,
+      "correct": true,
+      "score": 0.1351199453710792,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 47,
+      "correct": true,
+      "score": 0.17345903701975424,
+      "state_error": 0.04999999999999998
+     },
+     "noise20": {
+      "index": 47,
+      "correct": true,
+      "score": 0.2633851718566127,
+      "state_error": 0.1999999999999999
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     3,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 1,
+      "correct": false,
+      "score": 0.34938160060371154,
+      "state_error": 0.3514655489619647
+     },
+     "exact": {
+      "index": 45,
+      "correct": true,
+      "score": 0.13466171900457613,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 45,
+      "correct": true,
+      "score": 0.16650899268235603,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 45,
+      "correct": true,
+      "score": 0.25498710050765605,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     5,
+     2,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 48,
+      "correct": true,
+      "score": 0.3853525021931584,
+      "state_error": 0.36492977821423167
+     },
+     "exact": {
+      "index": 13,
+      "correct": true,
+      "score": 0.1404842314658531,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 57,
+      "correct": true,
+      "score": 0.1714117729153741,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 57,
+      "correct": true,
+      "score": 0.253265927601173,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     5,
+     3,
+     2
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 1,
+      "correct": false,
+      "score": 0.37886947435616875,
+      "state_error": 0.3464468178233377
+     },
+     "exact": {
+      "index": 60,
+      "correct": false,
+      "score": 0.3524759388077145,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 60,
+      "correct": false,
+      "score": 0.36505536324036336,
+      "state_error": 0.05000000000000002
+     },
+     "noise20": {
+      "index": 60,
+      "correct": false,
+      "score": 0.4211187136190537,
+      "state_error": 0.2000000000000001
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     0,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 1,
+      "correct": false,
+      "score": 0.3672596923416722,
+      "state_error": 0.3387152881889149
+     },
+     "exact": {
+      "index": 27,
+      "correct": true,
+      "score": 0.14388999173733633,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 27,
+      "correct": true,
+      "score": 0.17741606969239676,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 42,
+      "correct": true,
+      "score": 0.26381813929366416,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     4,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 61,
+      "correct": false,
+      "score": 0.36370989771686085,
+      "state_error": 0.344164179398684
+     },
+     "exact": {
+      "index": 14,
+      "correct": true,
+      "score": 0.14065065633760354,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 40,
+      "correct": true,
+      "score": 0.17680435821779328,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 14,
+      "correct": true,
+      "score": 0.2675132022629417,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     1,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 18,
+      "correct": false,
+      "score": 0.39088175307374745,
+      "state_error": 0.36640577615025416
+     },
+     "exact": {
+      "index": 25,
+      "correct": true,
+      "score": 0.14100351576438241,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 61,
+      "correct": true,
+      "score": 0.17887931563666912,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 61,
+      "correct": true,
+      "score": 0.27149982588715915,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     5,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 47,
+      "correct": false,
+      "score": 0.37909775417600927,
+      "state_error": 0.34346905610279793
+     },
+     "exact": {
+      "index": 37,
+      "correct": true,
+      "score": 0.1319595499508633,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 37,
+      "correct": true,
+      "score": 0.16793718726119247,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 37,
+      "correct": true,
+      "score": 0.25842829933338507,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     5,
+     1
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3462701890530648,
+      "state_error": 0.3626851290686458
+     },
+     "exact": {
+      "index": 47,
+      "correct": false,
+      "score": 0.3222269415182198,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 47,
+      "correct": false,
+      "score": 0.34693334220986477,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 47,
+      "correct": false,
+      "score": 0.41187185294180045,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     0,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.373306974849051,
+      "state_error": 0.359132202830676
+     },
+     "exact": {
+      "index": 27,
+      "correct": true,
+      "score": 0.14198820538724666,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 42,
+      "correct": true,
+      "score": 0.17363690824186157,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 27,
+      "correct": true,
+      "score": 0.25836707841616713,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     4,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 15,
+      "correct": false,
+      "score": 0.3457872489716438,
+      "state_error": 0.36994732578032896
+     },
+     "exact": {
+      "index": 14,
+      "correct": true,
+      "score": 0.12984163252968464,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 40,
+      "correct": true,
+      "score": 0.16973670221176246,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 40,
+      "correct": true,
+      "score": 0.26098502068237345,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     3,
+     4
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3628797496205761,
+      "state_error": 0.3543997692526816
+     },
+     "exact": {
+      "index": 31,
+      "correct": false,
+      "score": 0.3474041389467006,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 25,
+      "correct": false,
+      "score": 0.3661993817657917,
+      "state_error": 0.04999999999999998
+     },
+     "noise20": {
+      "index": 25,
+      "correct": false,
+      "score": 0.4234613010822249,
+      "state_error": 0.19999999999999993
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     0,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.37065571427735555,
+      "state_error": 0.3533455346331476
+     },
+     "exact": {
+      "index": 38,
+      "correct": true,
+      "score": 0.13937515949823762,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 38,
+      "correct": true,
+      "score": 0.17536926852189572,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 38,
+      "correct": true,
+      "score": 0.26280455117018303,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     5,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3784825395821403,
+      "state_error": 0.3768290189147411
+     },
+     "exact": {
+      "index": 37,
+      "correct": true,
+      "score": 0.12898763104738836,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 37,
+      "correct": true,
+      "score": 0.15873114192089885,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 37,
+      "correct": true,
+      "score": 0.24636571598592913,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     4,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 14,
+      "correct": true,
+      "score": 0.35912654800575045,
+      "state_error": 0.3440678426722783
+     },
+     "exact": {
+      "index": 14,
+      "correct": true,
+      "score": 0.13434602728445216,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 14,
+      "correct": true,
+      "score": 0.1677141620926236,
+      "state_error": 0.04999999999999997
+     },
+     "noise20": {
+      "index": 14,
+      "correct": true,
+      "score": 0.2570749923353146,
+      "state_error": 0.1999999999999999
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     1,
+     0
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 5,
+      "correct": false,
+      "score": 0.38823203959927605,
+      "state_error": 0.32922221097619697
+     },
+     "exact": {
+      "index": 45,
+      "correct": false,
+      "score": 0.35526218757582595,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 45,
+      "correct": false,
+      "score": 0.37998805766480853,
+      "state_error": 0.05000000000000003
+     },
+     "noise20": {
+      "index": 45,
+      "correct": false,
+      "score": 0.4441957438736555,
+      "state_error": 0.20000000000000012
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     1,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 4,
+      "correct": false,
+      "score": 0.36890346325118967,
+      "state_error": 0.3589520023673876
+     },
+     "exact": {
+      "index": 36,
+      "correct": true,
+      "score": 0.1302626747048817,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 36,
+      "correct": true,
+      "score": 0.16243500742290118,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 36,
+      "correct": true,
+      "score": 0.25223093842439626,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     4,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 19,
+      "correct": false,
+      "score": 0.39027225219582806,
+      "state_error": 0.35079449108663624
+     },
+     "exact": {
+      "index": 24,
+      "correct": true,
+      "score": 0.13932453743127304,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 33,
+      "correct": true,
+      "score": 0.17268421688220345,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 33,
+      "correct": true,
+      "score": 0.26192769526907755,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     1,
+     1
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 8,
+      "correct": false,
+      "score": 0.37578171251693043,
+      "state_error": 0.3901091321561148
+     },
+     "exact": {
+      "index": 28,
+      "correct": false,
+      "score": 0.33476954463295383,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 55,
+      "correct": false,
+      "score": 0.35750820922197235,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 55,
+      "correct": false,
+      "score": 0.41911022640375484,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     1,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.38387088503057454,
+      "state_error": 0.34968863759927565
+     },
+     "exact": {
+      "index": 36,
+      "correct": true,
+      "score": 0.13595034076891122,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 36,
+      "correct": true,
+      "score": 0.1756233464374118,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 36,
+      "correct": true,
+      "score": 0.26619192043033596,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     2,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 24,
+      "correct": false,
+      "score": 0.37201715113642003,
+      "state_error": 0.3477830503486113
+     },
+     "exact": {
+      "index": 19,
+      "correct": true,
+      "score": 0.14843738299964446,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 19,
+      "correct": true,
+      "score": 0.18814756280079123,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 19,
+      "correct": true,
+      "score": 0.28214094989077443,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     0,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 18,
+      "correct": false,
+      "score": 0.3816931074904266,
+      "state_error": 0.3536148387652884
+     },
+     "exact": {
+      "index": 47,
+      "correct": true,
+      "score": 0.1383895984670461,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 47,
+      "correct": true,
+      "score": 0.17436893142206053,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 47,
+      "correct": true,
+      "score": 0.2643928974858045,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     1,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 29,
+      "correct": false,
+      "score": 0.37423744123400265,
+      "state_error": 0.3594923301744194
+     },
+     "exact": {
+      "index": 11,
+      "correct": true,
+      "score": 0.13636302302939193,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 11,
+      "correct": true,
+      "score": 0.17275437879716027,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 11,
+      "correct": true,
+      "score": 0.2625256186689823,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     3,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3743801689918939,
+      "state_error": 0.3556054023099843
+     },
+     "exact": {
+      "index": 26,
+      "correct": true,
+      "score": 0.14408393415536186,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 30,
+      "correct": true,
+      "score": 0.17630202879221932,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 30,
+      "correct": true,
+      "score": 0.26208689268874114,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     5,
+     0,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.35937703731270076,
+      "state_error": 0.3484010500982284
+     },
+     "exact": {
+      "index": 4,
+      "correct": true,
+      "score": 0.1497971600292673,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 35,
+      "correct": true,
+      "score": 0.17876087453643605,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 35,
+      "correct": true,
+      "score": 0.26330482961779295,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     2,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3608838328806189,
+      "state_error": 0.3474368975024405
+     },
+     "exact": {
+      "index": 31,
+      "correct": true,
+      "score": 0.13814876469393253,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 31,
+      "correct": true,
+      "score": 0.17515472777191046,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 31,
+      "correct": true,
+      "score": 0.2643425862329091,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     5,
+     5,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 33,
+      "correct": false,
+      "score": 0.38607146453494123,
+      "state_error": 0.3564654666108009
+     },
+     "exact": {
+      "index": 8,
+      "correct": true,
+      "score": 0.13919067137949967,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 17,
+      "correct": true,
+      "score": 0.17030349718698656,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 17,
+      "correct": true,
+      "score": 0.25960084116551785,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     2,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36972089984617834,
+      "state_error": 0.35909946644414464
+     },
+     "exact": {
+      "index": 3,
+      "correct": true,
+      "score": 0.14840856061224797,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 16,
+      "correct": true,
+      "score": 0.18197093510040901,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 18,
+      "correct": true,
+      "score": 0.2683652773222253,
+      "state_error": 0.20000000000000007
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     1,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 19,
+      "correct": false,
+      "score": 0.373318922220332,
+      "state_error": 0.3750692689741286
+     },
+     "exact": {
+      "index": 36,
+      "correct": true,
+      "score": 0.14061336616127662,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 36,
+      "correct": true,
+      "score": 0.176842593552363,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 36,
+      "correct": true,
+      "score": 0.2692444635741979,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     3,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 4,
+      "correct": false,
+      "score": 0.3538000024722497,
+      "state_error": 0.36174367984048633
+     },
+     "exact": {
+      "index": 26,
+      "correct": true,
+      "score": 0.13314428533439618,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 30,
+      "correct": true,
+      "score": 0.16928097946992493,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 30,
+      "correct": true,
+      "score": 0.2575583053129395,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     1,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.37320557276250577,
+      "state_error": 0.36632679254235473
+     },
+     "exact": {
+      "index": 36,
+      "correct": true,
+      "score": 0.1376474117172477,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 36,
+      "correct": true,
+      "score": 0.1771101602316176,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 36,
+      "correct": true,
+      "score": 0.2681731942138792,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     2,
+     5
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 2,
+      "correct": false,
+      "score": 0.3595456999270842,
+      "state_error": 0.34810952202027706
+     },
+     "exact": {
+      "index": 36,
+      "correct": false,
+      "score": 0.33790182370664845,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 23,
+      "correct": false,
+      "score": 0.3624821265664638,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 62,
+      "correct": false,
+      "score": 0.42463028742258496,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     0,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 48,
+      "correct": false,
+      "score": 0.3731274526004036,
+      "state_error": 0.36707012241040665
+     },
+     "exact": {
+      "index": 27,
+      "correct": true,
+      "score": 0.14252331651365774,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 42,
+      "correct": true,
+      "score": 0.17368696809495093,
+      "state_error": 0.04999999999999998
+     },
+     "noise20": {
+      "index": 42,
+      "correct": true,
+      "score": 0.25763617414730655,
+      "state_error": 0.1999999999999999
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     1,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 45,
+      "correct": false,
+      "score": 0.37533152642194134,
+      "state_error": 0.33478280023009027
+     },
+     "exact": {
+      "index": 11,
+      "correct": true,
+      "score": 0.13532816838074574,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 12,
+      "correct": true,
+      "score": 0.16897391232825307,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 12,
+      "correct": true,
+      "score": 0.2551650851415449,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     1,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.38030837790732314,
+      "state_error": 0.3514312864866039
+     },
+     "exact": {
+      "index": 11,
+      "correct": true,
+      "score": 0.13998813914955852,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 12,
+      "correct": true,
+      "score": 0.17435932845349186,
+      "state_error": 0.049999999999999975
+     },
+     "noise20": {
+      "index": 12,
+      "correct": true,
+      "score": 0.26280388742274724,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     3,
+     3
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 8,
+      "correct": false,
+      "score": 0.3660880427327829,
+      "state_error": 0.3764983024017356
+     },
+     "exact": {
+      "index": 2,
+      "correct": false,
+      "score": 0.33001150706363536,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 2,
+      "correct": false,
+      "score": 0.35238015512130205,
+      "state_error": 0.049999999999999975
+     },
+     "noise20": {
+      "index": 2,
+      "correct": false,
+      "score": 0.41916398234497626,
+      "state_error": 0.1999999999999999
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     5,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.386779332627535,
+      "state_error": 0.33911488143513613
+     },
+     "exact": {
+      "index": 15,
+      "correct": true,
+      "score": 0.14122802238484075,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 15,
+      "correct": true,
+      "score": 0.18063810623777596,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 15,
+      "correct": true,
+      "score": 0.27234866276476843,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     3,
+     3
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36865847913571415,
+      "state_error": 0.3693597454378494
+     },
+     "exact": {
+      "index": 31,
+      "correct": false,
+      "score": 0.3336477288076524,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 31,
+      "correct": false,
+      "score": 0.36229290728768093,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 61,
+      "correct": false,
+      "score": 0.4265838529883594,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     1,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 3,
+      "correct": false,
+      "score": 0.39440989894886724,
+      "state_error": 0.3460292472785145
+     },
+     "exact": {
+      "index": 25,
+      "correct": true,
+      "score": 0.14519301490758654,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 25,
+      "correct": true,
+      "score": 0.17785878382812523,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 25,
+      "correct": true,
+      "score": 0.26472391119707367,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     5,
+     2
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 25,
+      "correct": false,
+      "score": 0.3622592349347882,
+      "state_error": 0.3511185592336992
+     },
+     "exact": {
+      "index": 27,
+      "correct": false,
+      "score": 0.3271086598824323,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 58,
+      "correct": false,
+      "score": 0.35176259905166307,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 58,
+      "correct": false,
+      "score": 0.41835775645597684,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     0,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.34926398584418966,
+      "state_error": 0.3620066143661328
+     },
+     "exact": {
+      "index": 47,
+      "correct": true,
+      "score": 0.14109420477062296,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 47,
+      "correct": true,
+      "score": 0.17484615599391054,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 47,
+      "correct": true,
+      "score": 0.2607244874292074,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     4,
+     3
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.383115588494893,
+      "state_error": 0.35882221277265475
+     },
+     "exact": {
+      "index": 28,
+      "correct": true,
+      "score": 0.14501180032529432,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 34,
+      "correct": true,
+      "score": 0.17823534826091167,
+      "state_error": 0.05000000000000002
+     },
+     "noise20": {
+      "index": 34,
+      "correct": true,
+      "score": 0.26240165656049275,
+      "state_error": 0.20000000000000007
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     4,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 3,
+      "correct": false,
+      "score": 0.36190031074214823,
+      "state_error": 0.35089016092673053
+     },
+     "exact": {
+      "index": 2,
+      "correct": true,
+      "score": 0.1358518639033332,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 2,
+      "correct": true,
+      "score": 0.1701695574411619,
+      "state_error": 0.05000000000000001
+     },
+     "noise20": {
+      "index": 2,
+      "correct": true,
+      "score": 0.2565549086022964,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     4,
+     0
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.4125992979601105,
+      "state_error": 0.34883948597902614
+     },
+     "exact": {
+      "index": 24,
+      "correct": true,
+      "score": 0.15120880145102253,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 33,
+      "correct": true,
+      "score": 0.1828956563131088,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 33,
+      "correct": true,
+      "score": 0.2695015540598272,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     2,
+     0,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 24,
+      "correct": false,
+      "score": 0.36573338778909625,
+      "state_error": 0.37834608454596474
+     },
+     "exact": {
+      "index": 27,
+      "correct": true,
+      "score": 0.13927962563316945,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 58,
+      "correct": true,
+      "score": 0.17074556075976602,
+      "state_error": 0.04999999999999998
+     },
+     "noise20": {
+      "index": 58,
+      "correct": true,
+      "score": 0.25382389089755625,
+      "state_error": 0.19999999999999993
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     5,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 1,
+      "correct": false,
+      "score": 0.38586147227333645,
+      "state_error": 0.3590458153048731
+     },
+     "exact": {
+      "index": 15,
+      "correct": true,
+      "score": 0.13450034215160225,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 15,
+      "correct": true,
+      "score": 0.17541501577721433,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 15,
+      "correct": true,
+      "score": 0.2710736451547543,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     5,
+     1,
+     5
+    ],
+    "available": false,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.386066242559641,
+      "state_error": 0.3496010325363532
+     },
+     "exact": {
+      "index": 8,
+      "correct": false,
+      "score": 0.3423347003415566,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 17,
+      "correct": false,
+      "score": 0.3693344129969459,
+      "state_error": 0.04999999999999998
+     },
+     "noise20": {
+      "index": 17,
+      "correct": false,
+      "score": 0.43504146529558074,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     5,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36605607619576624,
+      "state_error": 0.33337672169052956
+     },
+     "exact": {
+      "index": 5,
+      "correct": true,
+      "score": 0.13529146611188214,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 5,
+      "correct": true,
+      "score": 0.1667606954700704,
+      "state_error": 0.049999999999999996
+     },
+     "noise20": {
+      "index": 5,
+      "correct": true,
+      "score": 0.25195165430013494,
+      "state_error": 0.19999999999999998
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     3,
+     5
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 4,
+      "correct": false,
+      "score": 0.3621991104396065,
+      "state_error": 0.3653135926903939
+     },
+     "exact": {
+      "index": 10,
+      "correct": true,
+      "score": 0.129460962234097,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 10,
+      "correct": true,
+      "score": 0.16357726309067322,
+      "state_error": 0.05000000000000002
+     },
+     "noise20": {
+      "index": 32,
+      "correct": true,
+      "score": 0.25401276353468555,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     4,
+     1,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3740074934334902,
+      "state_error": 0.36035571144225925
+     },
+     "exact": {
+      "index": 36,
+      "correct": true,
+      "score": 0.13458727881909027,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 36,
+      "correct": true,
+      "score": 0.17169260499197006,
+      "state_error": 0.05
+     },
+     "noise20": {
+      "index": 36,
+      "correct": true,
+      "score": 0.2617110839048634,
+      "state_error": 0.2
+     }
+    }
+   },
+   {
+    "key": [
+     1,
+     0,
+     2
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.36563412239941084,
+      "state_error": 0.3531185699103303
+     },
+     "exact": {
+      "index": 38,
+      "correct": true,
+      "score": 0.13305211393368582,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 38,
+      "correct": true,
+      "score": 0.1655188844955252,
+      "state_error": 0.05000000000000002
+     },
+     "noise20": {
+      "index": 38,
+      "correct": true,
+      "score": 0.2529052415301653,
+      "state_error": 0.20000000000000004
+     }
+    }
+   },
+   {
+    "key": [
+     0,
+     2,
+     1
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": true,
+      "score": 0.358324557430757,
+      "state_error": 0.3545693081178694
+     },
+     "exact": {
+      "index": 0,
+      "correct": true,
+      "score": 0.13750172701035165,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 52,
+      "correct": true,
+      "score": 0.17204243529697782,
+      "state_error": 0.04999999999999999
+     },
+     "noise20": {
+      "index": 52,
+      "correct": true,
+      "score": 0.2615646304062598,
+      "state_error": 0.19999999999999996
+     }
+    }
+   },
+   {
+    "key": [
+     3,
+     1,
+     4
+    ],
+    "available": true,
+    "choices": {
+     "linear": {
+      "index": 0,
+      "correct": false,
+      "score": 0.3523652903534311,
+      "state_error": 0.35924734518126833
+     },
+     "exact": {
+      "index": 11,
+      "correct": true,
+      "score": 0.1234850645846918,
+      "state_error": 0.0
+     },
+     "noise05": {
+      "index": 11,
+      "correct": true,
+      "score": 0.15829154521672031,
+      "state_error": 0.05000000000000002
+     },
+     "noise20": {
+      "index": 11,
+      "correct": true,
+      "score": 0.24728342923981694,
+      "state_error": 0.20000000000000007
+     }
+    }
+   }
+  ],
+  "coverage": {
+   "3": [
+    148,
+    0
+   ],
+   "4": [
+    1272,
+    715
+   ]
+  },
+  "words": 91,
+  "routes": 7988,
+  "checks": [
+   {
+    "key": [
+     2,
+     1,
+     4
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     1,
+     1,
+     3
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 1
+   },
+   {
+    "key": [
+     0,
+     4,
+     3
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 1
+   },
+   {
+    "key": [
+     4,
+     0,
+     5
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     1,
+     2,
+     3
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     4,
+     0,
+     0
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 1
+   },
+   {
+    "key": [
+     5,
+     2,
+     0
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     5,
+     5,
+     2
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 2
+   },
+   {
+    "key": [
+     0,
+     5,
+     5
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     4,
+     2,
+     3
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 1
+   },
+   {
+    "key": [
+     5,
+     3,
+     4
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     5,
+     4,
+     1
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 1
+   },
+   {
+    "key": [
+     5,
+     2,
+     0,
+     3
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      5,
+      2,
+      0,
+      3
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     0,
+     2,
+     1,
+     5
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      0,
+      2,
+      1,
+      5
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     1,
+     5,
+     4,
+     5
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      1,
+      5,
+      4,
+      5
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     4,
+     3,
+     3,
+     4
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      4,
+      3,
+      3,
+      4
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     5,
+     3,
+     1,
+     5
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     5,
+     1,
+     1,
+     1
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      5,
+      5,
+      5,
+      5
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     5,
+     1,
+     2,
+     4
+    ],
+    "tiled": false,
+    "hits": [],
+    "full": 0
+   },
+   {
+    "key": [
+     0,
+     1,
+     5,
+     2
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      0,
+      1,
+      5,
+      2
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     0,
+     2,
+     0,
+     5
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      0,
+      2,
+      0,
+      5
+     ]
+    ],
+    "full": 1
+   },
+   {
+    "key": [
+     4,
+     0,
+     1,
+     3
+    ],
+    "tiled": true,
+    "hits": [
+     [
+      4,
+      0,
+      1,
+      3
+     ]
+    ],
+    "full": 1
+   }
+  ]
+ }
+}
