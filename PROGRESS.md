@@ -10037,3 +10037,19 @@ no updates to existing models. Initial audit took 55 s including imports,
 40 s after prefix checks. Profile NumPy matrix batches before scaling.
 No lifetime or cost advantage tested. Both diagnostics used supplied
 length groups and boundaries. No sealed work or running batch.
+
+# Shared suffix screen, exploratory, 2026-12-26 Eastern
+
+At fc6fb99, reports/suffix71_20261226/screen.py and verify.py exited 0
+on development world 71. Mutual prediction across distinct triples
+identified 42/53 available prefixes with random features vs 23/53 by
+own residual. Linear mutual prediction found 40/53. Both chose peers
+sharing the last step on 64/64, shifted 10 and 13. Direct execution,
+synthetic enumeration, archived choices and PowerShell recount passed.
+Post-hoc edges.py shows seven pure components after combining links.
+Prereg, invalid and adequacy passed. No batch remains.
+
+Performance miss. The earlier feature timing underestimated the cost
+of the new grid. The synthetic check did not time a real block. The
+screen took 112 minutes despite batched Gram products and one Torch
+thread. Profile and constrain NumPy BLAS before any repeat. See report.

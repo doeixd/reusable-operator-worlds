@@ -6,6 +6,17 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Shared final operations, 2026-12-26
+
+Exploratory world 71, reports/suffix71_20261226/. Both mutual prediction
+methods matched the last operation on 64/64 peer links. Combined links
+split six operations into seven groups. Prefix identification remains
+partial (42/53 available with random features). No active batch.
+Next compare output covariance alone against peer matching on identical
+training rows. Then test frozen inferred maps on fresh untileable and
+tileable tasks against whole-task search with matched budgets. Time a
+single BLAS-limited block before further grid work. M4 and G1V closed.
+
 # Composite-only prefix screen, 2026-12-25
 
 Exploratory world 71, reports/composite71_20261225/. Exact whole

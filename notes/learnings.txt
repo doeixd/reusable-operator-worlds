@@ -5346,3 +5346,8 @@ requirement: a quota of single-operation tasks, between 6 and ~16-18.
 - 2026-12-23 G1V (C14): test isolated nonlinear fits after screening by linear residuals. Poor affine execution need not imply poor task selection. See reports/anchor71_20261223/.
 
 - 2026-12-25 composite71 (B25). Invertible linear prefixes tie under unrestricted regression. See reports/composite71_20261225/invariance.py.
+
+2026-12-26 suffix71 (exploratory). Check peer grouping separately
+from prefix selection and execution. See reports/suffix71_20261226/.
+Time a real NumPy block and inspect BLAS concurrency independently
+of the Torch setting before scaling a search grid.

@@ -12351,3 +12351,14 @@ correctly, including 23/53 where the prefix existed. The lowest 24
 residuals yielded only eight correct. Oracle noise tolerance overstated
 what this simple fitted control achieved. No validated factorization,
 writer or cheaper learning. See reports/composite71_20261225/.
+
+# Shared suffix screen, exploratory, 2026-12-26
+
+World 71, reports/suffix71_20261226/. Cross-task prediction gave a
+stronger prefix signal than the Dec 25 local residual (42 vs 23 on 64
+triples). Even linear fits picked a peer with the same final operation
+64/64 while missing 13 of 53 available prefixes. Seven pure groups
+for six operations after combining methods. A common output signature
+could explain grouping. No demonstrated executable factorization,
+unseen-task transfer, learned writing or reduction in lifetime cost.
+M4 and G1V decisions unchanged.
