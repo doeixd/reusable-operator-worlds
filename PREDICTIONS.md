@@ -12362,3 +12362,15 @@ for six operations after combining methods. A common output signature
 could explain grouping. No demonstrated executable factorization,
 unseen-task transfer, learned writing or reduction in lifetime cost.
 M4 and G1V decisions unchanged.
+
+# Frozen suffix execution, exploratory, 2026-12-27
+
+World 71, reports/compose71_20261227/. Seven maps fitted on predicted
+states failed on all 24 unseen tasks at .20 query NMSE. Best error
+even under post-hoc query selection was .552 across the panel. The
+strong peer agreement on Dec 26 therefore offers insufficient evidence
+of executable recovery. Mean-only peer matching reached 53/64. The
+oracle whole-task control passed 8/8 tileable and 0/16 untileable at
+equal candidate counts. This rules out a selection-only fix within
+the tested library and cap. No learned writer, compute advantage or
+general impossibility claim. G1V and M4 decisions unchanged.

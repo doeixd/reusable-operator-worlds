@@ -6,6 +6,17 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Frozen suffix execution, 2026-12-27
+
+Exploratory world 71, reports/compose71_20261227/. Zero of 24 fresh
+tasks passed .20 even with perfect selection over 2,800 programs.
+Output means alone matched 53/64 peers. Correctly selected linear
+prefixes still produced median .354 state error. No active batch.
+Next test whether pooling recurrent pairs identified from examples
+and fitting nonlinear pair functions can improve fresh state prediction
+before repeating suffix fits. Compare individual and pooled fits on
+the same new inputs. Keep labels evaluation-only. M4 and G1V closed.
+
 # Shared final operations, 2026-12-26
 
 Exploratory world 71, reports/suffix71_20261226/. Both mutual prediction

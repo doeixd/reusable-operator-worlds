@@ -1950,3 +1950,15 @@ rank and the largest QR residual spread including X was 1.11e-16. Check
 column spaces and tie behavior before interpreting ranks. See
 reports/composite71_20261225/invariance.py. Nonlinear features break
 this invariant but residual alone was a poor confidence score.
+
+# C15. From grouping to execution (compose71, 2026-12-27)
+
+Shared output statistics can identify tasks with a common final step.
+Compare against output-only peers before interpreting transfer between
+fitted readouts. Within-task permutations preserve means and covariances.
+Check the error of inferred states on fresh inputs even for correctly
+selected prefixes. A correct identity can still provide a poor training
+input for the next operator. Test execution in any basis by evaluating
+the entire frozen grammar where affordable. A partial SSE divided by
+full query energy can exclude a candidate without using the query set
+for learner selection. See reports/compose71_20261227/.

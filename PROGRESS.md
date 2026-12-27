@@ -10053,3 +10053,24 @@ Performance miss. The earlier feature timing underestimated the cost
 of the new grid. The synthetic check did not time a real block. The
 screen took 112 minutes despite batched Gram products and one Torch
 thread. Profile and constrain NumPy BLAS before any repeat. See report.
+
+# Frozen suffix execution, exploratory, 2026-12-27 Eastern
+
+Development world 71 stream 0. reports/compose71_20261227/ at bb72b5f
+(probe, verification) and e394605 (post-hoc coverage). All exited 0.
+Seven frozen tanh maps from inferred groups solved 0/24 fresh tasks.
+Exhaustive evaluation found zero passing routes in 67,200 checks.
+Exact whole-word search solved the eight tileable tasks. Output mean
+alone matched 53/64 final operators, covariance 12/64. Correct linear
+prefix selections produced median .354 fresh state NMSE (40 triples).
+
+Double-check found within-task row shifts leave both simple controls
+unchanged. Used an invariance check, empirical chance reference and
+synthetic shifted search null. Verified all support choices, paired
+queries, prequential scores, independent partial-SSE rejection and
+state recount. Costs matched in route count only. Single-thread BLAS
+64 by 512 times 512 by 4096 on training data took 11–12 ms per block.
+First fit including setup finished by 18:04:50 ET, subsequent fits
+about .2 s each. Probe ended 18:04:54, coverage 18:06:31–18:07:03.
+Three project guards passed. No sealed access for development or batch
+remaining. Next isolate the quality of inferred intermediate states.

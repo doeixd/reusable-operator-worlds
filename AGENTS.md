@@ -459,6 +459,9 @@ here. Tags in brackets name the episode to search for.
 14. **Separate task selection from execution.** Test nonlinear fits to
     isolated tasks selected by linear residuals before crediting joint
     repair. Charge offline access and supplied family [G1V anchor control].
+15. **Check predicted intermediate states even on correct prefix choices.**
+    Test output moments as a grouping control. A row shuffle preserves
+    them. Check frozen program coverage on fresh queries [compose71].
 
 ## D. Substantive findings that shape design
 

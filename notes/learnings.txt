@@ -5351,3 +5351,8 @@ requirement: a quota of single-operation tasks, between 6 and ~16-18.
 from prefix selection and execution. See reports/suffix71_20261226/.
 Time a real NumPy block and inspect BLAS concurrency independently
 of the Torch setting before scaling a search grid.
+
+2026-12-27 compose71. Check the fresh prediction error of inferred
+intermediate states even on correctly selected prefixes. Use exhaustive
+functional coverage to separate selection from execution. A within-task
+row shuffle preserves output-only moments. See reports/compose71_20261227/.
