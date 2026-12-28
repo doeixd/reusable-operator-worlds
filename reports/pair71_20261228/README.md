@@ -45,3 +45,25 @@ excluding assignment lists and optimizer. Summed cell timestamps
 58.27 / 25.18 seconds include setup in the first single fit, count ten
 shared singleton timings in both arms and omit grouping and scoring.
 They are not a controlled timing comparison.
+
+# Fresh transfer bet after the state test
+
+On world 71, expect at least 12/16 untileable new tasks below .05 at
+eight support examples. If reached, repeat once unchanged on 72.
+Otherwise localize the failure. Run transfer.py 71 then score_transfer.py
+71, substituting 72 only after a pass. World 71 reuses saved repeated
+fits. World 72 fits only recurrent groups. Omit singletons by construction.
+Predict states on triple training rows with every recurrent pair. Choose
+least linear output residual and retain below .35 (exploratory, informed
+by the earlier exact/noisy controls). Cluster readouts by farthest-first
+into six supplied groups, fit anchor71.fit on each and freeze. No oracle
+corrections. No use of Dec 26 peer links or earlier prefix decisions.
+
+Test eight untileable triples, eight untileable quadruples and eight
+tileable quadruples. Same 8 support and 256 independent query cases per
+task across arms. Exhaust lengths 1–4 vs exact whole seen composites
+including all pair-pair joins, filling by length to 1554 candidates.
+This oracle control gets true functions and boundaries. Only candidate
+count is matched. Search selects by cumulative SSE, reselects after each
+pair. Score online before updating from zero at first example with
+sigma .1. Query predictions come from frozen selected programs.
