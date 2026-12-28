@@ -33,7 +33,7 @@ def train_pairs(seed, x, y, protocol):
     return cells
 
 
-def infer(cells, u, target):
+def infer(cells, u, target, gap=False):
     # No peer identities, prior triple selections, isolated examples or teacher data.
     states = np.stack([run(m["params"], u) for m in cells])
     residuals, maps = [], []
@@ -43,7 +43,12 @@ def infer(cells, u, target):
         j = int(errors.argmin())
         residuals.append(dict(pair=j, loss=float(errors[j])))
         maps.append(b[j].ravel())
-    take = [i for i, r in enumerate(residuals) if r["loss"] < .35]
+    limit = .35
+    if gap:
+        values = np.sort([r["loss"] for r in residuals])
+        j = int(np.argmax(np.diff(values)))
+        limit = (values[j] + values[j+1])/2
+    take = [i for i, r in enumerate(residuals) if r["loss"] < limit]
     require(len(take) >= 6, "insufficient accepted triples")
     m = np.stack(maps)[take]
     dist = np.linalg.norm(m[:, None] - m, axis=-1)
@@ -61,7 +66,7 @@ def infer(cells, u, target):
     return residuals, models
 
 
-def panel(seed, cfg, world, tasks):
+def panel(seed, cfg, world, tasks, gap=False):
     used = {tuple(t.program.primitive_ids) for t in tasks}
     words = sorted([k for k in used if len(k) > 1], key=lambda k: (len(k), k))
     used.update(v.ll._novel_data(world, cfg, i)[0] for i in range(4))
@@ -71,7 +76,9 @@ def panel(seed, cfg, world, tasks):
         used.update(k for k, *_ in probe.fresh(cfg, world, tasks)[1])
     else:
         used.update(k for k, *_ in anchor71_extra.fresh(seed, tasks, cfg, world))
-    rng = np.random.default_rng([seed, 20261228])
+    if gap and seed == 71:
+        used.update(tuple(r["key"]) for r in json.loads((ROOT/"fresh71.json").read_text())["rows"])
+    rng = np.random.default_rng([seed, 20261228, 1] if gap else [seed, 20261228])
     cases = []
     for depth, tile in ((3, False), (4, False), (4, True)):
         pool = [k for k in itertools.product(range(6), repeat=depth)
@@ -91,10 +98,10 @@ def setup(seed):
     return cfg, world, tasks, arrays
 
 
-def main(seed):
+def main(seed, gap):
     start = v.now()
     require(seed in (71, 72) and not git("status", "--porcelain"), "seed or dirty")
-    dest = ROOT / f"fresh{seed}.json"
+    dest = ROOT / (f"gap{seed}.json" if gap else f"fresh{seed}.json")
     cfg, world, tasks, (x, y, u, target) = setup(seed)
     protocol = dict(seed=seed, commit=git("rev-parse", "HEAD"), torch=str(torch.__version__),
                     numpy=np.__version__, data=v.fingerprint([x.tolist(), y.tolist()]))
@@ -103,10 +110,10 @@ def main(seed):
         return
     cells = train_pairs(seed, x, y, protocol)
     ready = v.now()
-    choices, models = infer(cells, u, target)
+    choices, models = infer(cells, u, target, gap)
     frozen = v.now()
     lib = probe.library(models)
-    words, cases = panel(seed, cfg, world, tasks)
+    words, cases = panel(seed, cfg, world, tasks, gap)
     whole = [lambda x, p=p: execute(world.library, p, x) for p in words]
     routes = probe.candidates(6)
     controls = probe.control(words, len(routes))
@@ -120,4 +127,4 @@ def main(seed):
 
 if __name__ == "__main__":
     with v.writer_lock(CACHE / "transfer.lock"):
-        main(int(sys.argv[1]))
+        main(int(sys.argv[1]), sys.argv[2:] == ["--gap"])

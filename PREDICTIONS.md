@@ -12382,3 +12382,11 @@ Correct repeated prefixes fell from .405 to 3.88e-9 median state NMSE.
 Only 28/64 overall below .05 vs 11 individual. Repetition can provide
 usable states given correct assignments. This has yet to show task
 transfer, shared primitive discovery or cheaper lifetime learning.
+
+# Fixed acceptance transfer, exploratory, 2026-12-28
+
+Fresh bet at 550cb9b failed 0/16 untileable below .05 after eight,
+also 0/8 tileable. Five of six inferred groups mix final operations.
+The .35 acceptance rule confused absent prefixes with valid matches.
+No evidence that changing selection alone will fix this until tested.
+See reports/pair71_20261228/fresh71.json.

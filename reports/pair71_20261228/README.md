@@ -67,3 +67,13 @@ This oracle control gets true functions and boundaries. Only candidate
 count is matched. Search selects by cumulative SSE, reselects after each
 pair. Score online before updating from zero at first example with
 sigma .1. Query predictions come from frozen selected programs.
+
+# Fixed rule failed. Separate post-hoc selection check
+
+fresh71.json preserves the failed .35 rule. Training residuals split
+at .1512 to .3217. Change only triple acceptance to the largest gap
+between successive sorted best residuals, taking the lower cluster.
+This rule was proposed after seeing errors and counts. No labels enter
+its computation. Same pair models and suffix fitting procedure. Retest
+on 24 further tasks excluding the first panel. Same 12/16 working bar
+at eight. Only a pass triggers unchanged replication on 72. No scaling.

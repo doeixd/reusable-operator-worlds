@@ -8,13 +8,18 @@ from transfer import ROOT, setup, panel, require, v, probe, git
 from verify import forward, error
 
 
-def check(seed):
-    record = json.loads((ROOT / f"fresh{seed}.json").read_text())
+def check(seed, gap):
+    record = json.loads((ROOT / (f"gap{seed}.json" if gap else f"fresh{seed}.json")).read_text())
     cfg, world, tasks, (x, y, u, target) = setup(seed)
     protocol = record["protocol"]
     require(protocol["seed"] == seed and v.fingerprint([x.tolist(), y.tolist()]) == protocol["data"], "data")
-    require(not git("diff", protocol["commit"], "--", str(ROOT/"transfer.py"),
+    require(not git("diff", protocol["commit"], "--",
                     str(ROOT/"pairs.py"), str(probe.ROOT/"probe.py")), "implementation")
+    if gap:
+        require(not git("diff", protocol["commit"], "--", str(ROOT/"transfer.py")), "gap code")
+    if gap and seed == 71:
+        prior = json.loads((ROOT/"fresh71.json").read_text())
+        require(prior["cells"] == record["cells"] and prior["choices"] == record["choices"], "pair drift")
     pairs, triples = [[tuple(t.program.primitive_ids) for t in tasks if len(t.program.primitive_ids) == d]
                       for d in (2, 3)]
     cells = record["cells"]
@@ -23,12 +28,17 @@ def check(seed):
     print("repeats", len(observed), "true", len(truth), "exact", observed == truth)
     states = [forward(m, u.reshape(-1, 16)).reshape(u.shape) for m in cells]
     accepted = []
+    limit = .35
+    if gap:
+        vals = sorted(r["loss"] for r in record["choices"])
+        lo, limit = max(zip(vals, vals[1:]), key=lambda p: p[1]-p[0])
+        print("gap", lo, limit)
     correct = 0
     for i, r in enumerate(record["choices"]):
         losses = [error(z[i] @ np.linalg.lstsq(z[i], target[i], rcond=None)[0], target[i]) for z in states]
         np.testing.assert_allclose(min(losses), r["loss"], atol=1e-11)
         require(int(np.argmin(losses)) == r["pair"], "choice")
-        if min(losses) < .35:
+        if r["loss"] < limit:
             accepted.append(i)
             correct += int(pairs[observed[r["pair"]][0]] == triples[i][:2])
     models = record["models"]
@@ -37,11 +47,13 @@ def check(seed):
     print("accepted", len(accepted), "correct", correct, "available",
           sum(k[:2] in {pairs[g[0]] for g in truth} for k in triples))
     print("final labels", [[triples[i][-1] for i in m["group"]] for m in models])
-    words, cases = panel(seed, cfg, world, tasks)
+    words, cases = panel(seed, cfg, world, tasks, gap)
     require(len(set(k for k, *_ in cases)) == 24, "panel")
     old = [ROOT.parent / "compose71_20261227/rows.json"] if seed == 71 else [
         ROOT.parent / f"anchor71_20261223/extra{seed}.json"]
     exclude = {tuple(t.program.primitive_ids) for t in tasks}
+    if gap and seed == 71:
+        old.append(ROOT/"fresh71.json")
     for path in old:
         exclude.update(tuple(r["key"]) for r in json.loads(path.read_text())["rows"])
     for arm in ("learned", "whole"):
@@ -90,4 +102,4 @@ if __name__ == "__main__":
     require(probe.score(lib, probe.candidates(2), a, b)["errors"] == [0.]*8, "positive")
     require(min(probe.score(lib, probe.candidates(2), a, np.roll(b, 1, 0))["errors"]) > .2, "negative")
     if sys.argv[1] != "--smoke":
-        check(int(sys.argv[1]))
+        check(int(sys.argv[1]), sys.argv[2:] == ["--gap"])

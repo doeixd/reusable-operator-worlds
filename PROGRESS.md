@@ -10086,3 +10086,16 @@ Torch execution, linear anchors and synthetic grouping controls passed.
 Review caught that 15/40 correct selections are singletons, so report
 the repeated subset separately. Next test training-only selection and
 frozen transfer.
+
+# Frozen transfer with fixed acceptance, exploratory, 2026-12-28 Eastern
+
+550cb9b, reports/pair71_20261228/fresh71.json, transfer.py and
+score_transfer.py both exited 0. Smoke caught an import collision
+before launch. From 17 recurrent pair maps, the .35 cutoff accepted
+57 triples, all 31 available correct and 26 false matches. All 24 fresh
+tasks failed even .20 at every support size. Exact whole composites
+solved the eight tileable only. Frozen at 18:10:35 ET, scoring finished
+by 18:11. No replication. Recount found the .35 working rule was
+miscalibrated. The Dec 25 .20-noise absent floor above .41 does not
+apply to exact states (minimum .32223). Training losses alone have a
+large gap. Next isolate selection on disjoint tasks, post hoc.
