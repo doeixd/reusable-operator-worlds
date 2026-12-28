@@ -413,6 +413,8 @@ here. Tags in brackets name the episode to search for.
 25. **Check the column space before ranking regressions.** Invertible
     linear prefix predictions give identical unconstrained least-squares
     residuals. Test against the original inputs [composite71].
+26. **Check rejection separately from ranking at actual state quality.**
+    Better states can lower absent-prefix residuals too [pair71].
 
 ## C. The three design gates (`DESIGN_ADEQUACY.md`)
 

@@ -5356,3 +5356,7 @@ of the Torch setting before scaling a search grid.
 intermediate states even on correctly selected prefixes. Use exhaustive
 functional coverage to separate selection from execution. A within-task
 row shuffle preserves output-only moments. See reports/compose71_20261227/.
+
+2026-12-28 pair71. Recheck absent-prefix residuals at the actual
+state quality. A cutoff derived from .20-noise inputs accepted 26
+false matches with near-exact maps. Report rejection as well as ranking.

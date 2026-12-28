@@ -12396,3 +12396,13 @@ See reports/pair71_20261228/fresh71.json.
 World 71 gap71.json cleared 16/16 untileable at eight and one versus
 whole 0/16. A new panel and post-hoc selection preclude attribution
 from panel differences alone. Test unchanged on world 72.
+
+# Composite-only transfer replication, exploratory, 2026-12-28
+
+The post-hoc world 71 rule repeated on development world 72 without
+adjustment. Both solved 16/16 untileable and 8/8 tileable from a single
+example at .05 on 256 queries each, against 0/16 and 8/8 exact whole.
+See reports/pair71_20261228/. This supports executable reuse from
+composites within a supplied family and exhaustive grammar. It does
+not establish learned program writing or lower lifetime cost. G1V and
+M4 unchanged.

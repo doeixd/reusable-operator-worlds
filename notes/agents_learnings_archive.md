@@ -1962,3 +1962,12 @@ input for the next operator. Test execution in any basis by evaluating
 the entire frozen grammar where affordable. A partial SSE divided by
 full query energy can exclude a candidate without using the query set
 for learner selection. See reports/compose71_20261227/.
+
+# Pair71 acceptance, 2026-12-28
+
+In reports/pair71_20261228/fresh71.json, .35 retained 26 false matches
+despite ranking all 31 available recurrent prefixes correctly. The
+Dec 25 noise20 minimum absent residual exceeded .41, while exact
+states had an absent minimum of .322. Improved execution can move both
+sides of the acceptance test. Check selection and rejection separately
+at actual state quality. The later gap rule is exploratory.

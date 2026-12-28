@@ -77,3 +77,54 @@ This rule was proposed after seeing errors and counts. No labels enter
 its computation. Same pair models and suffix fitting procedure. Retest
 on 24 further tasks excluding the first panel. Same 12/16 working bar
 at eight. Only a pass triggers unchanged replication on 72. No scaling.
+
+# Replication and cost ledger
+
+Run transfer.py and score_transfer.py each with 71 --gap or 72 --gap.
+Both pairs of commands exited 0. At bce0403 and d5b87bd respectively,
+the 17 and 18 recurrent groups matched all repeated pairs. Largest
+training residual gaps were .15121–.32170 and .14744–.31633. Accepted
+31/64 and 30/64 triples, all available recurrent prefixes, all correct.
+Each fitted group had a single final identity in evaluation. Verification
+independently reranked training candidates and every support prefix,
+executed saved maps transposed, and reconstructed prequential loss.
+PowerShell recount against prior saved keys found zero overlap against
+96 and 24 previous task keys respectively. Both are development worlds.
+
+| Report | Learned / whole below .05 after one | Worst learned NMSE after one | Learned / whole support nats |
+| --- | --- | --- | --- |
+| fresh71 | 0 / 8 of 24 | 1.65274 | 117038.61 / 191424.24 |
+| gap71 | 24 / 8 of 24 | 1.18e-7 or less | 14879.71 / 195525.00 |
+| gap72 | 24 / 8 of 24 | 6.13e-5 or less | 15902.14 / 192340.41 |
+
+Counts hold through support eight. Nats sum over all eight examples of
+24 tasks including the first zero prediction, not over the query set.
+Every whole success was tileable. Panels differ across rows. The fixed
+rule failed despite lower aggregate nats than whole. The gap rule was
+developed after seeing world 71 results. No causal attribution to the
+rule from different panels. World 72 reused code without adjustment.
+
+Per world the learner consumes 64 pair and 64 triple tasks of 128
+examples each. Pooling and filtering use training examples only.
+54 / 49 pair tasks enter 400 passes (2,764,800 / 2,508,800 row visits).
+Temporary pair parameters cost 108800 / 115200 bytes in float64.
+World 71 reuses the earlier fits (see timing above, including the extra
+individual comparison), world 72 took 25.40 s through pair readiness
+including stream construction. Rank 17 / 18 candidates on each triple.
+The six suffix fits used 448 / 417 L-BFGS function evaluations in all,
+5.77 / 1.69 s including selection. Deployment stores 6 x 528 float32
+coefficients (12672 bytes, doubled when executed as float64), excluding
+metadata. No subsequent repair. Search and evaluation together with
+panel construction took 3.08 / 2.90 s for both arms combined. Eight
+support rows are evaluated in parallel with causal cumulative selection.
+The learner uses 1554 prefix extensions per support input, the oracle
+uses 1554 whole-word candidates with varying expansion cost. No price
+assigned to oracle access. No claim of net compute or lifetime savings.
+
+The test supplies segmentation into tasks, pair/triple length bands,
+nonlinearity, width, six suffix groups, straight-line grammar and cap.
+No isolated training examples or teacher identities enter fitting or
+search. It establishes functional composition with offline learning and
+exhaustive selection in this setting. It leaves open task segmentation,
+inference without training lengths, learned writing, control flow and
+whether growing a library pays on a shifted distribution.

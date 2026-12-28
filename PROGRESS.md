@@ -10107,3 +10107,13 @@ bce0403, reports/pair71_20261228/gap71.json. Both commands with
 as fresh71.json, lower cluster retained 31/31 correct. New disjoint
 panel, frozen search below .05 on 24/24 from one. Verified every
 support choice and query, including whole control 8/24. Repeat on 72.
+
+# Frozen transfer replication, exploratory, 2026-12-28 Eastern
+
+d5b87bd unchanged code from bce0403. World 72 stream 0, transfer.py
+and score_transfer.py 72 --gap exited 0, 18:16:43–18:17:48 ET.
+reports/pair71_20261228/gap72.json. 18 recurrent groups, 30/30
+available accepted correctly. 24/24 from one at .05 vs whole 8/24.
+Separate prior-panel check on 71 and 72 found no overlap. See README
+for costs and limitations. No active experiment. No sealed decision
+changed. Next isolate dependence on supplied training lengths.

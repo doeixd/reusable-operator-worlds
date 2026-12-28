@@ -28,6 +28,24 @@ Keep the forest in view while running exploratory diagnostics.
   harder new tasks for the same budget? Name which assumption binds before
   choosing the next experiment.
 
+# Frozen composite-only transfer, 2026-12-28
+
+Exploratory, reports/pair71_20261228/. Pooling cleared the state gate.
+The first .35 cutoff failed 0/24. A post-hoc rule retaining the lower
+cluster across the largest training residual gap passed on a disjoint
+panel and repeated unchanged on development world 72. Worlds 71 and
+72 each solved 24/24 from one example below .05, including all 16
+untileable by the exact whole-task dictionary. No isolated operators
+shown. Supplied training lengths, task boundaries, tanh family, six
+groups, grammar and exhaustive search. No learned writer or lifetime
+cost claim. No batch pending. M4 and G1V remain closed.
+
+Next test dependence on supplied training lengths. First check whether
+repeated composites alone distinguish usable prefixes in the mixed
+pool without labels. Compare frozen fresh execution against the
+length-given method and whole-task search under the same cap. Stay
+exploratory. No scaling or sealed allocation implied.
+
 # Frozen suffix execution, 2026-12-27
 
 Exploratory world 71, reports/compose71_20261227/. Zero of 24 fresh
