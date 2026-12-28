@@ -12374,3 +12374,11 @@ oracle whole-task control passed 8/8 tileable and 0/16 untileable at
 equal candidate counts. This rules out a selection-only fix within
 the tested library and cap. No learned writer, compute advantage or
 general impossibility claim. G1V and M4 decisions unchanged.
+
+# Pooled pair state test, exploratory, 2026-12-28
+
+Both working thresholds in reports/pair71_20261228/ cleared on world 71.
+Correct repeated prefixes fell from .405 to 3.88e-9 median state NMSE.
+Only 28/64 overall below .05 vs 11 individual. Repetition can provide
+usable states given correct assignments. This has yet to show task
+transfer, shared primitive discovery or cheaper lifetime learning.

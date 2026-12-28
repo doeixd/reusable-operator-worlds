@@ -10074,3 +10074,15 @@ First fit including setup finished by 18:04:50 ET, subsequent fits
 about .2 s each. Probe ended 18:04:54, coverage 18:06:31–18:07:03.
 Three project guards passed. No sealed access for development or batch
 remaining. Next isolate the quality of inferred intermediate states.
+
+# Pooled pair state test, exploratory, 2026-12-28 Eastern
+
+At 409c33e, reports/pair71_20261228/ pairs.py and verify.py exited 0.
+World 71 stream 0, 32 real Adam steps took 6.67 s including first
+setup and .104 s on an eight-task pool. Single-thread foreground run
+and recount 18:04:50–18:06:30 ET. All 64 memberships exact. Correct
+repeated selections improved 25/25 on both input draws. Independent
+Torch execution, linear anchors and synthetic grouping controls passed.
+Review caught that 15/40 correct selections are singletons, so report
+the repeated subset separately. Next test training-only selection and
+frozen transfer.
