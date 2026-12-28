@@ -10099,3 +10099,11 @@ by 18:11. No replication. Recount found the .35 working rule was
 miscalibrated. The Dec 25 .20-noise absent floor above .41 does not
 apply to exact states (minimum .32223). Training losses alone have a
 large gap. Next isolate selection on disjoint tasks, post hoc.
+
+# Post-hoc acceptance check, exploratory, 2026-12-28 Eastern
+
+bce0403, reports/pair71_20261228/gap71.json. Both commands with
+71 --gap exited 0. Same pair parameters and all 64 ranking choices
+as fresh71.json, lower cluster retained 31/31 correct. New disjoint
+panel, frozen search below .05 on 24/24 from one. Verified every
+support choice and query, including whole control 8/24. Repeat on 72.

@@ -12390,3 +12390,9 @@ also 0/8 tileable. Five of six inferred groups mix final operations.
 The .35 acceptance rule confused absent prefixes with valid matches.
 No evidence that changing selection alone will fix this until tested.
 See reports/pair71_20261228/fresh71.json.
+
+# Post-hoc gap selection, exploratory, 2026-12-28
+
+World 71 gap71.json cleared 16/16 untileable at eight and one versus
+whole 0/16. A new panel and post-hoc selection preclude attribution
+from panel differences alone. Test unchanged on world 72.
