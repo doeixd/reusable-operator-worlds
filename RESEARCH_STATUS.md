@@ -6,6 +6,28 @@ elsewhere and is append-only: verdicts, hypotheses and corrections in
 `PREDICTIONS.md`; completed steps in `PROGRESS.md`; results in `reports/`. If
 this file disagrees with those, they win and this file is stale.
 
+# Light guidance for the synthesis line (PI steering, 2026-12-28)
+
+Keep the forest in view while running exploratory diagnostics.
+
+- **State the bet each session.** Before starting, write one line: what the
+  test would show, and the result that would change direction. Drop an
+  experiment whose outcome cannot change a decision.
+- **Stop rule for the composite-only line.** The next test compares pooled and
+  individual nonlinear pair fits on fresh intermediate states. Clear
+  improvement (fresh state NMSE well below the current .35 median, moving
+  toward the .05 task target) is the only reason to continue this line. If
+  pooled fits do not clearly improve fresh states, do not add a third fitting
+  variant: stop and leave the PI a decision separating data/sample size,
+  parameterization, optimizer and identifiability.
+- **Graduation.** This line stays Tier 0 exploratory on development worlds,
+  with no sealed seeds, until a frozen-map fresh-task pass exists. If a
+  positive appears, replicate it on a second development world before scaling.
+- **Periodic forest check.** After a negative at the level of the approach,
+  step back to the unifying question: can experience let a learner solve
+  harder new tasks for the same budget? Name which assumption binds before
+  choosing the next experiment.
+
 # Frozen suffix execution, 2026-12-27
 
 Exploratory world 71, reports/compose71_20261227/. Zero of 24 fresh
