@@ -10117,3 +10117,13 @@ available accepted correctly. 24/24 from one at .05 vs whole 8/24.
 Separate prior-panel check on 71 and 72 found no overlap. See README
 for costs and limitations. No active experiment. No sealed decision
 changed. Next isolate dependence on supplied training lengths.
+
+# Mixed training lengths, exploratory, 2026-12-29 Eastern
+
+570ba74, reports/pair71_20261228/mixed71.json. Bet before analysis
+was 16/16 untileable at .05 after one example on each of 71 and 72.
+Smoke 16 Adam steps 6.79 s with setup, .039 s warm. Single thread,
+one fit per repeated group. On 71 the 17 groups left 74 singletons.
+Refit and independent scorer exited 0. All 31 accepted as before,
+same deployed parameters and paired results on the Dec 28 gap panel.
+The residual gap narrowed from .151–.322 to .151–.230. Next 72.
