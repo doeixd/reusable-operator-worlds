@@ -28,6 +28,24 @@ Keep the forest in view while running exploratory diagnostics.
   harder new tasks for the same budget? Name which assumption binds before
   choosing the next experiment.
 
+# Mixed training lengths, 2026-12-29
+
+Tier 0 exploratory, reports/pair71_20261228/mixed71.json and
+mixed72.json. The pooled state gate and second-world replication
+above are complete. Without explicit training lengths both worlds
+reproduced the previous frozen maps exactly, solving 24/24 each
+from one example versus whole 8/24. Task boundaries, two-stage
+prefix model, six suffix groups, family and search remain supplied.
+Only pairs repeat by design. Cross-fitted linear error also separates
+all pairs and triples given counts. No batch pending. M4 stays closed.
+
+Next test whether recurrence is acting as a length label. First
+audit a matched development split with repeated triples as well as
+pairs, independent input draws and enough usable prefixes. Compare
+recurrence against linear error ranking and given lengths on common
+fresh tasks at the same search cap. If a simple cue still suffices,
+do not credit general structure inference. No sealed allocation.
+
 # Frozen composite-only transfer, 2026-12-28
 
 Exploratory, reports/pair71_20261228/. Pooling cleared the state gate.

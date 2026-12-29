@@ -465,6 +465,10 @@ here. Tags in brackets name the episode to search for.
     Test output moments as a grouping control. A row shuffle preserves
     them. Check frozen program coverage on fresh queries [compose71].
 
+16. **Audit indirect length cues.** Check recurrence by stage, shared
+    inputs and cross-fitted linear error before attributing unlabeled
+    transfer to structure discovery [mixed71].
+
 ## D. Substantive findings that shape design
 
 1. **Made, not mined (H39).** Useful abstraction is formed during learning, not

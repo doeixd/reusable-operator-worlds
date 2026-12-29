@@ -1971,3 +1971,13 @@ Dec 25 noise20 minimum absent residual exceeded .41, while exact
 states had an absent minimum of .322. Improved execution can move both
 sides of the acceptance test. Check selection and rejection separately
 at actual state quality. The later gap rule is exploratory.
+
+# Mixed training lengths, 2026-12-29
+
+G1T draws pairs with replacement and triples without. The two stages
+reuse input seeds by task index. Removing length labels leaves a pure
+recurrence cue, and four-fold linear error with known class counts
+alone recovers the full partition on worlds 71 and 72. Check sampling
+symmetry, input reuse and simple functional alternatives before
+attributing transfer to structure induction. See the mixed section
+of reports/pair71_20261228/README.md.

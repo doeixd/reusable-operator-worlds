@@ -128,3 +128,53 @@ search. It establishes functional composition with offline learning and
 exhaustive selection in this setting. It leaves open task segmentation,
 inference without training lengths, learned writing, control flow and
 whether growing a library pays on a shifted distribution.
+
+# Removing training lengths, exploratory, December 29
+
+The bet logged before analysis was to keep 16/16 untileable below
+.05 at support one in each development world, else localize the
+dependence on supplied structure. Same gap panels, no new independent
+test population. From the root use the thread settings above and
+`python reports/pair71_20261228/mixed.py 71 --score`, then 72.
+To regenerate omit --score at 570ba74 (71) or c96ac93 (72) in a
+clean main checkout without later results. Each fit is atomic under
+artifacts/pair71_20261228/mixed<seed>. Run cues.py for the post-hoc check.
+
+The evaluator omits isolated tasks. The learner gets 128 shuffled
+blocks of paired arrays only. It clusters all blocks as before and
+fits two stages to each repeated group. All singleton blocks compete
+in the largest-gap procedure with six suffix groups. No length split,
+example alignment across tasks, teacher identities or previous fits
+enter learning. Search still enumerates lengths 1–4. The length-given
+and exact whole controls are the archived gap rows, re-executed by
+score_transfer via --score. Equal candidate cap, unequal work.
+
+| World | Repeated groups | Singletons | Accepted | Mixed gap endpoints | Solved mixed / given / whole |
+| --- | ---: | ---: | ---: | --- | --- |
+| 71 | 17 | 74 | 31 | .15121 to .22998 | 24 / 24 / 8 |
+| 72 | 18 | 79 | 30 | .14744 to .23598 | 24 / 24 / 8 |
+
+Both refits exactly reproduced the baseline pair and suffix parameter
+arrays, route choices, query errors and online costs above. Scorer
+also recomputes singleton choices via Torch and least squares, checks
+the gap and accepted partition and independently executes both arms.
+All 16 untileable per world passed at every support size, whole zero.
+Pair training, suffix fitting, deployed storage and search counts
+unchanged. Directed grouping comparisons rise from 4096 to 16384,
+prefix regressions from 1088 to 1258 and 1152 to 1422 respectively.
+Elapsed seconds through pair readiness / suffix freeze increment /
+panel and learned scoring increment were 22.74 / 1.54 / .96 and
+22.98 / 1.64 / .84. No repair or writer training.
+
+Two shortcuts limit interpretation. In g1t_tanh_formation.form_stage_setup
+pairs use replacement, triples use unique programs. Repetition therefore
+identifies a pair by construction. Further, cues.py fits linear maps
+on 96 rows and predicts the remaining 32 in four folds. Ranking by
+out-of-fold NMSE with supplied equal counts selects all 64 pairs in
+each world (max pair vs min triple .43117 vs .46206 and .40104 vs
+.46432). This post-hoc control needs no recurrence. Each world has
+only 64 distinct training input matrices across 128 blocks because
+general_world._tasks reuses index seeds across stages. No independent
+task-level inference. Neither shortcut establishes general program
+structure induction. These data cannot distinguish knowing the length
+split from cheaply reconstructing it.

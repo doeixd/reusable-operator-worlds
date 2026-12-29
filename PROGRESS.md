@@ -10127,3 +10127,13 @@ one fit per repeated group. On 71 the 17 groups left 74 singletons.
 Refit and independent scorer exited 0. All 31 accepted as before,
 same deployed parameters and paired results on the Dec 28 gap panel.
 The residual gap narrowed from .151–.322 to .151–.230. Next 72.
+
+# Mixed training lengths replicated, exploratory, 2026-12-29 Eastern
+
+c96ac93, reports/pair71_20261228/mixed72.json. World 72 run and
+--score exited 0, 18:06 ET. 18 groups, 79 singletons, same 30
+accepted. Both worlds exactly reproduced all gap-panel outputs.
+Review found asymmetric sampling and shared input blocks. Post-hoc
+cues.py cross-fit with independent least-squares check exited 0 and
+recovered the split on both worlds given equal counts. See README
+for times, counts, nats and limitations. No sealed change or active run.

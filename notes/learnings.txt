@@ -5360,3 +5360,10 @@ row shuffle preserves output-only moments. See reports/compose71_20261227/.
 2026-12-28 pair71. Recheck absent-prefix residuals at the actual
 state quality. A cutoff derived from .20-noise inputs accepted 26
 false matches with near-exact maps. Report rejection as well as ranking.
+
+# Mixed training lengths, 2026-12-29
+
+On G1V development streams, repeated tasks can identify the short
+stage by sampling design. See reports/pair71_20261228/README.md.
+Audit class counts, recurrence and input reuse before interpreting
+a length ablation. Compare cross-fitted linear error as a simple cue.

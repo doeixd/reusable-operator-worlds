@@ -12406,3 +12406,14 @@ See reports/pair71_20261228/. This supports executable reuse from
 composites within a supplied family and exhaustive grammar. It does
 not establish learned program writing or lower lifetime cost. G1V and
 M4 unchanged.
+
+# Mixed length ablation, exploratory, 2026-12-29
+
+The pre-analysis working bet cleared on both reused development panels.
+In reports/pair71_20261228/mixed{71,72}.json, 16/16 untileable below
+.05 at one per world, versus zero for whole-task search. All eight
+tileable also pass in each arm. Explicit training lengths dispensable
+here. Repetition tags pairs by construction and post-hoc linear error
+ranking recovers the length split exactly given counts. No evidence
+yet for identifying structure when these cues disagree, writing
+programs without enumeration or lower total cost.
