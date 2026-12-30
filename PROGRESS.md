@@ -10137,3 +10137,21 @@ Review found asymmetric sampling and shared input blocks. Post-hoc
 cues.py cross-fit with independent least-squares check exited 0 and
 recovered the split on both worlds given equal counts. See README
 for times, counts, nats and limitations. No sealed change or active run.
+
+# Matched recurrence, exploratory, 2026-12-30 Eastern
+
+6a2086b, reports/pair71_20261228/balanced71.json. The pre-audit bet
+was exact linear separation despite equal recurrence and independent
+inputs. Audit on 71 and 72 found 64/64 pairs in the lower half on each,
+but only five available suffix identities on 72. Kept both draws.
+Cold/warm 16 Adam updates 6.19/.037 s. Smoke checked old-panel
+exclusions, balancing, least squares, positive and shifted targets.
+Review caught the possibility of fewer than six accepted examples.
+Record that as no library and omit execution in that arm.
+
+matched.py 71 and check_matched.py 71 exited 0. All 33 accepted
+prefix matches correct. Linear ranking (same partition as given)
+solved 9/16 untileable and 4/8 tileable below .05 from one example.
+Recurrence alone 1/16 and 0/8. All eleven linear failures involved
+operation 1, post hoc. Next contrast the second draw and check
+functional coverage without changing any fit.
