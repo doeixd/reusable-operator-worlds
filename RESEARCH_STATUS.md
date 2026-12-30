@@ -28,6 +28,25 @@ Keep the forest in view while running exploratory diagnostics.
   harder new tasks for the same budget? Name which assumption binds before
   choosing the next experiment.
 
+# Matched recurrence, 2026-12-30
+
+Tier 0 exploratory, reports/pair71_20261228/README.md and balanced
+reports. The Dec 28 pooled state test and fresh replication passed.
+Matching pair and triple repetition with independent inputs preserved
+exact linear length ranking given counts. Frozen execution below .05
+fell to 13/24 and 1/24 on new panels, versus repeat alone 1 and 0.
+Exhaustive selection could rescue none. Oracle swaps on unchanged
+routes implicate weak single-block suffix functions. One world also
+lacked a represented final operation. No batch pending. M4 closed.
+
+Pause scaling and fitting changes. The PI choice is whether to change
+the training evidence or the assumptions used to estimate functions.
+A discriminating data test would redistribute a fixed example budget
+over independent prefix contexts, holding coverage and the fits fixed
+in design, then check fresh execution against repeated contexts. A
+benefit would support diversity as a lever. Failure would weaken that
+explanation. No third fitting variant or sealed work proposed.
+
 # Mixed training lengths, 2026-12-29
 
 Tier 0 exploratory, reports/pair71_20261228/mixed71.json and

@@ -178,3 +178,80 @@ general_world._tasks reuses index seeds across stages. No independent
 task-level inference. Neither shortcut establishes general program
 structure induction. These data cannot distinguish knowing the length
 split from cheaply reconstructing it.
+
+# Matched recurrence and independent inputs, December 30
+
+Tier 0 exploratory. Bet before the audit was that linear error would
+still separate lengths. For each length 2 and 3 draw 32 distinct
+programs uniformly, show 16 once and 16 three times, shuffle all 128
+tasks, draw independent 128 by 16 normal inputs per task. Same tanh
+teachers, new development draws. This changes exposure, diversity and
+inputs together. No causal comparison across nights. No draw replaced.
+
+Run matched.py 71 at 6a2086b and 72 at f5abeb7 as above, single thread
+in a clean checkout before the corresponding output exists. Atomic
+per-fit cache under artifacts/pair71_20261228/balanced<seed>. Verify
+saved reports with check_matched.py 71 and 72 separately. Each
+rebuilds inputs, checks all repeat groups and folds, recomputes
+least-squares decisions, accepted sets, chosen routes, query errors
+and online nats. Both runners and scorers exited zero. Scoring uses
+the same panel generator and independently checks exclusions and tiling.
+
+Repeat applies the Dec 29 method unchanged to all repeated groups and
+singleton targets. Linear ranks four-fold linear prediction NMSE and
+takes the lower 64 as pairs, a supplied count. Max pair / min triple
+.41410 / .47072 on 71 and .39995 / .47063 on 72. The length-given
+control reduces exactly to the same 16 recurrent prefix groups and
+64 triple targets in the same order, verified before scoring and by
+independent least squares. One shared computation, no extra replication.
+Both learners see arrays only. Oracle whole executes exact training
+words. Same fresh panel format, cap, online convention and thresholds
+as gap above. No repair, hidden labels, or queries used to fit maps.
+
+| World | Method | Correct / accepted blocks | Untileable <.05 /16 | Tileable <.05 /8 | All <.20 /24 at one | 8-example nats, 24 tasks |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 71 | Linear or given | 33/33 | 9 | 4 | 24 | 23540.46 |
+| 71 | Repeat | 6/6 | 1 | 0 | 2 | 144444.43 |
+| 71 | Oracle whole | — | 0 | 8 | 8 | 195948.00 |
+| 72 | Linear or given | 24/24 | 0 | 1 | 9 | 135453.59 |
+| 72 | Repeat | 6/6 | 0 | 0 | 9 | 135607.48 |
+| 72 | Oracle whole | — | 0 | 8 | 8 | 194132.79 |
+
+Counts below .05 hold from support one through eight, 256 separate
+queries per task. The linear matches represent 15 and 12 distinct
+triple programs. Repeat gets six singleton targets accepted on each.
+All 32 recurrent fits shared across the analysis, 400 updates each.
+Standalone linear needs 16 fits (2,457,600 row visits, 102400 bytes of
+temporary coefficients), repeat 32 (twice each), plus grouping. Linear
+adds 512 fold regressions. Both rank 1024 candidate-target pairs.
+Linear suffix calls 415/409, repeat 496/499. Deployed size as above.
+Elapsed for both learners, oracle and panels combined 38.54/38.01 s
+from report timestamps, excluding independent verification. Cap equals
+1554 per input, unequal total compute. No writer or lifetime comparison.
+
+## Where the failure occurs
+
+Post hoc, run matched_coverage.py at 1547c95. For each frozen library
+and query set, reject a route early only if partial SSE divided by
+full centered target energy already exceeds .05 plus rounding slack.
+Check all remaining routes on all queries. Opposite-end blocks and
+transposed execution agree on every passing set. Exact synthetic
+route and shifted controls pass. In both learned arms the tasks with any
+passing route equal those solved from one example, including failures
+with all 1554 candidates available. A different basis was allowed.
+
+As an oracle diagnostic only, label each fitted group by the common
+last operation of its accepted training programs. Replace only groups
+supported by one task block with exact teacher functions. Retain the
+original one-example choices, even if suboptimal. Linear swaps two
+of six functions per world, repeat all six. Below .05, linear goes
+13 to 24 and 1 to 14. Repeat goes 1 to 13 and 0 to 14. On 72 both
+libraries lack a group ending in operation 1, and neither substitution
+solves any of the nine tasks using it. Of the other 15, one remains
+unsolved per arm. On 71 linear has all six labels but all eleven
+failures involve operation 1. Repeat lacks operation 3.
+
+This localizes errors to the functions available for execution within
+the supplied grammar. The swap cannot separate amount of data,
+prefix state quality, and optimization. Labels alone cannot establish
+that a function is missing. The exhaustive functional check matters.

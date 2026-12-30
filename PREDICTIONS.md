@@ -12417,3 +12417,17 @@ here. Repetition tags pairs by construction and post-hoc linear error
 ranking recovers the length split exactly given counts. No evidence
 yet for identifying structure when these cues disagree, writing
 programs without enumeration or lower total cost.
+
+# Equal recurrence, exploratory, 2026-12-30
+
+The linear separation bet held on both development draws. Execution
+did not reproduce the earlier 24/24. Below .05 after one example
+linear ranking with known counts, equivalent here to given lengths,
+solved 13/24 and 1/24. Repeat solved 1 and 0, oracle whole 8 each.
+All failures persist under best possible selection in the respective
+frozen grammar. Post-hoc oracle replacement of single-block suffix
+fits raises linear to 24 and 14 on fixed routes. See balanced71.json,
+balanced72.json and README in reports/pair71_20261228. Evidence for
+conditional executable reuse, fragile to training coverage. No causal
+estimate of repetition alone, general length induction or learned
+program writing. No change to sealed decisions.

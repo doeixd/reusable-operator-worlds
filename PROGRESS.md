@@ -10155,3 +10155,15 @@ solved 9/16 untileable and 4/8 tileable below .05 from one example.
 Recurrence alone 1/16 and 0/8. All eleven linear failures involved
 operation 1, post hoc. Next contrast the second draw and check
 functional coverage without changing any fit.
+
+# Matched recurrence second draw and execution audit, 2026-12-30 Eastern
+
+Exploratory. At f5abeb7 matched.py 72 and check_matched.py 72 exited 0.
+Archived 1547c95, reports/pair71_20261228/balanced72.json. Linear or
+given accepted 24/24 correctly but covered five final operations and
+solved only 1/24 fresh tasks below .05. Repeat solved zero. At 1547c95
+matched_coverage.py exited 0. Two execution orders, full denominators,
+positive and shifted controls checked. No alternative passing routes
+on failed tasks in either world. Teacher substitution on unchanged
+routes implicated single-block suffix fits. See README for all arms,
+costs and limitations. No further fitting or scaling. M4 stays closed.
