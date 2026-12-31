@@ -28,6 +28,17 @@ Keep the forest in view while running exploratory diagnostics.
   harder new tasks for the same budget? Name which assumption binds before
   choosing the next experiment.
 
+# Frozen suffix diagnostic, 2026-12-31
+
+Tier 0, reports/context71_20261231. Both world 72 one-block maps
+fail on fresh familiar states. All four singletons across 71 and 72
+miss attainable training losses even on the actual estimated prefix
+states. The present fitting procedure leaves error before transfer.
+This does not settle identification from sparse examples. One world
+also lacks coverage. The PI choice below remains open. If testing
+evidence allocation, distinguish attainable training loss from fresh
+execution at fixed coverage. No fitting or scaling pending. M4 closed.
+
 # Matched recurrence, 2026-12-30
 
 Tier 0 exploratory, reports/pair71_20261228/README.md and balanced

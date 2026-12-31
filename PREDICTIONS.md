@@ -12431,3 +12431,14 @@ balanced72.json and README in reports/pair71_20261228. Evidence for
 conditional executable reuse, fragile to training coverage. No causal
 estimate of repetition alone, general length induction or learned
 program writing. No change to sealed decisions.
+
+# Suffix context and attainable loss, exploratory, 2026-12-31
+
+The bet that one-block maps would pass .05 on familiar prefixes and
+fail on others did not hold. On fresh familiar inputs one passed
+twice, one crossed the threshold between draws and two failed twice.
+Post hoc, all four missed attainable training MSE on their actual
+estimated states (.0046 to .0701 versus below 7e-10). This identifies
+a fitting gap within the supplied family. It leaves sample-dependent
+optimization, identification and missing operator coverage open.
+See reports/context71_20261231. No new end-to-end or sealed result.

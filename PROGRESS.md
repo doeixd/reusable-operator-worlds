@@ -10167,3 +10167,15 @@ positive and shifted controls checked. No alternative passing routes
 on failed tasks in either world. Teacher substitution on unchanged
 routes implicated single-block suffix fits. See README for all arms,
 costs and limitations. No further fitting or scaling. M4 stays closed.
+
+# Frozen suffix context audit, exploratory, 2026-12-31 Eastern
+
+reports/context71_20261231. Working bet failed on the Dec 30 linear
+arm. At 30bf798 audit.py exited 0 (14 s including startup). At
+2ac283e replay.py exited 0 (4 s). At 8200309 feasible.py exited 0
+(5 s). No training. Review caught that teacher states could miss
+compensation for estimated prefix error. Replaying the actual prefix
+maps flipped zero of eight singleton decisions. Training MSE on those
+estimated states exceeds a feasible same-family setting for all four
+singletons. See README for controls and denominators. No scaling,
+third fit, or change to M4. PI decision remains open.
