@@ -10179,3 +10179,14 @@ maps flipped zero of eight singleton decisions. Training MSE on those
 estimated states exceeds a feasible same-family setting for all four
 singletons. See README for controls and denominators. No scaling,
 third fit, or change to M4. PI decision remains open.
+
+# Saved suffix curvature, exploratory, 2027-01-01 Eastern
+
+reports/context71_20261231/curvature.py. Review caught bias coupling
+in the synthetic control and centered its inputs. At e5c5908 central
+differences failed symmetry on world 72 slot 2 (1.065e-10 against
+1e-10, exit 1). Discarded partial output. At a4ca725 complex steps
+with unchanged checks passed 12/12 and both controls, exit 0 in
+12.6 s including startup, one thread. See curvature.txt and README.
+The saved singletons admit local descent, including the strong one.
+No fitting, new search, scaling or change to sealed results.

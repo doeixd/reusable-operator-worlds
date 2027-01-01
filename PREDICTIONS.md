@@ -12442,3 +12442,13 @@ estimated states (.0046 to .0701 versus below 7e-10). This identifies
 a fitting gap within the supplied family. It leaves sample-dependent
 optimization, identification and missing operator coverage open.
 See reports/context71_20261231. No new end-to-end or sealed result.
+
+# Local optimization diagnostic, exploratory, 2027-01-01
+
+The negative curvature bet held for three of four single-block
+suffixes, including both world 72 failures. All four have gradient
+norms above .01, versus below 1e-7 for eight multi-block fits.
+This rules out local minima at the saved singletons under the
+reconstructed training objective. One transfers well anyway.
+No test of whether further descent improves fresh execution or
+recovers missing coverage. See reports/context71_20261231/curvature.txt.

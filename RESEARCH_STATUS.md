@@ -28,6 +28,17 @@ Keep the forest in view while running exploratory diagnostics.
   harder new tasks for the same budget? Name which assumption binds before
   choosing the next experiment.
 
+# Saved suffix optimization, 2027-01-01
+
+Exploratory, reports/context71_20261231/curvature.txt. All four
+single-block maps still admit training loss descent. Three also
+have negative curvature, including both world 72 failures. The
+fourth transfers well despite a large gradient. Training diagnostics
+alone cannot certify fresh programs. Pause fitting and scaling for
+the PI choice below. If testing evidence allocation, compare fresh
+execution and residual optimization error together at fixed coverage
+and compute. No active run. M4 closed.
+
 # Frozen suffix diagnostic, 2026-12-31
 
 Tier 0, reports/context71_20261231. Both world 72 one-block maps

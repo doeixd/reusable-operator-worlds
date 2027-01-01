@@ -55,3 +55,34 @@ teacher information. No fit, search, repair, new task-solving score,
 online update or cost claim. The original learner received boundaries,
 counts, family, decomposition, grouping rule and exhaustive grammar.
 The question of writing programs and growing a library cheaply remains open.
+
+# Local geometry of the saved suffixes, 2027-01-01
+
+Tier 0 exploratory. Run curvature.py as above at a4ca725. Output in
+curvature.txt. The working bet was negative curvature for weak
+singletons. Tiny gradients and locally nonnegative curvature would
+weaken the unfinished optimization explanation.
+
+Reconstruct the 12 training MSEs on the actual estimated states as in
+feasible.py. Differentiate in float64 at the stored float32 weights,
+with the prefix fixed. Use the 528 coordinates of A, b and Q, including
+the bias. Check the analytic gradient against transposed Torch execution.
+Compute the Hessian by complex steps of 1e-20 on that gradient, check
+symmetry and compare its products in the two extreme eigenvectors and
+a dense random direction with Torch autodiff. At zero parameters test
+zero targets and signed identity targets with known opposite extrema.
+
+The three maps that failed at least one familiar draw in the earlier
+audit have minimum eigenvalues from -.004324 to -.001419. The fourth
+singleton (71 slot 1) passes both draws and has minimum +7.56e-7.
+All four have gradient norms .0116 to .0238. All eight multi-block
+fits have positive minima and gradient norms below 1e-7. This split by
+prior failures is descriptive. The same worlds and fits recur throughout.
+
+These saved points admit local descent even without more examples.
+Nonzero gradients preclude calling the indefinite points stationary
+saddles. Norms and eigenvalue magnitudes depend on coordinates.
+The archived weights do not preserve the optimizer state or exact
+pre-rounding parameters. Function evaluations in feasible.txt are
+not iteration counts. No inference about why L-BFGS stopped or how
+much extra compute would help. No updates, search or new query scores.
