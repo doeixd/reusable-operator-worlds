@@ -20,10 +20,11 @@ def geometry(x, y, p):
         h = torch.tanh(a.view(16,16) @ torch.from_numpy(x.T) + b[:, None])
         return (q.view(16,16).T @ h - torch.from_numpy(y.T)).square().mean()
 
-    # Central differences of analytic gradients. Check extremal directions
+    # Complex step on the analytic gradient (no conjugation or subtraction).
+    # Check extremal directions
     # and an independent dense direction by exact autodiff products.
-    step = 1e-5
-    h = np.stack([(grad(p+d)-grad(p-d))/(2*step) for d in step*np.eye(p.size)])
+    step = 1e-20
+    h = np.stack([grad(p+1j*d).imag/step for d in step*np.eye(p.size)])
     np.testing.assert_allclose(h, h.T, atol=1e-10, rtol=0)
     vals, vecs = np.linalg.eigh((h+h.T)/2)
     t = torch.tensor(p, requires_grad=True)
